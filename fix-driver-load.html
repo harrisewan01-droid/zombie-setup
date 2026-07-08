@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Driver Cannot Load - Zombie Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="inner-page fix-detail-page">
+  <div class="bg-streaks" aria-hidden="true"></div>
+  <div class="page center-shell fixes-detail-shell">
+    <a href="index.html" class="back-link">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      Back to software selection
+    </a>
+    <img class="brand-logo" src="images/logo.png" alt="Zombie Cheats">
+    <a href="common-fixes.html" class="fixes-back-link">&larr; Back to Common Fixes</a>
+    <h1>Driver cannot load / Unable to load driver</h1>
+    <p class="fix-lead">Follow these steps to fix driver loading issues.</p>
+    <div class="fix-content">
+      <p><strong>All virus protection needs to be disabled via <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener noreferrer">dControl</a>.</strong></p>
+      <p class="fix-step">5) Disable Vulnerable Driver Blocklist</p>
+      <ol>
+        <li>Open CMD as administrator and paste this command:</li>
+      </ol>
+      <code>reg add "HKLM\SYSTEM\CurrentControlSet\Control\CI\Config" /v VulnerableDriverBlocklistEnable /t REG_DWORD /d 0 /f</code>
+      <ol start="2">
+        <li>Restart PC and try again.</li>
+      </ol>
+      <p><em>What it should look like after complete:</em></p>
+      <img class="fix-image" src="https://i.postimg.cc/9QJ3vk8p/image.png" alt="Registry config after running command">
+
+      <div class="fix-alt-section">
+        <p class="fix-step">If that doesn't work, do this:</p>
+        <ol>
+          <li>Open Registry Editor</li>
+          <li>Navigate to: <code>HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CI\Config</code></li>
+          <li>Right-click on the white space &rarr; Create a DWORD (32 bits) value</li>
+          <li>Name it <strong>VulnerableDriverBlocklistEnable</strong></li>
+          <li>Set the value to <strong>0</strong></li>
+          <li>Restart PC and try again</li>
+        </ol>
+        <p><em>Picture of what it should look like:</em></p>
+        <img class="fix-image" src="https://i.postimg.cc/SsYwYxyH/image.webp" alt="Registry editor config">
+      </div>
+      <div class="discord-note">Still blocked? <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener noreferrer">Open a ticket on Discord</a>.</div>
+    </div>
+    <footer class="footer">
+      <p>&copy; Zombie Services. For verified customers only.</p>
+    </footer>
+  </div>
+  <script src="js/bg-animation.js"></script>
+  <script src="js/welcome-modal.js"></script>
+</body>
+</html>

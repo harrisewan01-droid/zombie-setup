@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arc Raiders Software - Zombie Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="guide-page">
+  <div class="bg-streaks" aria-hidden="true"></div>
+
+  <div class="guide-layout">
+    <aside class="guide-sidebar">
+      <div class="sidebar-brand">
+        <img src="images/logo.png" alt="Zombie Cheats">
+      </div>
+      <a href="index.html" class="sidebar-back">← Back to selection</a>
+
+      <nav>
+        <p class="nav-group">Setup</p>
+        <button type="button" class="nav-item active" data-section="welcome">Welcome</button>
+
+        <p class="nav-group">Pre-Inject</p>
+        <button type="button" class="nav-item" data-section="defender">Windows Defender</button>
+        <button type="button" class="nav-item" data-section="dependencies">All In One</button>
+
+        <p class="nav-group">Injection</p>
+        <button type="button" class="nav-item" data-section="inject">How to Inject</button>
+
+        <p class="nav-group">In-Game</p>
+        <button type="button" class="nav-item" data-section="menu">Open / Close Menu</button>
+
+        <p class="nav-group">Support</p>
+        <button type="button" class="nav-item" data-section="troubleshooting">Troubleshooting</button>
+        <a href="common-fixes.html" class="nav-item nav-item--link">Common Fixes</a>
+      </nav>
+    </aside>
+
+    <main class="guide-content">
+      <section id="welcome" class="guide-section active">
+        <h1>Welcome to <span class="accent">Arc Raiders</span></h1>
+        <p class="guide-lead">Your personalized Arc Raiders Private setup guide is ready. This guide provides step-by-step instructions for setting up Arc Raiders Private. Simply follow along to avoid any issues. If you have questions or encounter a problem not covered under fixes, reach out at <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">discord.gg/bgA3BAHATm</a>.</p>
+
+        <div class="callout">
+          <h3>Important</h3>
+          <p>Follow every step with <strong>100% accuracy</strong>. Skipping steps or doing them out of order is the most common cause of issues. If you get stuck, contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>
+        </div>
+
+        <h2 style="font-size:1rem;margin-bottom:1rem;">Your Personalized Path</h2>
+        <div class="path-cards">
+          <button type="button" class="path-card" data-goto="defender">
+            <span class="path-num">1</span>
+            <span class="path-card-text"><strong>Windows Defender</strong><span>Watch the video guide to disable Defender</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="dependencies">
+            <span class="path-num">2</span>
+            <span class="path-card-text"><strong>All In One</strong><span>Install runtimes &amp; DirectX with Verse Installer</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="inject">
+            <span class="path-num">3</span>
+            <span class="path-card-text"><strong>Inject</strong><span>Load the cheat into Arc Raiders</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="defender" class="guide-section">
+        <h2>Disabling Windows Defender</h2>
+        <p class="section-desc">Follow the video guide below to disable Windows Defender with dControl</p>
+        <div class="guide-video">
+          <iframe
+            src="https://www.youtube.com/embed/CLIjr7FyxZ8?start=70"
+            title="Windows Defender disable guide"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="sub-note"><a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</p>
+        <ol class="guide-steps">
+          <li>Download <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">dControl</a></li>
+          <li>Unzip the files and run <strong>dControl.exe</strong> as administrator.</li>
+          <li>Disable Windows Defender.</li>
+        </ol>
+        <p class="sub-note">Once disabled it will be red — this step has been successfully completed and you can advance to the next pre-inject step.</p>
+      </section>
+
+      <section id="dependencies" class="guide-section">
+        <h2>All In One — Runtimes &amp; DirectX</h2>
+        <p class="section-desc">Install Visual C++ Runtimes and DirectX using the Verse Dependencies Installer</p>
+        <ol class="guide-steps">
+          <li>Download the Verse Dependencies Installer — <a href="https://gofile.io/d/ZxkqZJ" target="_blank" rel="noopener">gofile.io/d/ZxkqZJ</a></li>
+          <li>Extract the download, open the installer, and press <strong>START</strong>.</li>
+          <li>The first run installs <strong>Visual C++ Runtimes</strong>. Follow the on-screen prompts and wait for it to finish.</li>
+          <li>Once the runtimes are installed, press <strong>START</strong> again to install <strong>DirectX</strong>.</li>
+          <li>After both installs are complete, you are finished with this section — move on to the next step.</li>
+        </ol>
+        <figure class="guide-figure">
+          <img class="guide-image" src="images/verse-installer.png" alt="Verse Dependencies Installer — press START">
+          <figcaption>Press START in the Verse Installer. Run once for runtimes, then again for DirectX.</figcaption>
+        </figure>
+      </section>
+
+      <section id="inject" class="guide-section">
+        <h2>How to Inject the Cheats</h2>
+        <p class="section-desc">Step-by-step instructions on how to inject the cheat into Arc Raiders</p>
+
+        <h3 class="inject-subheading">Loader</h3>
+        <ol class="guide-steps guide-steps--inject">
+          <li>Install the loader from your download link — <a href="https://gofile.io/d/viNeqj" target="_blank" rel="noopener">gofile.io/d/viNeqj</a></li>
+          <li>Open the loader as administrator.</li>
+          <li>Enter your license key (found in your ticket or email, format: XXXX-XXXX-XXXX-XXXX).</li>
+          <li>Press <strong>Load module</strong>.</li>
+          <li>Open <strong>Notepad</strong> if the loader tells you to.</li>
+          <li>Open <strong>Arc Raiders</strong>.</li>
+        </ol>
+        <p class="sub-note">When you have launched Arc Raiders you should see the "zombiecheats.com" watermark in the top left corner.</p>
+      </section>
+
+      <section id="menu" class="guide-section">
+        <h2>How to Open and Close the Menu</h2>
+        <p class="section-desc">Step-by-step instructions on how to open and close the menu</p>
+        <ol class="guide-steps">
+          <li>To open / close the menu press the <strong>Insert</strong> key.</li>
+          <li>Click on the different tabs on the menu to enable / disable features to your preference.</li>
+        </ol>
+        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Don't have the Insert key?</h3>
+        <p class="sub-note">If you don't have the Insert key because of a 60% keyboard or smaller keyboard, use Windows' on-screen keyboard by pressing <strong>Win + Ctrl + O</strong>.</p>
+        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Menu not showing up?</h3>
+        <p class="sub-note">Check the <a href="#" data-goto="troubleshooting">Troubleshooting</a> section or visit <a href="common-fixes.html">Common Fixes</a>.</p>
+      </section>
+
+      <section id="troubleshooting" class="guide-section">
+        <h2>Troubleshooting</h2>
+        <p class="section-desc">Common issues and quick fixes</p>
+        <ol class="guide-steps">
+          <li>Make sure your game is <strong><a href="fix-fortnite-inject-crash.html">windowed fullscreen</a></strong>.</li>
+          <li>Make sure antivirus is completely disabled.</li>
+        </ol>
+        <p class="sub-note">For more fixes, see the <a href="common-fixes.html">Common Fixes</a> page or contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/bg-animation.js"></script>
+  <script src="js/welcome-modal.js"></script>
+  <script src="js/guide.js"></script>
+</body>
+</html>

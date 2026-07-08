@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoofer – Known Issues & Fixes - Zombie Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="inner-page fix-detail-page">
+  <div class="bg-streaks" aria-hidden="true"></div>
+  <div class="page center-shell fixes-detail-shell">
+    <a href="index.html" class="back-link">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      Back to software selection
+    </a>
+    <img class="brand-logo" src="images/logo.png" alt="Zombie Cheats">
+    <a href="common-fixes.html" class="fixes-back-link">&larr; Back to Common Fixes</a>
+    <h1>Spoofer – Known Issues &amp; Fixes</h1>
+    <p class="fix-lead">Common errors and how to resolve them. For the full guide, see the <a href="hwid-spoofers.html">HWID spoofer setup guide</a>.</p>
+    <div class="fix-content">
+      <div class="fix-step">
+        <h3>1. Took more than 60s to allocate workspace. Restarting PC.</h3>
+        <p><strong>Fix:</strong> Restart your PC and retry.</p>
+      </div>
+
+      <div class="fix-step">
+        <h3>2. No Hardware Virtualization Capabilities Found</h3>
+        <p><strong>Error:</strong> Hardware Virtualization is currently disabled. Please enable virtualization in your BIOS/UEFI (VTx/VTd Intel / SVM AMD).</p>
+        <p><strong>Fix:</strong> Enter BIOS and enable <strong>VTx / VTd</strong> (Intel) or <strong>SVM</strong> (AMD).</p>
+      </div>
+
+      <div class="fix-step">
+        <h3>3. GPU Driver (NVIDIA) Requires Update</h3>
+        <p><strong>Fix:</strong> Open <a href="https://www.nvidia.com/en-us/geforce/geforce-experience/" target="_blank" rel="noopener noreferrer">GeForce Experience</a> (or GeForce App) and update your NVIDIA GPU to the latest version.</p>
+      </div>
+
+      <div class="fix-step">
+        <h3>4. Hyper-V is enabled. Please disable Hyper-V and try again.</h3>
+        <p><strong>Fix:</strong> Go to <strong>Turn Windows Features On or Off</strong>, find Hyper-V, and disable it. Restart after disabling.</p>
+        <img class="fix-image" src="https://3885345970-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FlIdUsbOL3seHCXJIhIDy%2Fuploads%2FQ3C2htRVUiMebcANXLjl%2Fimage.png?alt=media&amp;token=74fa7205-c715-4f69-bbda-8e9c52be22fd" alt="Turn Windows Features On or Off – disable Hyper-V">
+      </div>
+
+      <div class="fix-step">
+        <h3>5. Failed to get permissions. Service / software blocking access.</h3>
+        <p><strong>Fix:</strong> <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener noreferrer">Download dControl</a>. If that doesn't fix it, disable or uninstall active anticheats (FaceIT, Vanguard, etc.). You must resolve this yourself; the team cannot fix it remotely.</p>
+      </div>
+
+      <div class="fix-step">
+        <h3>6. VPN or network filter driver active</h3>
+        <p><strong>Error:</strong> A VPN or network filter driver (e.g., NetLimiter, Cloudflare 1.1.1.1) is active. Disable it and try again. Proceeding while a VPN is active could cause BSODs.</p>
+        <p><strong>Fix:</strong> The software detects <code>wintun.sys</code>. Fully close any VPN, DNS changer (e.g. <a href="https://one.one.one.one/" target="_blank" rel="noopener noreferrer">1.1.1.1</a>), or NetLimiter before running.</p>
+      </div>
+
+      <div class="fix-step">
+        <h3>7. Something went wrong. Your PC will restart after you press OK</h3>
+        <p><strong>Fix:</strong> Restart your PC and try again. Running a second session in the same boot can cause instability.</p>
+      </div>
+
+      <div class="fix-step">
+        <h3>8. Error loading Hyper-V. Your PC will automatically restart.</h3>
+        <p><strong>Fix:</strong> Restart and retry. If it happens <strong>2 times in a row</strong>, <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener noreferrer">open a support ticket on Discord</a>.</p>
+      </div>
+
+      <div class="fix-step">
+        <h3>9. Stuck at 11%</h3>
+        <p><strong>Fix:</strong> Restart your PC and ensure no anticheat or antivirus is running. If still stuck, run these commands to fix disk permissions:</p>
+        <p><strong>PowerShell:</strong></p>
+        <pre><code>Get-Volume | Where-Object DriveLetter | ForEach-Object {
+    $drive = $_.DriveLetter
+    Write-Host "Running chkdsk on drive $drive..."
+    chkdsk "$drive`:" /F
+}</code></pre>
+        <p><strong>Or in CMD:</strong></p>
+        <pre><code>chkdsk C: /F</code></pre>
+        <p>If you have multiple disks: <code>chkdsk C: /F</code>, <code>chkdsk D: /F</code>, etc. Add one per drive letter.</p>
+      </div>
+
+      <div class="fix-step">
+        <h3>10. Permanent BSOD</h3>
+        <p><strong>Permanent BSOD:</strong> You keep BSOD-ing no matter what. Often caused by old hardware. <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener noreferrer">Open a ticket on Discord</a> and request a custom build.</p>
+        <p><strong>Non-permanent BSOD:</strong> Occurs rarely (e.g. spoofing while disk is at 100% load). Avoid spoofing during heavy disk activity. Only <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener noreferrer">open a ticket on Discord</a> for permanent BSODs.</p>
+      </div>
+
+      <p class="fix-source"><a href="https://hwid-guide.gitbook.io/hwid-guide-docs/readme-1" target="_blank" rel="noopener noreferrer">Full Known Issues &amp; Fixes on GitBook &rarr;</a></p>
+      <div class="discord-note">Need more help? <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener noreferrer">Open a ticket on Discord</a>.</div>
+    </div>
+    <footer class="footer">
+      <p>&copy; Zombie Services. For verified customers only.</p>
+    </footer>
+  </div>
+  <script src="js/bg-animation.js"></script>
+  <script src="js/welcome-modal.js"></script>
+</body>
+</html>

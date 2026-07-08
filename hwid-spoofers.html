@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HWID Spoofers - Zombie Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home-page">
+  <div class="bg-streaks" aria-hidden="true"></div>
+
+  <main class="center-shell">
+    <div class="progress-steps" aria-hidden="true">
+      <span class="step-dot done"></span>
+      <span class="step-line done"></span>
+      <span class="step-dot active"></span>
+      <span class="step-line"></span>
+      <span class="step-dot"></span>
+    </div>
+
+    <img
+      class="brand-logo"
+      src="images/logo.png"
+      alt="Zombie Cheats"
+    >
+
+    <h1 class="hero-title">Which spoofer do you have?</h1>
+    <p class="hero-subtitle">Select your HWID spoofer type to view the setup guide</p>
+
+    <div class="option-grid option-grid--two">
+      <a href="permanent-spoofer.html" class="option-card">
+        <div class="option-card__media">
+          <img src="images/hwid-spoofers.png" alt="">
+        </div>
+        <span class="option-card__label">Permanent Spoofer</span>
+      </a>
+
+      <button type="button" class="option-card" data-service-modal aria-haspopup="dialog">
+        <div class="option-card__media">
+          <img src="images/hwid-spoofers.png" alt="">
+        </div>
+        <span class="option-card__label">Temporary Spoofer</span>
+      </button>
+    </div>
+
+    <a href="index.html" class="back-link home-back-link">← Back to software selection</a>
+  </main>
+
+  <div class="service-modal" id="service-modal" hidden aria-hidden="true">
+    <div class="service-modal__backdrop"></div>
+    <div class="service-modal__panel" role="alertdialog" aria-labelledby="service-modal-title" aria-describedby="service-modal-desc">
+      <span class="service-modal__badge">Error</span>
+      <h2 class="service-modal__title" id="service-modal-title">Out of Service</h2>
+      <p class="service-modal__desc" id="service-modal-desc">This product is currently out of service. Please contact support for assistance.</p>
+      <div class="service-modal__actions">
+        <a href="https://discord.gg/bgA3BAHATm" class="service-modal__support" target="_blank" rel="noopener noreferrer">Contact Support on Discord</a>
+        <button type="button" class="service-modal__close" data-service-modal-close>Dismiss</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bg-animation.js"></script>
+  <script src="js/welcome-modal.js"></script>
+  <script src="js/service-modal.js"></script>
+</body>
+</html>

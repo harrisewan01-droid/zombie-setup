@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Permanent Spoofer - Zombie Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="guide-page">
+  <div class="bg-streaks" aria-hidden="true"></div>
+
+  <div class="guide-layout">
+    <aside class="guide-sidebar">
+      <div class="sidebar-brand">
+        <img src="images/logo.png" alt="Zombie Cheats">
+      </div>
+      <a href="hwid-spoofers.html" class="sidebar-back">← Back to spoofer selection</a>
+
+      <nav>
+        <p class="nav-group">Setup</p>
+        <button type="button" class="nav-item active" data-section="welcome">Welcome</button>
+        <button type="button" class="nav-item" data-section="windows-reinstall">Windows Reinstall</button>
+        <button type="button" class="nav-item" data-section="windows-setup">Windows Setup</button>
+
+        <p class="nav-group">Pre-Spoof</p>
+        <button type="button" class="nav-item" data-section="defender">Windows Defender</button>
+        <button type="button" class="nav-item" data-section="windows-updates">Windows Updates</button>
+        <button type="button" class="nav-item" data-section="bios">BIOS Setup</button>
+        <button type="button" class="nav-item" data-section="download-loader">Download Loader</button>
+
+        <p class="nav-group">Spoofing</p>
+        <button type="button" class="nav-item" data-section="spoof-hwid">Spoof HWID</button>
+        <button type="button" class="nav-item" data-section="device-setup">Device Setup</button>
+        <button type="button" class="nav-item" data-section="after-spoofing">After Spoofing</button>
+
+        <p class="nav-group">Support</p>
+        <button type="button" class="nav-item" data-section="troubleshooting">Troubleshooting</button>
+        <a href="common-fixes.html" class="nav-item nav-item--link">Common Fixes</a>
+      </nav>
+    </aside>
+
+    <main class="guide-content">
+      <section id="welcome" class="guide-section active">
+        <h1>Welcome to <span class="accent">Permanent Spoofer</span></h1>
+        <p class="guide-lead">Follow every step in order for a clean permanent HWID spoof. If you get stuck, contact support at <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">discord.gg/bgA3BAHATm</a>.</p>
+
+        <div class="callout">
+          <h3>Important</h3>
+          <p>Follow every step with <strong>100% accuracy</strong>. Skipping steps or doing them out of order is the most common cause of issues.</p>
+        </div>
+
+        <h2 style="font-size:1rem;margin-bottom:1rem;">Your Path</h2>
+        <div class="path-cards">
+          <button type="button" class="path-card" data-goto="windows-reinstall">
+            <span class="path-num">1</span>
+            <span class="path-card-text"><strong>Windows Reinstall</strong><span>Create USB and reinstall Windows</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="windows-setup">
+            <span class="path-num">2</span>
+            <span class="path-card-text"><strong>Windows Setup</strong><span>Complete OOBE without Microsoft login</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="defender">
+            <span class="path-num">3</span>
+            <span class="path-card-text"><strong>Defender &amp; Updates</strong><span>Disable Defender and Windows Update</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="bios">
+            <span class="path-num">4</span>
+            <span class="path-card-text"><strong>BIOS Setup</strong><span>Apply required BIOS settings</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="download-loader">
+            <span class="path-num">5</span>
+            <span class="path-card-text"><strong>Download Loader</strong><span>Install runtimes and download loader</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="spoof-hwid">
+            <span class="path-num">6</span>
+            <span class="path-card-text"><strong>Spoof &amp; Finish</strong><span>Spoof HWID, device setup, after spoofing</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="windows-reinstall" class="guide-section">
+        <h2>Windows Reinstall</h2>
+        <p class="section-desc">We usually recommend using Windows 10, but if you prefer installing Windows 11 our spoofer also supports that.</p>
+
+        <div class="guide-tabs-wrap">
+          <div class="guide-tabs">
+            <button type="button" class="guide-tab active" data-tab="reinstall-usb">Create USB</button>
+            <button type="button" class="guide-tab" data-tab="reinstall-install">Install Windows</button>
+          </div>
+
+          <div class="guide-tab-panel active" data-tab-panel="reinstall-usb">
+            <p class="sub-note"><strong>How to reinstall Windows:</strong> <a href="https://youtu.be/ysHsfT7vJcg" target="_blank" rel="noopener">youtu.be/ysHsfT7vJcg</a></p>
+            <p class="sub-note"><strong>Install Windows 10 ISO:</strong> <a href="https://www.microsoft.com/en-us/software-download/windows10" target="_blank" rel="noopener">microsoft.com/software-download/windows10</a></p>
+            <ol class="guide-steps">
+              <li>Download the <a href="https://www.microsoft.com/en-us/software-download/windows10" target="_blank" rel="noopener">Media Creation Tool</a>, click <strong>Download Now</strong>.</li>
+              <li>Open Media Creation Tool.</li>
+              <li>Select <strong>Create installation media (USB flash drive, DVD or ISO file) for another PC</strong>.</li>
+              <li>Use the recommended options.</li>
+              <li>Select <strong>ISO file</strong>.</li>
+              <li>Select the directory.</li>
+              <li>After the Windows ISO finishes, download <a href="https://github.com/pbatard/rufus/releases/download/v4.5/rufus-4.5.exe" target="_blank" rel="noopener">Rufus</a>.</li>
+              <li>Open Rufus and select the required options.</li>
+              <li>Press <strong>Select</strong> and go to the directory where you downloaded the ISO.</li>
+              <li>Select your USB (8GB+).</li>
+              <li>Select the last two options.</li>
+              <li>Press <strong>OK</strong> and wait for Rufus to complete the USB format.</li>
+              <li>After completed, drag this <a href="https://mega.nz/folder/jMlkxShB#gZH6tedefqJhJ-RxZW7b1g" target="_blank" rel="noopener">MEGA folder</a> inside of the USB.</li>
+            </ol>
+            <p class="sub-note">Your USB stick should look like the guide shows (Windows setup files + MEGA folder).</p>
+            <p class="sub-note">Before continuing, if you are on WiFi make sure to download your WiFi drivers onto the USB. Press <strong>Win + R</strong>, type <strong>msinfo32</strong> to find your motherboard and download drivers from your manufacturer's support site (<a href="https://www.asus.com/support/" target="_blank" rel="noopener">ASUS</a>, <a href="https://www.msi.com/support" target="_blank" rel="noopener">MSI</a>, <a href="https://www.gigabyte.com/Support" target="_blank" rel="noopener">Gigabyte</a>, etc.). Need help? Contact <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">support on Discord</a>.</p>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="reinstall-install">
+            <ol class="guide-steps">
+              <li>Hold <strong>SHIFT</strong> and click <strong>Restart</strong>.</li>
+              <li>Select <strong>Use a device</strong> and select your flash drive.</li>
+              <li>Select <strong>Windows 10 Pro</strong>.</li>
+              <li>Select <strong>I don't have a product key</strong> (if it doesn't show this don't worry).</li>
+              <li>Select <strong>Custom: Install Windows only (advanced)</strong>.</li>
+              <li>Press <strong>SHIFT + F10</strong>.</li>
+              <li>Type <strong>diskpart</strong> into the CMD.</li>
+              <li>Type <strong>select disk #</strong> (# = for every disk number) and <strong>clean</strong> for every disk you have except your flash drive.</li>
+              <li>Your flash drive is likely the last drive listed (do not delete it).</li>
+              <li>Close the CMD and click <strong>Refresh</strong>.</li>
+              <li>Select your main drive and click <strong>Next</strong>.</li>
+              <li>The installation process should start.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="windows-setup" class="guide-section">
+        <h2>Windows Setup</h2>
+        <p class="section-desc">Do these exact steps — don't connect to internet until you've finished the setup.</p>
+
+        <div class="guide-tabs-wrap">
+          <div class="guide-tabs">
+            <button type="button" class="guide-tab active" data-tab="setup-video">Video Guide</button>
+            <button type="button" class="guide-tab" data-tab="setup-rules">Important Rules</button>
+          </div>
+
+          <div class="guide-tab-panel active" data-tab-panel="setup-video">
+            <p class="sub-note"><strong>Follow this video exactly:</strong> <a href="https://streamable.com/8w2pxa" target="_blank" rel="noopener">streamable.com/8w2pxa</a></p>
+            <div class="guide-video">
+              <iframe
+                src="https://streamable.com/e/8w2pxa"
+                title="Windows setup guide"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="setup-rules">
+            <div class="callout callout--warning">
+              <h3>Do not skip</h3>
+              <p>Do <strong>NOT</strong> connect to the internet during Windows setup until the video steps are fully complete.</p>
+            </div>
+            <ol class="guide-steps">
+              <li>Complete setup <strong>offline</strong> — no WiFi or ethernet during OOBE.</li>
+              <li>Do <strong>NOT</strong> sign in with a Microsoft account.</li>
+              <li>Create a local account only.</li>
+              <li>Decline all optional telemetry / privacy prompts where possible.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="defender" class="guide-section">
+        <h2>Disable Windows Defender</h2>
+        <p class="section-desc">Disable Windows Defender manually and with dControl</p>
+
+        <div class="guide-tabs-wrap">
+          <div class="guide-tabs">
+            <button type="button" class="guide-tab active" data-tab="defender-manual">Manual</button>
+            <button type="button" class="guide-tab" data-tab="defender-dcontrol">dControl</button>
+          </div>
+
+          <div class="guide-tab-panel active" data-tab-panel="defender-manual">
+            <ol class="guide-steps">
+              <li>Select <strong>Start</strong> and type <strong>Windows Security</strong>.</li>
+              <li>Select the Windows Security app, go to <strong>Virus &amp; threat protection → Manage settings</strong>.</li>
+              <li>Switch <strong>Real-time protection</strong> to <strong>Off</strong>.</li>
+            </ol>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="defender-dcontrol">
+            <div class="guide-video">
+              <iframe
+                src="https://www.youtube.com/embed/CLIjr7FyxZ8?start=70"
+                title="Windows Defender disable guide"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p class="sub-note"><a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</p>
+            <ol class="guide-steps">
+              <li>Download <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">dControl</a></li>
+              <li>Unzip the files.</li>
+              <li>Run <strong>dControl.exe</strong>.</li>
+              <li>Disable Windows Defender.</li>
+            </ol>
+            <p class="sub-note">Once disabled it will be red — this step has been successfully completed.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="windows-updates" class="guide-section">
+        <h2>Disable Windows Updates</h2>
+        <ol class="guide-steps">
+          <li>Download <a href="https://1747526905-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FIRlbgGEe6FZJRx7luQsK%2Fuploads%2Fnw7IXNyBm4O8MaKr94cJ%2FUpdate%20Blocker.zip?alt=media&token=658c03b1-f99a-4830-836d-d562a904559d" target="_blank" rel="noopener">Windows Update Blocker</a>.</li>
+          <li>Unzip the files.</li>
+          <li>Run <strong>Wub_x64.exe</strong>.</li>
+          <li>Disable Windows Updates and click <strong>Apply Now</strong>.</li>
+        </ol>
+      </section>
+
+      <section id="bios" class="guide-section">
+        <h2>BIOS Setup</h2>
+        <p class="section-desc">Select your CPU type and motherboard brand, then apply every setting exactly.</p>
+        <p class="sub-note"><strong>Flash BIOS (ONLY REQUIRED FOR VALORANT):</strong> <a href="https://youtu.be/sKMub20CUNI" target="_blank" rel="noopener">youtu.be/sKMub20CUNI</a></p>
+        <p class="sub-note">Enabling TPM &amp; Secure Boot is only needed if you want to play Fortnite tournaments. If you do not have a specific reason to keep them enabled please disable them.</p>
+
+        <p class="cpu-setup-title">Intel CPU Setup</p>
+        <div class="guide-tabs-wrap">
+          <div class="guide-tabs">
+            <button type="button" class="guide-tab active" data-tab="intel-asus">ASUS</button>
+            <button type="button" class="guide-tab" data-tab="intel-msi">MSI</button>
+            <button type="button" class="guide-tab" data-tab="intel-gigabyte">GIGABYTE</button>
+            <button type="button" class="guide-tab" data-tab="intel-other">Other motherboards</button>
+          </div>
+
+          <div class="guide-tab-panel active" data-tab-panel="intel-asus">
+            <ol class="bios-steps">
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>Advanced</code> → <code>CPU Configuration</code> → <code>Intel (VMX) Virtualization Technology</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>VT-d:</strong> <span class="bios-path"><code>Advanced</code> → <code>System Agent (SA) Configuration</code> → <code>VT-d</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Advanced</code> → <code>PCH-FW</code> → <code>TPM Device Solution</code></span> set to <code class="bios-val">Enable Discrete Firmware/TPM</code>. <span class="bios-path"><code>Advanced</code> → <code>Trusted Computing</code> → <code>Security Device Support</code></span> set to <code class="bios-val">Enable</code>.</li>
+              <li><strong>Armoury Crate:</strong> <span class="bios-path"><code>Tool</code> → <code>ASUS Armoury Crate</code> → <code>Download &amp; Install ARMOURY CRATE app</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Boot Configuration</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Secure Boot</code> → <code>OS Type</code></span> set to <code class="bios-val">Other OS</code>.</li>
+            </ol>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="intel-msi">
+            <ol class="bios-steps">
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>OC</code> → <code>CPU Features</code> → <code>Intel Virtualization Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>VT-d:</strong> <span class="bios-path"><code>OC</code> → <code>CPU Features</code> → <code>Intel VT-D Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Trusted Computing</code> → <code>TPM Device Selection</code></span> set to <code class="bios-val">dTPM</code>. <code class="bios-val">Security Device Support</code> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>MSI Driver Utility Installer:</strong> <span class="bios-path"><code>Settings Advanced</code> → <code>MSI Driver Utility Installer</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Boot</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Secure Boot</code> → <code>Secure Boot</code></span> set to <code class="bios-val">Enabled</code>.</li>
+            </ol>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="intel-gigabyte">
+            <ol class="bios-steps">
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>OC</code> → <code>CPU Features</code> → <code>Intel Virtualization Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>VT-d:</strong> <span class="bios-path"><code>OC</code> → <code>CPU Features</code> → <code>Intel VT-D Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Trusted Computing</code> → <code>TPM Device Selection</code></span> set to <code class="bios-val">dTPM</code>. <code class="bios-val">Security Device Support</code> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Utility Installer:</strong> <span class="bios-path"><code>Settings</code> → <code>Advanced</code> → <code>Gigabyte Utilities Downloader</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Boot</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Secure Boot</code> → <code>Secure Boot</code></span> set to <code class="bios-val">Enabled</code>.</li>
+            </ol>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="intel-other">
+            <p class="sub-note">Find and apply the equivalent settings on your board. These must be disabled unless noted:</p>
+            <ol class="bios-steps">
+              <li><strong>Virtualization</strong> (Intel VT-x / VMX) → <code class="bios-val">Disabled</code></li>
+              <li><strong>VT-d</strong> → <code class="bios-val">Disabled</code></li>
+              <li><strong>TPM / fTPM</strong> → configure per guide above</li>
+              <li><strong>Utility / driver installer</strong> → <code class="bios-val">Disabled</code></li>
+              <li><strong>Fast Boot</strong> → <code class="bios-val">Disabled</code></li>
+              <li><strong>Secure Boot</strong> → set per your use case</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="callout callout--warning">
+          <h3>Do not skip any step</h3>
+          <p>Do not even think about skipping any of them — they are 100% crucial.</p>
+        </div>
+
+        <p class="cpu-setup-title">AMD CPU's</p>
+        <div class="guide-tabs-wrap">
+          <div class="guide-tabs">
+            <button type="button" class="guide-tab active" data-tab="amd-asus">ASUS</button>
+            <button type="button" class="guide-tab" data-tab="amd-msi">MSI</button>
+            <button type="button" class="guide-tab" data-tab="amd-gigabyte">GIGABYTE</button>
+            <button type="button" class="guide-tab" data-tab="amd-other">Other motherboards</button>
+          </div>
+
+          <div class="guide-tab-panel active" data-tab-panel="amd-asus">
+            <ol class="bios-steps">
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>Advanced</code> → <code>CPU Configuration</code> → <code>SVM Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>AMD NX Mode:</strong> <span class="bios-path"><code>Advanced</code> → <code>CPU Configuration</code> → <code>NX Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>AMD IOMMU:</strong> <span class="bios-path"><code>Advanced</code> → <code>AMD CBS</code> → <code>IOMMU</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Advanced</code> → <code>AMD fTPM</code> → <code>TPM Device Solution</code></span> set to <code class="bios-val">disable Discrete Firmware/TPM</code>. <span class="bios-path"><code>Advanced</code> → <code>Trusted Computing</code> → <code>Security Device Support</code></span> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Armoury Crate:</strong> <span class="bios-path"><code>Tool</code> → <code>ASUS Armoury Crate</code> → <code>Download &amp; Install ARMOURY CRATE app</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Boot Configuration</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Secure Boot</code> → <code>OS Type</code></span> set to <code class="bios-val">Other OS</code>.</li>
+            </ol>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="amd-msi">
+            <ol class="bios-steps">
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>OC</code> → <code>Advanced CPU Configuration</code> → <code>SVM Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>NX Mode:</strong> <span class="bios-path"><code>OC</code> → <code>Advanced CPU Configuration</code> → <code>NX Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>IOMMU:</strong> <span class="bios-path"><code>OC</code> → <code>Advanced CPU Configuration</code> → <code>AMD CBS</code> → <code>IOMMU</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Trusted Computing</code> → <code>AMD fTPM Switch</code></span> set to <code class="bios-val">AMD CPU fTPM Disabled</code>. <code class="bios-val">Security Device Support</code> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>MSI Driver Utility Installer:</strong> <span class="bios-path"><code>Settings</code> → <code>Advanced</code> → <code>MSI Driver Utility Installer</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Boot</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Secure Boot</code> → <code>Secure Boot</code></span> set to <code class="bios-val">Enabled</code>.</li>
+            </ol>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="amd-gigabyte">
+            <ol class="bios-steps">
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>Tweaker</code> → <code>Advanced CPU Configuration</code> → <code>SVM Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>AMD NX Mode:</strong> <span class="bios-path"><code>Tweaker</code> → <code>CPU Configuration</code> → <code>NX Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>AMD IOMMU:</strong> <span class="bios-path"><code>Settings</code> → <code>Miscellaneous</code> → <code>IOMMU</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> → <code>Miscellaneous</code> → <code>Trusted Platform Module</code></span> set to <code class="bios-val">Enabled</code>. <span class="bios-path"><code>Trusted Computing</code> → <code>Security Device Support</code></span> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Utilities Downloader:</strong> <span class="bios-path"><code>Settings</code> → <code>IO Ports</code> → <code>Gigabyte Utilities Downloader Configuration</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Secure Boot</code> → <code>Secure Boot Enable</code></span> set to <code class="bios-val">Enabled</code>.</li>
+            </ol>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="amd-other">
+            <p class="sub-note">Find and apply the equivalent settings on your board. These must be disabled unless noted:</p>
+            <ol class="bios-steps">
+              <li><strong>SVM Mode</strong> → <code class="bios-val">Disabled</code></li>
+              <li><strong>NX Mode</strong> → <code class="bios-val">Disabled</code></li>
+              <li><strong>IOMMU</strong> → <code class="bios-val">Disabled</code></li>
+              <li><strong>TPM / fTPM</strong> → configure per guide above</li>
+              <li><strong>Utility / driver installer</strong> → <code class="bios-val">Disabled</code></li>
+              <li><strong>Fast Boot</strong> → <code class="bios-val">Disabled</code></li>
+              <li><strong>Secure Boot</strong> → set per your use case</li>
+            </ol>
+          </div>
+        </div>
+
+        <p class="cpu-setup-title">Turn off WiFi &amp; Bluetooth (required)</p>
+        <div class="guide-tabs-wrap">
+          <div class="guide-tabs">
+            <button type="button" class="guide-tab active" data-tab="wifi-asus">ASUS</button>
+            <button type="button" class="guide-tab" data-tab="wifi-msi">MSI</button>
+            <button type="button" class="guide-tab" data-tab="wifi-gigabyte">GIGABYTE</button>
+            <button type="button" class="guide-tab" data-tab="wifi-asrock">ASROCK</button>
+          </div>
+
+          <div class="guide-tab-panel active" data-tab-panel="wifi-asus">
+            <ol class="bios-steps">
+              <li><span class="bios-path"><code>ADVANCED</code> → <code>ONBOARD DEVICES CONFIGS</code> → <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
+            </ol>
+          </div>
+          <div class="guide-tab-panel" data-tab-panel="wifi-msi">
+            <ol class="bios-steps">
+              <li><span class="bios-path"><code>ADVANCED</code> → <code>INTEGRATED PERIPHERALS</code> → <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
+            </ol>
+          </div>
+          <div class="guide-tab-panel" data-tab-panel="wifi-gigabyte">
+            <ol class="bios-steps">
+              <li><span class="bios-path"><code>ADVANCED/PERIPHERALS</code> → <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
+            </ol>
+          </div>
+          <div class="guide-tab-panel" data-tab-panel="wifi-asrock">
+            <ol class="bios-steps">
+              <li><span class="bios-path"><code>ADVANCED</code> → <code>CHIPSET CONFIGURATION</code> → <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
+            </ol>
+          </div>
+        </div>
+
+        <p class="sub-note">Disable <strong>CSM</strong> in your BIOS Boot tab (failure to do so will cause serials to revert).</p>
+      </section>
+
+      <section id="download-loader" class="guide-section">
+        <h2>Download Loader</h2>
+        <p class="section-desc">Install dependencies, then download the spoofer loader</p>
+
+        <div class="guide-tabs-wrap">
+          <div class="guide-tabs">
+            <button type="button" class="guide-tab active" data-tab="loader-vc">Visual C++</button>
+            <button type="button" class="guide-tab" data-tab="loader-dx">DirectX</button>
+            <button type="button" class="guide-tab" data-tab="loader-file">Loader</button>
+          </div>
+
+          <div class="guide-tab-panel active" data-tab-panel="loader-vc">
+            <p class="sub-note"><a href="https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/" target="_blank" rel="noopener">Download Visual C++ Redistributable Runtimes All-In-One</a></p>
+            <ol class="guide-steps">
+              <li>Download <a href="https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/" target="_blank" rel="noopener">Visual C++ runtimes</a> above.</li>
+              <li>Unzip the file.</li>
+              <li>Run <strong>install_all.bat</strong> as administrator.</li>
+              <li>Restart PC.</li>
+            </ol>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="loader-dx">
+            <p class="sub-note"><a href="https://www.microsoft.com/en-US/download/details.aspx?id=35" target="_blank" rel="noopener">Download DirectX Runtimes</a></p>
+            <ol class="guide-steps">
+              <li>Download <a href="https://www.microsoft.com/en-US/download/details.aspx?id=35" target="_blank" rel="noopener">DirectX</a> above.</li>
+              <li>Uncheck <strong>Install the Bing Bar</strong>.</li>
+              <li>Click Next until finished.</li>
+            </ol>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="loader-file">
+            <p class="sub-note"><strong>Download Loader:</strong> <a href="https://gofile.io/d/s826DW" target="_blank" rel="noopener">gofile.io/d/s826DW</a></p>
+            <p class="sub-note">For the spoofer to run correctly, confirm the BIOS settings are correct to avoid issues.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="spoof-hwid" class="guide-section">
+        <h2>Spoof HWID</h2>
+        <p class="section-desc">Run the <a href="https://gofile.io/d/s826DW" target="_blank" rel="noopener">loader</a> and apply the permanent spoof</p>
+
+        <ol class="guide-steps">
+          <li>Run <a href="https://gofile.io/d/s826DW" target="_blank" rel="noopener">loader</a>.</li>
+          <li>Enter key (check <strong>Remember me</strong>).</li>
+          <li>Login.</li>
+          <li class="guide-steps-divider"><strong>SPOOF HWID</strong> — Enable GPU spoofing for FiveM only; not recommended for other games.</li>
+          <li>Press <strong>UEFI Spoof</strong>.</li>
+          <li>Choose your motherboard and click <strong>Spoof</strong> (if you have a different motherboard press <strong>Other</strong>).</li>
+          <li>Restart your PC.</li>
+          <li>Run <a href="https://gofile.io/d/s826DW" target="_blank" rel="noopener">loader</a> &amp; login.</li>
+          <li>Click <strong>Serial Checker</strong> to compare your serials.</li>
+          <li>Now do the <strong><a href="#" data-goto="device-setup">Device Setup</a></strong> section.</li>
+        </ol>
+
+        <p class="sub-note">This is how it should look if you used UEFI spoof (and had GPU spoofing enabled).</p>
+        <p class="sub-note">This is how it should look if you don't load with a driver (regular spoof).</p>
+      </section>
+
+      <section id="device-setup" class="guide-section">
+        <h2>Device Setup (Required)</h2>
+        <p class="section-desc">Clean up hidden devices and fix monitor serials</p>
+
+        <div class="guide-tabs-wrap">
+          <div class="guide-tabs">
+            <button type="button" class="guide-tab active" data-tab="device-hidden">Hidden Devices</button>
+            <button type="button" class="guide-tab" data-tab="device-monitor">Monitor Serials</button>
+          </div>
+
+          <div class="guide-tab-panel active" data-tab-panel="device-hidden">
+            <p class="sub-note">Open Device Manager and enable <strong>View → Show hidden devices</strong>.</p>
+            <p class="sub-note">Now, delete every single thing that is grey (not only disks, everything).</p>
+          </div>
+
+          <div class="guide-tab-panel" data-tab-panel="device-monitor" hidden>
+            <ol class="guide-steps">
+              <li>Download CRU (Custom Resolution Utility) from your <a href="https://gofile.io/d/s826DW" target="_blank" rel="noopener">loader package</a> or <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">support on Discord</a>.</li>
+              <li>Disable G-SYNC if your monitor supports it (important or you will black screen).</li>
+              <li>Follow the video to change serials for all your monitors: <a href="https://streamable.com/6ibjqa" target="_blank" rel="noopener">streamable.com/6ibjqa</a></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="after-spoofing" class="guide-section">
+        <h2>After Spoofing</h2>
+        <ol class="guide-steps">
+          <li>After you have spoofed and checked your serials have changed, run the cleanup tool from your <a href="https://gofile.io/d/s826DW" target="_blank" rel="noopener">loader download</a>.</li>
+          <li>Choose option <strong>1</strong> (this will delete the loader and spoofing cache).</li>
+          <li>Once done delete <strong>CleanSpooferTraces.exe</strong>.</li>
+          <li>Do not log into any 3rd party software that requires login (Logitech G HUB, GeForce Experience, Razer, Medal, Microsoft, OneDrive, Steel Series).</li>
+          <li>Use VPN for 10–14 days after spoofing (<a href="https://windscribe.com/" target="_blank" rel="noopener">Windscribe WireGuard</a> or <a href="https://www.ipvanish.com/" target="_blank" rel="noopener">IP Vanish</a>).</li>
+          <li>Do not log into the account that got a 24-hour ban before/VPN kick; always use a new one (Fortnite).</li>
+          <li>When you see pop ups for spoofed games press cancel / X on the top right.</li>
+        </ol>
+      </section>
+
+      <section id="troubleshooting" class="guide-section">
+        <h2>Troubleshooting</h2>
+        <p class="section-desc">Common issues and quick fixes</p>
+        <ol class="guide-steps">
+          <li>Make sure antivirus and Windows Defender are completely disabled — see <a href="fix-antivirus.html">antivirus fix</a> or <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">download dControl</a>.</li>
+          <li>Confirm all BIOS settings were applied correctly — serials reverting usually means CSM is still enabled.</li>
+          <li>Restart your PC after spoofing if the guide instructs you to.</li>
+        </ol>
+        <p class="sub-note">For more fixes, see the <a href="common-fixes.html">Common Fixes</a> page or contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/bg-animation.js"></script>
+  <script src="js/welcome-modal.js"></script>
+  <script src="js/guide.js"></script>
+</body>
+</html>
