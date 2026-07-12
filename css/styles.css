@@ -1050,6 +1050,60 @@ body.modal-open {
   transform: translateX(3px);
 }
 
+button.fix-link-card {
+  width: 100%;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.fix-link-card--gold {
+  border-color: rgba(245, 158, 11, 0.45);
+  background: linear-gradient(160deg, rgba(66, 48, 12, 0.55) 0%, rgba(28, 20, 12, 0.85) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(253, 230, 138, 0.08),
+    0 0 0 1px rgba(245, 158, 11, 0.08);
+}
+
+.fix-link-card--gold:hover {
+  border-color: rgba(251, 191, 36, 0.65);
+  background: linear-gradient(160deg, rgba(82, 58, 14, 0.65) 0%, rgba(36, 26, 12, 0.9) 100%);
+}
+
+.fix-link-card--gold h3 {
+  color: #fde68a;
+}
+
+.fix-link-card--gold .fix-cta {
+  color: #fbbf24;
+}
+
+.service-modal__panel--gold {
+  border-color: rgba(245, 158, 11, 0.35);
+  background: linear-gradient(160deg, rgba(40, 30, 14, 0.98) 0%, rgba(16, 12, 8, 0.98) 100%);
+}
+
+.service-modal__badge--gold {
+  border-color: rgba(245, 158, 11, 0.4);
+  background: rgba(120, 53, 15, 0.4);
+  color: #fde68a;
+}
+
+.service-modal__title--gold {
+  color: #fef3c7;
+}
+
+.service-modal__support--gold {
+  border-color: rgba(245, 158, 11, 0.4);
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.28) 0%, rgba(180, 83, 9, 0.18) 100%);
+  color: #fef3c7;
+}
+
+.service-modal__support--gold:hover {
+  border-color: rgba(251, 191, 36, 0.55);
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.38) 0%, rgba(180, 83, 9, 0.26) 100%);
+}
+
 .fix-section-help {
   margin-top: 0.5rem;
   padding-top: 2rem;

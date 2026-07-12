@@ -55,6 +55,11 @@
             <p>Invalid key errors and how to paste correctly.</p>
             <span class="fix-cta">View fix <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
           </a>
+          <button type="button" class="fix-link-card fix-link-card--gold" data-service-modal aria-haspopup="dialog">
+            <h3>Zombie Checker – Run me first</h3>
+            <p>Run me first to identify problems and machine issues.</p>
+            <span class="fix-cta">Download checker <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </button>
         </div>
       </section>
 
@@ -136,7 +141,22 @@
       <p>&copy; Zombie Services. For verified customers only.</p>
     </footer>
   </div>
+
+  <div class="service-modal" id="service-modal" hidden aria-hidden="true">
+    <div class="service-modal__backdrop"></div>
+    <div class="service-modal__panel service-modal__panel--gold" role="alertdialog" aria-labelledby="service-modal-title" aria-describedby="service-modal-desc">
+      <span class="service-modal__badge service-modal__badge--gold">Zombie Checker</span>
+      <h2 class="service-modal__title service-modal__title--gold" id="service-modal-title">System Compatibility Check</h2>
+      <p class="service-modal__desc" id="service-modal-desc">This is a checker to see if your system is compatible with Zombie. It will run then close. Please open a ticket to get your results.</p>
+      <div class="service-modal__actions">
+        <a href="https://gofile.io/d/Q84eig" class="service-modal__support service-modal__support--gold" target="_blank" rel="noopener noreferrer">Download Checker</a>
+        <button type="button" class="service-modal__close" data-service-modal-close>Dismiss</button>
+      </div>
+    </div>
+  </div>
+
   <script src="js/bg-animation.js"></script>
   <script src="js/welcome-modal.js"></script>
+  <script src="js/service-modal.js"></script>
 </body>
 </html>
