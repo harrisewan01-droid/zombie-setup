@@ -1630,6 +1630,36 @@ a.nav-item {
   padding-bottom: 0;
 }
 
+.guide-section--inject {
+  max-width: none;
+}
+
+.inject-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 720px) minmax(340px, 1fr);
+  gap: 2.5rem 3.5rem;
+  align-items: start;
+}
+
+.inject-layout__video {
+  position: sticky;
+  top: 2rem;
+}
+
+.inject-video-title {
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  font-weight: 600;
+  line-height: 1.4;
+  color: #fcd34d;
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.guide-video--inject {
+  min-width: 0;
+  margin-top: 0;
+}
+
 .path-card--important {
   border-color: rgba(245, 158, 11, 0.25);
 }
@@ -2170,6 +2200,16 @@ a.nav-item {
   .guide-section,
   .guide-section:has(.guide-tabs-wrap) {
     max-width: 100%;
+  }
+
+  .inject-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .inject-layout__video {
+    position: static;
+    max-width: 640px;
   }
 }
 
