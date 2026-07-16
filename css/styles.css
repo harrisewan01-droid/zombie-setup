@@ -1632,32 +1632,45 @@ a.nav-item {
 
 .guide-section--inject {
   max-width: none;
+  width: 100%;
 }
 
 .inject-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 720px) minmax(340px, 1fr);
-  gap: 2.5rem 3.5rem;
-  align-items: start;
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(3.5rem, 9vw, 8rem);
+  width: 100%;
+}
+
+.inject-layout__steps {
+  flex: 0 0 480px;
+  width: 480px;
+  max-width: 100%;
 }
 
 .inject-layout__video {
   position: sticky;
   top: 2rem;
+  flex: 1 1 0;
+  min-width: min(100%, 420px);
+  max-width: 920px;
+  margin-left: auto;
 }
 
 .inject-video-title {
-  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  font-size: clamp(1.15rem, 1.6vw, 1.45rem);
   font-weight: 600;
   line-height: 1.4;
   color: #fcd34d;
-  margin-bottom: 1rem;
+  margin-bottom: 1.15rem;
   letter-spacing: -0.01em;
 }
 
 .guide-video--inject {
+  width: 100%;
   min-width: 0;
   margin-top: 0;
+  aspect-ratio: 16 / 9;
 }
 
 .path-card--important {
@@ -2203,13 +2216,19 @@ a.nav-item {
   }
 
   .inject-layout {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     gap: 2rem;
+  }
+
+  .inject-layout__steps {
+    flex: none;
+    width: 100%;
   }
 
   .inject-layout__video {
     position: static;
-    max-width: 640px;
+    max-width: none;
+    margin-left: 0;
   }
 }
 
