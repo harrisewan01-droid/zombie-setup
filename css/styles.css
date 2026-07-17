@@ -1730,6 +1730,12 @@ a.nav-item {
   font-family: inherit;
 }
 
+.config-credit {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(139, 114, 184, 0.12);
+}
+
 .guide-content {
   flex: 1;
   margin-left: 300px;
