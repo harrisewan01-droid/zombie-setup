@@ -1684,7 +1684,7 @@ a.nav-item {
 }
 
 .config-panel {
-  padding: clamp(1.5rem, 3vw, 2rem);
+  padding: clamp(2.25rem, 4vw, 3.25rem);
   border-radius: var(--radius-lg);
   border: 1px solid rgba(139, 114, 184, 0.2);
   background: rgba(18, 14, 28, 0.72);
@@ -1701,8 +1701,8 @@ a.nav-item {
 
 .config-panel__badge {
   display: inline-block;
-  margin-bottom: 0.85rem;
-  padding: 0.3rem 0.65rem;
+  margin-bottom: 1.35rem;
+  padding: 0.35rem 0.75rem;
   border-radius: 999px;
   border: 1px solid rgba(245, 158, 11, 0.4);
   background: rgba(120, 53, 15, 0.4);
@@ -1716,27 +1716,27 @@ a.nav-item {
 .config-panel h2 {
   font-size: clamp(1.35rem, 2.5vw, 1.85rem);
   color: #fef3c7;
-  margin-bottom: 0.75rem;
+  margin-bottom: 1.15rem;
   letter-spacing: -0.03em;
 }
 
 .config-panel__lead {
   color: var(--text-secondary);
-  font-size: 0.95rem;
-  line-height: 1.65;
-  max-width: 46rem;
-  margin-bottom: 1.75rem;
+  font-size: 0.98rem;
+  line-height: 1.8;
+  max-width: 42rem;
+  margin-bottom: 3rem;
 }
 
 .config-panel__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  margin-bottom: 1.75rem;
+  gap: 1.75rem;
+  margin-bottom: 3rem;
 }
 
 .config-panel__block {
-  padding: 1.15rem 1.25rem;
+  padding: 1.75rem 1.85rem;
   border-radius: var(--radius);
   border: 1px solid rgba(245, 158, 11, 0.18);
   background: rgba(0, 0, 0, 0.18);
@@ -1745,7 +1745,7 @@ a.nav-item {
 .config-panel__block h3 {
   font-size: 0.95rem;
   color: #fde68a;
-  margin-bottom: 0.85rem;
+  margin-bottom: 1.35rem;
 }
 
 .config-spec-list {
@@ -1756,11 +1756,11 @@ a.nav-item {
 
 .config-spec-list li {
   position: relative;
-  padding-left: 1rem;
-  margin-bottom: 0.65rem;
+  padding-left: 1.2rem;
+  margin-bottom: 1.1rem;
   color: var(--text-secondary);
-  font-size: 0.9rem;
-  line-height: 1.55;
+  font-size: 0.92rem;
+  line-height: 1.75;
 }
 
 .config-spec-list li:last-child {
@@ -1771,7 +1771,7 @@ a.nav-item {
   content: "";
   position: absolute;
   left: 0;
-  top: 0.55rem;
+  top: 0.62rem;
   width: 0.35rem;
   height: 0.35rem;
   border-radius: 50%;
@@ -1779,21 +1779,26 @@ a.nav-item {
 }
 
 .config-panel__load {
-  padding: 1.25rem 1.35rem;
+  padding: 2rem 2.1rem;
   border-radius: var(--radius);
   border: 1px solid rgba(245, 158, 11, 0.22);
   background: rgba(0, 0, 0, 0.22);
-  margin-bottom: 1.25rem;
+  margin-bottom: 0;
 }
 
 .config-panel__load h3 {
   font-size: 0.95rem;
   color: #fde68a;
-  margin-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
 }
 
 .config-load-steps {
-  margin-bottom: 1.15rem;
+  margin-bottom: 2rem;
+  padding: 0.85rem 1.5rem 1.1rem;
+}
+
+.config-load-steps li {
+  padding: 1.05rem 0;
 }
 
 .config-panel kbd {
@@ -1811,7 +1816,7 @@ a.nav-item {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.75rem 1.25rem;
+  padding: 0.95rem 1.6rem;
   border-radius: var(--radius);
   border: 1px solid rgba(245, 158, 11, 0.45);
   background: linear-gradient(135deg, rgba(245, 158, 11, 0.28) 0%, rgba(180, 83, 9, 0.18) 100%);
@@ -1829,10 +1834,17 @@ a.nav-item {
 }
 
 .config-panel__note {
-  margin: 0;
+  margin: 2.5rem 0 0;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(245, 158, 11, 0.16);
   color: rgba(254, 243, 199, 0.82);
-  font-size: 0.88rem;
-  line-height: 1.6;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  max-width: 42rem;
+}
+
+.guide-section:has(.config-panel) {
+  max-width: 860px;
 }
 
 .guide-content {
