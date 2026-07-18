@@ -29,6 +29,7 @@
         <button type="button" class="nav-item" data-section="defender">Windows Defender</button>
         <button type="button" class="nav-item" data-section="windows-updates">Windows Updates</button>
         <button type="button" class="nav-item" data-section="bios">BIOS Setup</button>
+        <button type="button" class="nav-item" data-section="winrar">Install WinRAR</button>
         <button type="button" class="nav-item" data-section="download-loader">Download Loader</button>
 
         <p class="nav-group">Spoofing</p>
@@ -74,13 +75,18 @@
             <span class="path-card-text"><strong>BIOS Setup</strong><span>Apply required BIOS settings</span></span>
             <span class="path-arrow">→</span>
           </button>
-          <button type="button" class="path-card" data-goto="download-loader">
+          <button type="button" class="path-card" data-goto="winrar">
             <span class="path-num">5</span>
+            <span class="path-card-text"><strong>Install WinRAR</strong><span>Install WinRAR and learn how to extract files</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="download-loader">
+            <span class="path-num">6</span>
             <span class="path-card-text"><strong>Download Loader</strong><span>Install runtimes and download loader</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="spoof-hwid">
-            <span class="path-num">6</span>
+            <span class="path-num">7</span>
             <span class="path-card-text"><strong>Spoof &amp; Finish</strong><span>Spoof HWID, device setup, after spoofing</span></span>
             <span class="path-arrow">→</span>
           </button>
@@ -381,6 +387,17 @@
         </div>
 
         <p class="sub-note">Disable <strong>CSM</strong> in your BIOS Boot tab (failure to do so will cause serials to revert).</p>
+      </section>
+
+      <section id="winrar" class="guide-section">
+        <h2>Install WinRAR</h2>
+        <p class="section-desc">Install WinRAR before downloading or extracting any setup files.</p>
+        <ol class="guide-steps">
+          <li>Download the WinRAR installer — <a href="https://gofile.io/d/XBT4xV" target="_blank" rel="noopener">gofile.io/d/XBT4xV</a></li>
+          <li>Run the installer and follow the on-screen prompts to complete the installation.</li>
+          <li>For future archive files, right-click the downloaded file, select <strong>Open with WinRAR</strong>, then choose <strong>Extract Here</strong> or <strong>Extract to [folder name]</strong>.</li>
+        </ol>
+        <p class="sub-note">Always extract an archive before running any files contained inside it.</p>
       </section>
 
       <section id="download-loader" class="guide-section">
