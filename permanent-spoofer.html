@@ -22,6 +22,7 @@
       <nav>
         <p class="nav-group">Setup</p>
         <button type="button" class="nav-item active" data-section="welcome">Welcome</button>
+        <button type="button" class="nav-item" data-section="winrar">Install WinRAR</button>
         <button type="button" class="nav-item" data-section="windows-reinstall">Windows Reinstall</button>
         <button type="button" class="nav-item" data-section="windows-setup">Windows Setup</button>
 
@@ -29,7 +30,6 @@
         <button type="button" class="nav-item" data-section="defender">Windows Defender</button>
         <button type="button" class="nav-item" data-section="windows-updates">Windows Updates</button>
         <button type="button" class="nav-item" data-section="bios">BIOS Setup</button>
-        <button type="button" class="nav-item" data-section="winrar">Install WinRAR</button>
         <button type="button" class="nav-item" data-section="download-loader">Download Loader</button>
 
         <p class="nav-group">Spoofing</p>
@@ -55,29 +55,29 @@
 
         <h2 style="font-size:1rem;margin-bottom:1rem;">Your Path</h2>
         <div class="path-cards">
-          <button type="button" class="path-card" data-goto="windows-reinstall">
+          <button type="button" class="path-card" data-goto="winrar">
             <span class="path-num">1</span>
+            <span class="path-card-text"><strong>Install WinRAR</strong><span>Install WinRAR and learn how to extract files</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="windows-reinstall">
+            <span class="path-num">2</span>
             <span class="path-card-text"><strong>Windows Reinstall</strong><span>Create USB and reinstall Windows</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="windows-setup">
-            <span class="path-num">2</span>
+            <span class="path-num">3</span>
             <span class="path-card-text"><strong>Windows Setup</strong><span>Complete OOBE without Microsoft login</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="defender">
-            <span class="path-num">3</span>
+            <span class="path-num">4</span>
             <span class="path-card-text"><strong>Defender &amp; Updates</strong><span>Disable Defender and Windows Update</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="bios">
-            <span class="path-num">4</span>
-            <span class="path-card-text"><strong>BIOS Setup</strong><span>Apply required BIOS settings</span></span>
-            <span class="path-arrow">→</span>
-          </button>
-          <button type="button" class="path-card" data-goto="winrar">
             <span class="path-num">5</span>
-            <span class="path-card-text"><strong>Install WinRAR</strong><span>Install WinRAR and learn how to extract files</span></span>
+            <span class="path-card-text"><strong>BIOS Setup</strong><span>Apply required BIOS settings</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="download-loader">
@@ -91,6 +91,17 @@
             <span class="path-arrow">→</span>
           </button>
         </div>
+      </section>
+
+      <section id="winrar" class="guide-section">
+        <h2>Install WinRAR</h2>
+        <p class="section-desc">Install WinRAR before downloading or extracting any setup files.</p>
+        <ol class="guide-steps">
+          <li>Download the WinRAR installer — <a href="https://gofile.io/d/XBT4xV" target="_blank" rel="noopener">gofile.io/d/XBT4xV</a></li>
+          <li>Run the installer and follow the on-screen prompts to complete the installation.</li>
+          <li>For future archive files, right-click the downloaded file, select <strong>Open with WinRAR</strong>, then choose <strong>Extract Here</strong> or <strong>Extract to [folder name]</strong>.</li>
+        </ol>
+        <p class="sub-note">Always extract an archive before running any files contained inside it.</p>
       </section>
 
       <section id="windows-reinstall" class="guide-section">
@@ -387,17 +398,6 @@
         </div>
 
         <p class="sub-note">Disable <strong>CSM</strong> in your BIOS Boot tab (failure to do so will cause serials to revert).</p>
-      </section>
-
-      <section id="winrar" class="guide-section">
-        <h2>Install WinRAR</h2>
-        <p class="section-desc">Install WinRAR before downloading or extracting any setup files.</p>
-        <ol class="guide-steps">
-          <li>Download the WinRAR installer — <a href="https://gofile.io/d/XBT4xV" target="_blank" rel="noopener">gofile.io/d/XBT4xV</a></li>
-          <li>Run the installer and follow the on-screen prompts to complete the installation.</li>
-          <li>For future archive files, right-click the downloaded file, select <strong>Open with WinRAR</strong>, then choose <strong>Extract Here</strong> or <strong>Extract to [folder name]</strong>.</li>
-        </ol>
-        <p class="sub-note">Always extract an archive before running any files contained inside it.</p>
       </section>
 
       <section id="download-loader" class="guide-section">
