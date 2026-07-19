@@ -29,6 +29,7 @@
 
         <p class="nav-group">Hydra</p>
         <button type="button" class="nav-item" data-section="video">Video Tutorial</button>
+        <button type="button" class="nav-item nav-item--important" data-section="overlay">Setup Overlay (Required)</button>
         <button type="button" class="nav-item" data-section="inject">Injecting the Cheat</button>
 
         <p class="nav-group">Support</p>
@@ -64,8 +65,13 @@
             <span class="path-card-text"><strong>Video Tutorial</strong><span>Review the complete launch sequence</span></span>
             <span class="path-arrow">→</span>
           </button>
-          <button type="button" class="path-card" data-goto="inject">
+          <button type="button" class="path-card path-card--important" data-goto="overlay">
             <span class="path-num">4</span>
+            <span class="path-card-text"><strong>Setup Overlay (Required)</strong><span>Configure Discord before injecting Hydra</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="inject">
+            <span class="path-num">5</span>
             <span class="path-card-text"><strong>Inject Hydra</strong><span>Start the loader and launch ARC Raiders</span></span>
             <span class="path-arrow">→</span>
           </button>
@@ -116,6 +122,32 @@
           <li>Confirm WinRAR is installed and the Hydra archive has been fully extracted.</li>
           <li>Keep the video open while completing the injection steps.</li>
           <li>Pause after each action and verify that your screen matches the tutorial before continuing.</li>
+        </ol>
+      </section>
+
+      <section id="overlay" class="guide-section">
+        <h2>Setting Up Overlay <span class="required-label">Required</span></h2>
+        <p class="section-desc">Hydra requires Discord's hardware acceleration and in-game overlay to be configured before injection.</p>
+
+        <div class="callout callout--required">
+          <h3>Required before loading</h3>
+          <p>Discord must be running as Administrator with its overlay enabled before you load or inject Hydra.</p>
+        </div>
+
+        <h3 class="inject-subheading">1. Enable Hardware Acceleration</h3>
+        <ol class="guide-steps">
+          <li>Open Discord and select <strong>User Settings</strong> using the gear icon.</li>
+          <li>Open <strong>Advanced</strong> and turn on <strong>Hardware Acceleration</strong>.</li>
+          <li>If the option is not visible, search for it using the Discord settings search.</li>
+          <li>Restart Discord after changing the setting.</li>
+        </ol>
+
+        <h3 class="inject-subheading">2. Enable the Discord Overlay</h3>
+        <ol class="guide-steps">
+          <li>Close Discord completely.</li>
+          <li>Right-click Discord and choose <strong>Run as administrator</strong>.</li>
+          <li>Open Discord settings and enable <strong>In-Game Overlay</strong>.</li>
+          <li>Keep all Discord overlay options enabled before loading Hydra.</li>
         </ol>
       </section>
 
