@@ -2296,6 +2296,128 @@ a.nav-item {
   text-decoration: underline;
 }
 
+.troubleshooting-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+}
+
+.troubleshooting-item {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--purple-border);
+  border-radius: 12px;
+  background: rgba(14, 11, 20, 0.58);
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.troubleshooting-item[open] {
+  border-color: rgba(167, 139, 219, 0.3);
+  background: rgba(22, 18, 32, 0.76);
+}
+
+.troubleshooting-item summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 3.25rem;
+  padding: 0.85rem 3rem 0.85rem 1rem;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.45;
+  cursor: pointer;
+  list-style: none;
+  overflow-wrap: anywhere;
+  transition: color var(--transition), background var(--transition);
+}
+
+.troubleshooting-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.troubleshooting-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  width: 1.6rem;
+  height: 1.6rem;
+  display: grid;
+  place-items: center;
+  transform: translateY(-50%);
+  border: 1px solid rgba(167, 139, 219, 0.2);
+  border-radius: 7px;
+  background: rgba(139, 111, 191, 0.1);
+  color: var(--purple-accent);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.troubleshooting-item[open] summary {
+  color: #fff;
+  background: rgba(139, 111, 191, 0.08);
+  border-bottom: 1px solid rgba(139, 114, 184, 0.12);
+}
+
+.troubleshooting-item[open] summary::after {
+  content: "−";
+}
+
+.troubleshooting-answer {
+  padding: 1rem 1.1rem 1.15rem;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.troubleshooting-answer p,
+.troubleshooting-answer ol,
+.troubleshooting-answer ul,
+.troubleshooting-answer code {
+  margin-bottom: 0.8rem;
+}
+
+.troubleshooting-answer > *:last-child {
+  margin-bottom: 0;
+}
+
+.troubleshooting-answer ol,
+.troubleshooting-answer ul {
+  padding-left: 1.25rem;
+}
+
+.troubleshooting-answer li {
+  margin-bottom: 0.45rem;
+}
+
+.troubleshooting-answer strong {
+  color: var(--text-primary);
+}
+
+.troubleshooting-answer a {
+  color: var(--purple-accent);
+  text-decoration: none;
+}
+
+.troubleshooting-answer code {
+  display: block;
+  width: 100%;
+  padding: 0.7rem 0.8rem;
+  overflow-x: auto;
+  border: 1px solid rgba(139, 114, 184, 0.16);
+  border-radius: 8px;
+  background: rgba(8, 6, 12, 0.6);
+  color: #e9d5ff;
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
 @media (max-width: 1024px) {
   .guide-content {
     padding: 2rem 1.75rem 3rem;

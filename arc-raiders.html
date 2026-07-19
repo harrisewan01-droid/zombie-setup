@@ -211,16 +211,124 @@
 
       <section id="troubleshooting" class="guide-section">
         <h2>Troubleshooting</h2>
-        <p class="section-desc">Resolve the most common Hydra setup and launch problems.</p>
-        <ol class="guide-steps">
-          <li><strong>Loader will not open:</strong> confirm the archive was fully extracted and run one loader instance as administrator.</li>
-          <li><strong>License rejected:</strong> copy the key directly from your Zombie ticket, remove extra spaces, and check that the subscription is active.</li>
-          <li><strong>Loader remains on waiting:</strong> close ARC Raiders and the loader, restart Windows, then repeat the injection order once.</li>
-          <li><strong>No watermark:</strong> set ARC Raiders to borderless or windowed fullscreen and temporarily close unrelated overlays or recording tools.</li>
-          <li><strong>Game crashes:</strong> restore default game graphics settings, verify the game files, and make sure the loader version is current.</li>
-          <li><strong>BIOS or boot problem:</strong> load your motherboard's optimized defaults and contact the motherboard manufacturer if Windows still does not start.</li>
-        </ol>
-        <p class="sub-note">Still stuck? Do not keep retrying. Send a screenshot of the exact error to <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Zombie support</a> or review <a href="common-fixes.html">Common Fixes</a>.</p>
+        <p class="section-desc">Select the issue that matches what you see, then follow the dropdown steps in order.</p>
+
+        <div class="troubleshooting-list">
+          <details class="troubleshooting-item">
+            <summary>Laggy ESP?</summary>
+            <div class="troubleshooting-answer">
+              <p>Reduce the demand ARC Raiders places on your CPU and GPU so the overlay has enough resources to render smoothly.</p>
+              <ol>
+                <li>In the cheat menu, cap the overlay to approximately <strong>50–80 FPS</strong>.</li>
+                <li>Lower demanding game settings such as texture quality, shadows, anti-aliasing, field of view, and post-processing.</li>
+                <li>Restart the game after applying the new graphics settings.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Restarting Loop When Loading the Bypass</summary>
+            <div class="troubleshooting-answer">
+              <p>One or two restarts are normally expected during the first bypass installation. If the same prompt continues after that, work through these checks.</p>
+              <ol>
+                <li>Restart Windows manually, reopen the loader as Administrator, and try once more.</li>
+                <li>Open <strong>Task Manager → Performance → CPU</strong> and confirm that Virtualization shows as <strong>Enabled</strong>.</li>
+                <li>Open <strong>Turn Windows features on or off</strong>, confirm Hyper-V is enabled, then restart the PC.</li>
+                <li>Close VMware, VirtualBox, Android emulators, WSL2, and any running Hyper-V virtual machines before loading.</li>
+              </ol>
+              <p>To repair Hyper-V, open Command Prompt as Administrator and run:</p>
+              <code>DISM /Online /Enable-Feature /All /FeatureName:Microsoft-Hyper-V</code>
+              <code>bcdedit /set hypervisorlaunchtype auto</code>
+              <code>DISM /Online /Cleanup-Image /RestoreHealth
+sfc /scannow</code>
+              <p>Restart the PC after the commands finish.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Process Not Found / Process Open Error</summary>
+            <div class="troubleshooting-answer">
+              <p>Close Discord completely, then right-click Discord and select <strong>Run as administrator</strong>. Confirm Discord is open before loading Hydra.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Cheat Overlay or Menu Does Not Appear</summary>
+            <div class="troubleshooting-answer">
+              <ol>
+                <li>Open ARC Raiders graphics settings.</li>
+                <li>Change the display mode to <strong>Borderless</strong> or <strong>Windowed Fullscreen</strong>.</li>
+                <li>Close the game and repeat the injection process.</li>
+                <li>At the main menu, press <strong>F1</strong>, wait for the beep, then press <strong>Insert</strong>.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Failed to Connect</summary>
+            <div class="troubleshooting-answer">
+              <ol>
+                <li>Check that your internet connection is stable and restart the loader.</li>
+                <li>Run the loader as Administrator and verify that its link came from Zombie support.</li>
+                <li>If your network blocks the connection, test another trusted network or a reputable VPN such as Cloudflare WARP.</li>
+                <li>Press <strong>Win + R</strong>, enter <strong>winver</strong>, and send your Windows version with the error screenshot to Zombie support.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Anti-Cheat Running Error</summary>
+            <div class="troubleshooting-answer">
+              <p>Load Hydra before launching ARC Raiders. Close other games and their anti-cheat clients, restart the PC, then repeat the normal load order.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Discord Overlay Not Found</summary>
+            <div class="troubleshooting-answer">
+              <ol>
+                <li>Return to <a href="#" data-goto="overlay">Setup Overlay (Required)</a>.</li>
+                <li>Confirm Hardware Acceleration and In-Game Overlay are enabled.</li>
+                <li>Restart Discord as Administrator before loading Hydra.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>How to Enable CPU Virtualization</summary>
+            <div class="troubleshooting-answer">
+              <p>Enter your BIOS and enable Intel Virtualization Technology, Intel VMX, AMD-V, or SVM Mode. The exact name and location depend on the motherboard.</p>
+              <ul>
+                <li><strong>ASUS:</strong> Advanced → CPU Configuration → Intel VMX or SVM Mode.</li>
+                <li><strong>MSI:</strong> OC → CPU Features → Intel Virtualization Technology or SVM Mode.</li>
+                <li><strong>Gigabyte:</strong> Tweaker → Advanced CPU Settings → SVM Mode or Intel Virtualization Technology.</li>
+                <li><strong>Dell:</strong> Virtualization Support → Virtualization → Enable.</li>
+              </ul>
+              <p>Save the BIOS changes, restart Windows, and confirm the status in Task Manager.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Secure Boot Configuration</summary>
+            <div class="troubleshooting-answer">
+              <p>Secure Boot menus vary by motherboard. Check the official support guide for your exact model before changing it. If Windows stops booting, restore the previous value or load optimized defaults.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>BitLocker Recovery Screen</summary>
+            <div class="troubleshooting-answer">
+              <p>A firmware or Hyper-V change can trigger BitLocker recovery. Do not erase or format the drive.</p>
+              <ol>
+                <li>Retrieve the recovery key from the Microsoft account associated with the PC.</li>
+                <li>Enter the matching 48-digit key shown for the device.</li>
+                <li>After Windows starts, back up the recovery key before making more BIOS changes.</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+
+        <p class="sub-note">Still stuck? Send a screenshot of the exact error and your Windows version to <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Zombie support</a>.</p>
       </section>
     </main>
   </div>
