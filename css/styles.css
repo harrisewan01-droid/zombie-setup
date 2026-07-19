@@ -1601,6 +1601,10 @@ a.nav-item {
   margin-top: 0;
 }
 
+.guide-section .guide-steps + .inject-subheading {
+  margin-top: 1.75rem;
+}
+
 .inject-desc {
   margin-bottom: 1rem;
 }
