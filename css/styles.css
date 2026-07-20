@@ -1866,6 +1866,34 @@ a.nav-item {
   color: #fca5a5;
 }
 
+.callout--alert {
+  border-color: rgba(239, 68, 68, 0.65);
+  background: rgba(127, 29, 29, 0.45);
+  padding: 1.35rem 1.5rem;
+  margin-bottom: 1.75rem;
+  text-align: center;
+}
+
+.callout--alert-text {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fecaca;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.callout--alert a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.callout--alert a:hover {
+  color: #fca5a5;
+}
+
 .cpu-setup-title {
   font-size: 0.72rem;
   font-weight: 700;
