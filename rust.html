@@ -24,6 +24,7 @@
         <button type="button" class="nav-item active" data-section="welcome">Welcome</button>
 
         <p class="nav-group">Pre-Inject</p>
+        <button type="button" class="nav-item" data-section="winrar">Install WinRAR</button>
         <button type="button" class="nav-item" data-section="defender">Windows Defender</button>
         <button type="button" class="nav-item" data-section="dependencies">All In One</button>
 
@@ -51,22 +52,38 @@
 
         <h2 style="font-size:1rem;margin-bottom:1rem;">Your Personalized Path</h2>
         <div class="path-cards">
-          <button type="button" class="path-card" data-goto="defender">
+          <button type="button" class="path-card" data-goto="winrar">
             <span class="path-num">1</span>
+            <span class="path-card-text"><strong>Install WinRAR</strong><span>Install WinRAR and learn how to extract files</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="defender">
+            <span class="path-num">2</span>
             <span class="path-card-text"><strong>Windows Defender</strong><span>Watch the video guide to disable Defender</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="dependencies">
-            <span class="path-num">2</span>
+            <span class="path-num">3</span>
             <span class="path-card-text"><strong>All In One</strong><span>Install runtimes &amp; DirectX with Verse Installer</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="inject">
-            <span class="path-num">3</span>
+            <span class="path-num">4</span>
             <span class="path-card-text"><strong>Inject</strong><span>Load the cheat into Rust</span></span>
             <span class="path-arrow">→</span>
           </button>
         </div>
+      </section>
+
+      <section id="winrar" class="guide-section">
+        <h2>Install WinRAR</h2>
+        <p class="section-desc">Install WinRAR before downloading or extracting any setup files.</p>
+        <ol class="guide-steps">
+          <li>Download the WinRAR installer — <a href="https://gofile.io/d/XBT4xV" target="_blank" rel="noopener">gofile.io/d/XBT4xV</a></li>
+          <li>Run the installer and follow the on-screen prompts to complete the installation.</li>
+          <li>For future archive files, right-click the downloaded file, select <strong>Open with WinRAR</strong>, then choose <strong>Extract Here</strong> or <strong>Extract to [folder name]</strong>.</li>
+        </ol>
+        <p class="sub-note">Always extract an archive before running any files contained inside it.</p>
       </section>
 
       <section id="defender" class="guide-section">
@@ -82,7 +99,7 @@
         </div>
         <p class="sub-note"><a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</p>
         <ol class="guide-steps">
-          <li>Download <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">dControl</a></li>
+          <li>Download <a href="https://www.sordum.org/downloads/?st-defender-control" target="_blank" rel="noopener">dControl</a></li>
           <li>Unzip the files and run <strong>dControl.exe</strong> as administrator.</li>
           <li>Disable Windows Defender.</li>
         </ol>
@@ -111,11 +128,9 @@
 
         <h3 class="inject-subheading">Loader</h3>
         <ol class="guide-steps guide-steps--inject">
-          <li>Install the loader from your download link — <a href="https://gofile.io/d/viNeqj" target="_blank" rel="noopener">gofile.io/d/viNeqj</a></li>
-          <li>Open the loader as administrator.</li>
-          <li>Enter your license key (found in your ticket or email, format: XXXX-XXXX-XXXX-XXXX).</li>
-          <li>Press <strong>Load module</strong>.</li>
-          <li>Open <strong>Notepad</strong> if the loader tells you to.</li>
+          <li>Download your key here — <a href="https://cheezit.life/" target="_blank" rel="noopener">cheezit.life</a></li>
+          <li>After you open it, create an account with any username and password. <strong>DO NOT FORGET THEM.</strong></li>
+          <li>Press <strong>Inject</strong>.</li>
           <li>Open <strong>Rust</strong>.</li>
         </ol>
         <p class="sub-note">When you have launched Rust you should see the "zombiecheats.com" watermark in the top left corner.</p>

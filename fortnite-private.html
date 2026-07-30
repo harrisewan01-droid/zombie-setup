@@ -24,11 +24,13 @@
         <button type="button" class="nav-item active" data-section="welcome">Welcome</button>
 
         <p class="nav-group">Pre-Inject</p>
+        <button type="button" class="nav-item" data-section="winrar">Install WinRAR</button>
         <button type="button" class="nav-item" data-section="defender">Windows Defender</button>
         <button type="button" class="nav-item" data-section="dependencies">All In One</button>
 
         <p class="nav-group">Injection</p>
         <button type="button" class="nav-item" data-section="inject">How to Inject</button>
+        <button type="button" class="nav-item nav-item--important" data-section="config">Recommended Config</button>
 
         <p class="nav-group">In-Game</p>
         <button type="button" class="nav-item" data-section="menu">Open / Close Menu</button>
@@ -51,22 +53,43 @@
 
         <h2 style="font-size:1rem;margin-bottom:1rem;">Your Personalized Path</h2>
         <div class="path-cards">
-          <button type="button" class="path-card" data-goto="defender">
+          <button type="button" class="path-card" data-goto="winrar">
             <span class="path-num">1</span>
+            <span class="path-card-text"><strong>Install WinRAR</strong><span>Install WinRAR and learn how to extract files</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="defender">
+            <span class="path-num">2</span>
             <span class="path-card-text"><strong>Windows Defender</strong><span>Watch the video guide to disable Defender</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="dependencies">
-            <span class="path-num">2</span>
+            <span class="path-num">3</span>
             <span class="path-card-text"><strong>All In One</strong><span>Install runtimes &amp; DirectX with Verse Installer</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="inject">
-            <span class="path-num">3</span>
+            <span class="path-num">4</span>
             <span class="path-card-text"><strong>Inject</strong><span>Load the cheat into Fortnite</span></span>
             <span class="path-arrow">→</span>
           </button>
+          <button type="button" class="path-card" data-goto="config">
+            <span class="path-num">5</span>
+            <span class="path-card-text"><strong>Recommended Config</strong><span>Legit UD setup — qualified to Division 2</span></span>
+            <span class="path-arrow">→</span>
+          </button>
         </div>
+      </section>
+
+      <section id="winrar" class="guide-section">
+        <h2>Install WinRAR</h2>
+        <p class="section-desc">Install WinRAR before downloading or extracting any setup files.</p>
+        <ol class="guide-steps">
+          <li>Download the WinRAR installer — <a href="https://gofile.io/d/XBT4xV" target="_blank" rel="noopener">gofile.io/d/XBT4xV</a></li>
+          <li>Run the installer and follow the on-screen prompts to complete the installation.</li>
+          <li>For future archive files, right-click the downloaded file, select <strong>Open with WinRAR</strong>, then choose <strong>Extract Here</strong> or <strong>Extract to [folder name]</strong>.</li>
+        </ol>
+        <p class="sub-note">Always extract an archive before running any files contained inside it.</p>
       </section>
 
       <section id="defender" class="guide-section">
@@ -82,7 +105,7 @@
         </div>
         <p class="sub-note"><a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</p>
         <ol class="guide-steps">
-          <li>Download <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">dControl</a></li>
+          <li>Download <a href="https://www.sordum.org/downloads/?st-defender-control" target="_blank" rel="noopener">dControl</a></li>
           <li>Unzip the files and run <strong>dControl.exe</strong> as administrator.</li>
           <li>Disable Windows Defender.</li>
         </ol>
@@ -93,7 +116,7 @@
         <h2>All In One — Runtimes &amp; DirectX</h2>
         <p class="section-desc">Install Visual C++ Runtimes and DirectX using the Verse Dependencies Installer</p>
         <ol class="guide-steps">
-          <li>Download the Verse Dependencies Installer — <a href="https://gofile.io/d/ZxkqZJ" target="_blank" rel="noopener">gofile.io/d/ZxkqZJ</a></li>
+          <li>Download the Verse Dependencies Installer — <a href="https://gofile.io/d/6NBDf3" target="_blank" rel="noopener">gofile.io/d/6NBDf3</a></li>
           <li>Extract the download, open the installer, and press <strong>START</strong>.</li>
           <li>The first run installs <strong>Visual C++ Runtimes</strong>. Follow the on-screen prompts and wait for it to finish.</li>
           <li>Once the runtimes are installed, press <strong>START</strong> again to install <strong>DirectX</strong>.</li>
@@ -105,31 +128,85 @@
         </figure>
       </section>
 
-      <section id="inject" class="guide-section">
-        <h2>How to Inject the Cheats</h2>
-        <p class="section-desc">Step-by-step instructions on how to inject the cheat into Fortnite</p>
+      <section id="inject" class="guide-section guide-section--inject">
+        <div class="inject-layout">
+          <div class="inject-layout__steps">
+            <h2>How to Inject the Cheats</h2>
+            <p class="section-desc">Step-by-step instructions on how to inject the cheat into Fortnite</p>
 
-        <p class="section-header-important">Important</p>
-        <h3 class="inject-subheading">Setup Instructions</h3>
-        <p class="section-desc inject-desc">Complete this first before using the loader</p>
+            <div class="callout callout--warning callout--alert">
+              <p class="callout--alert-text">IF YOU ARE EXPERIENCING PC NOT BOOTING/RESTARTING PLEASE GO TO THE <a href="#" data-goto="troubleshooting">TROUBLESHOOTING PAGE</a></p>
+            </div>
 
-        <ol class="guide-steps guide-steps--inject">
-          <li>Enable <strong>CPU Virtualization</strong> in your BIOS before loading.</li>
-          <li>On the first launch, your PC will reboot automatically.</li>
-          <li>After the reboot, launch again using the same procedure as before.</li>
-          <li>The second launch should load successfully.</li>
-          <li class="guide-steps-divider" aria-hidden="true">
-            <h3 class="inject-subheading">Loader</h3>
-            <p class="section-desc inject-desc">After completing the setup above</p>
-          </li>
-          <li>Install the loader from your download link — <a href="https://gofile.io/d/kp66ZL" target="_blank" rel="noopener">gofile.io/d/kp66ZL</a></li>
-          <li>Open the loader as administrator.</li>
-          <li>Enter your license key (found in your ticket or email, format: XXXX-XXXX-XXXX-XXXX).</li>
-          <li>Press <strong>Load module</strong>.</li>
-          <li>Open <strong>Notepad</strong> if the loader tells you to.</li>
-          <li>Open <strong>Fortnite</strong>.</li>
+            <p class="section-header-important">Important</p>
+            <h3 class="inject-subheading">Setup Instructions</h3>
+            <p class="section-desc inject-desc">Complete this first before using the loader</p>
+
+            <ol class="guide-steps guide-steps--inject">
+              <li>Enable <strong>CPU Virtualization</strong> in your BIOS before loading.</li>
+              <li>On the first launch, your PC will reboot automatically.</li>
+              <li>After the reboot, launch again using the same procedure as before.</li>
+              <li>The second launch should load successfully.</li>
+              <li class="guide-steps-divider" aria-hidden="true">
+                <h3 class="inject-subheading">Loader</h3>
+                <p class="section-desc inject-desc">After completing the setup above</p>
+                <p class="sub-note"><strong>Loader:</strong> <a href="https://gofile.io/d/cJKwqE" target="_blank" rel="noopener">gofile.io/d/cJKwqE</a></p>
+              </li>
+              <li>Install the loader from the Loader link above.</li>
+              <li>Open the loader as administrator.</li>
+              <li>Enter your license key (found in your ticket or email, format: XXXX-XXXX-XXXX-XXXX).</li>
+              <li>Press <strong>Load module</strong>.</li>
+              <li>Open <strong>Notepad</strong> if the loader tells you to.</li>
+              <li>Open <strong>Fortnite</strong>.</li>
+            </ol>
+            <p class="sub-note">When you have launched Fortnite you should see the "zombiecheats.com" watermark in the top left corner.</p>
+          </div>
+
+          <aside class="inject-layout__video">
+            <h3 class="inject-video-title">How to Inject, Video Guide please watch.</h3>
+            <div class="guide-video guide-video--inject">
+              <iframe
+                src="https://streamable.com/e/yc04xw"
+                title="Fortnite Private inject guide"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p class="sub-note"><a href="https://streamable.com/yc04xw" target="_blank" rel="noopener">Watch on Streamable</a> if the video does not load.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="config" class="guide-section">
+        <h2>Recommended Legit Config</h2>
+        <p class="section-desc">A battle-tested setup tuned for legit gameplay, strong UD safety, and competitive ranked performance. This config has been used extensively and is highly recommended.</p>
+
+        <h3 class="config-subheading">Combat Profile</h3>
+        <ul class="config-details">
+          <li><strong>Playstyle:</strong> Legit config with UD-focused tuning</li>
+          <li><strong>Aimbot key:</strong> <kbd>ALT</kbd></li>
+          <li><strong>Shotgun:</strong> Semi-rage with <strong>Triggerbot enabled</strong></li>
+          <li><strong>Ranked tested:</strong> Qualified up to <strong>Division 2</strong></li>
+        </ul>
+
+        <h3 class="config-subheading">Visuals &amp; Performance</h3>
+        <ul class="config-details">
+          <li><strong>Loot ESP:</strong> Optimized for best performance and minimal FPS impact</li>
+          <li><strong>Visuals:</strong> Clean, minimal overlay — adjust in-menu to your preference</li>
+          <li><strong>Stability:</strong> Balanced settings for long sessions without unnecessary overhead</li>
+        </ul>
+
+        <h3 class="config-subheading">How to Load the Config</h3>
+        <ol class="guide-steps">
+          <li>Download <strong>default.ig</strong> — <a href="configs/default.ig" download="default.ig">download here</a>.</li>
+          <li>Open the in-game menu with <strong>Insert</strong>.</li>
+          <li>Go to the <strong>End</strong> tab.</li>
+          <li>Press <strong>Load Config</strong>.</li>
+          <li>Select and apply <strong>default.ig</strong>.</li>
         </ol>
-        <p class="sub-note">When you have launched Fortnite you should see the "zombiecheats.com" watermark in the top left corner.</p>
+
+        <p class="sub-note">This is the config we recommend for Fortnite Private. It delivers a strong balance of performance, clarity, and safety — and it is the setup we trust for ranked play.</p>
+        <p class="sub-note config-credit">Thanks to <strong>Ras</strong> for making this config.</p>
       </section>
 
       <section id="menu" class="guide-section">
@@ -151,6 +228,7 @@
         <ol class="guide-steps">
           <li>If you experience a reboot loop, CPU Virtualization is most likely not enabled.</li>
           <li>If the issue continues after enabling Virtualization, try turning on <strong>Hyper-V</strong> in Windows and test again.</li>
+          <li><strong>Disable Secure Boot</strong> in your BIOS. Restart your PC and press <strong>Delete</strong> or <strong>F2</strong> while it boots to enter the BIOS. Go to <strong>Boot</strong> or <strong>Security</strong> settings and set <strong>Secure Boot</strong> to <strong>Disabled</strong>, then save and exit. If Windows stops booting after a BIOS change, load optimized defaults in the BIOS.</li>
           <li>Make sure your game is <strong><a href="fix-fortnite-inject-crash.html">windowed fullscreen</a></strong>.</li>
         </ol>
         <p class="sub-note">For more fixes, see the <a href="common-fixes.html">Common Fixes</a> page or contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>

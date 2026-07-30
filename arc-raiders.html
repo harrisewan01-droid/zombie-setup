@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arc Raiders Software - Zombie Services</title>
+  <title>ARC Raiders Hydra Setup - Zombie Services</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -23,15 +23,15 @@
         <p class="nav-group">Setup</p>
         <button type="button" class="nav-item active" data-section="welcome">Welcome</button>
 
-        <p class="nav-group">Pre-Inject</p>
-        <button type="button" class="nav-item" data-section="defender">Windows Defender</button>
+        <p class="nav-group nav-group--important">Important</p>
+        <button type="button" class="nav-item" data-section="winrar">Install WinRAR</button>
         <button type="button" class="nav-item" data-section="dependencies">All In One</button>
+        <button type="button" class="nav-item" data-section="bios">BIOS Setup</button>
 
-        <p class="nav-group">Injection</p>
-        <button type="button" class="nav-item" data-section="inject">How to Inject</button>
-
-        <p class="nav-group">In-Game</p>
-        <button type="button" class="nav-item" data-section="menu">Open / Close Menu</button>
+        <p class="nav-group">Hydra</p>
+        <button type="button" class="nav-item" data-section="video">Video Tutorial</button>
+        <button type="button" class="nav-item nav-item--important" data-section="overlay">Setup Overlay (Required)</button>
+        <button type="button" class="nav-item" data-section="inject">Injecting the Cheat</button>
 
         <p class="nav-group">Support</p>
         <button type="button" class="nav-item" data-section="troubleshooting">Troubleshooting</button>
@@ -41,107 +41,294 @@
 
     <main class="guide-content">
       <section id="welcome" class="guide-section active">
-        <h1>Welcome to <span class="accent">Arc Raiders</span></h1>
-        <p class="guide-lead">Your personalized Arc Raiders Private setup guide is ready. This guide provides step-by-step instructions for setting up Arc Raiders Private. Simply follow along to avoid any issues. If you have questions or encounter a problem not covered under fixes, reach out at <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">discord.gg/bgA3BAHATm</a>.</p>
+        <h1>How to Set Up <span class="accent">ARC Raiders Hydra</span></h1>
+        <p class="guide-lead">Welcome to the Zombie Hydra setup guide. Complete each section in order before launching ARC Raiders. If an issue is not covered under troubleshooting, contact <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Zombie support</a>.</p>
 
         <div class="callout">
-          <h3>Important</h3>
-          <p>Follow every step with <strong>100% accuracy</strong>. Skipping steps or doing them out of order is the most common cause of issues. If you get stuck, contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>
+          <h3>Before you begin</h3>
+          <p>Read the complete guide first, keep your license key ready, and only use files supplied through your official Zombie order or support ticket.</p>
         </div>
 
-        <h2 style="font-size:1rem;margin-bottom:1rem;">Your Personalized Path</h2>
+        <h2 style="font-size:1rem;margin-bottom:1rem;">Setup path</h2>
         <div class="path-cards">
-          <button type="button" class="path-card" data-goto="defender">
+          <button type="button" class="path-card" data-goto="winrar">
             <span class="path-num">1</span>
-            <span class="path-card-text"><strong>Windows Defender</strong><span>Watch the video guide to disable Defender</span></span>
+            <span class="path-card-text"><strong>Install WinRAR</strong><span>Prepare and extract the downloaded archive</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="dependencies">
             <span class="path-num">2</span>
-            <span class="path-card-text"><strong>All In One</strong><span>Install runtimes &amp; DirectX with Verse Installer</span></span>
+            <span class="path-card-text"><strong>All In One</strong><span>Install the required runtimes and DirectX</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="bios">
+            <span class="path-num">3</span>
+            <span class="path-card-text"><strong>BIOS Setup</strong><span>Check the required firmware settings</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="video">
+            <span class="path-num">4</span>
+            <span class="path-card-text"><strong>Video Tutorial</strong><span>Review the complete launch sequence</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card path-card--important" data-goto="overlay">
+            <span class="path-num">5</span>
+            <span class="path-card-text"><strong>Setup Overlay (Required)</strong><span>Configure Discord before injecting Hydra</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="inject">
-            <span class="path-num">3</span>
-            <span class="path-card-text"><strong>Inject</strong><span>Load the cheat into Arc Raiders</span></span>
+            <span class="path-num">6</span>
+            <span class="path-card-text"><strong>Inject Hydra</strong><span>Start the loader and launch ARC Raiders</span></span>
             <span class="path-arrow">→</span>
           </button>
         </div>
       </section>
 
-      <section id="defender" class="guide-section">
-        <h2>Disabling Windows Defender</h2>
-        <p class="section-desc">Follow the video guide below to disable Windows Defender with dControl</p>
-        <div class="guide-video">
-          <iframe
-            src="https://www.youtube.com/embed/CLIjr7FyxZ8?start=70"
-            title="Windows Defender disable guide"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <p class="sub-note"><a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</p>
+      <section id="winrar" class="guide-section">
+        <h2>Install WinRAR</h2>
+        <p class="section-desc">Install WinRAR before downloading or extracting any setup files.</p>
         <ol class="guide-steps">
-          <li>Download <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">dControl</a></li>
-          <li>Unzip the files and run <strong>dControl.exe</strong> as administrator.</li>
-          <li>Disable Windows Defender.</li>
+          <li>Download the WinRAR installer — <a href="https://gofile.io/d/XBT4xV" target="_blank" rel="noopener">gofile.io/d/XBT4xV</a></li>
+          <li>Run the installer and follow the on-screen prompts to complete the installation.</li>
+          <li>For future archive files, right-click the downloaded file, select <strong>Open with WinRAR</strong>, then choose <strong>Extract Here</strong> or <strong>Extract to [folder name]</strong>.</li>
         </ol>
-        <p class="sub-note">Once disabled it will be red — this step has been successfully completed and you can advance to the next pre-inject step.</p>
+        <p class="sub-note">Always extract an archive before running any files contained inside it.</p>
       </section>
 
       <section id="dependencies" class="guide-section">
         <h2>All In One — Runtimes &amp; DirectX</h2>
-        <p class="section-desc">Install Visual C++ Runtimes and DirectX using the Verse Dependencies Installer</p>
+        <p class="section-desc">Install the required Visual C++ runtimes and DirectX components before continuing.</p>
         <ol class="guide-steps">
-          <li>Download the Verse Dependencies Installer — <a href="https://gofile.io/d/ZxkqZJ" target="_blank" rel="noopener">gofile.io/d/ZxkqZJ</a></li>
-          <li>Extract the download, open the installer, and press <strong>START</strong>.</li>
-          <li>The first run installs <strong>Visual C++ Runtimes</strong>. Follow the on-screen prompts and wait for it to finish.</li>
-          <li>Once the runtimes are installed, press <strong>START</strong> again to install <strong>DirectX</strong>.</li>
-          <li>After both installs are complete, you are finished with this section — move on to the next step.</li>
+          <li>Download the All In One installer — <a href="https://gofile.io/d/6NBDf3" target="_blank" rel="noopener">gofile.io/d/6NBDf3</a>.</li>
+          <li>Extract the downloaded archive with WinRAR.</li>
+          <li>Open the installer and click <strong>START</strong> to install the Visual C++ runtimes.</li>
+          <li>Follow the on-screen prompts and wait for the runtime installation to finish.</li>
+          <li>Open the installer again and click <strong>START</strong> to install DirectX.</li>
+          <li>Restart your PC after both installations are complete.</li>
         </ol>
         <figure class="guide-figure">
-          <img class="guide-image" src="images/verse-installer.png" alt="Verse Dependencies Installer — press START">
-          <figcaption>Press START in the Verse Installer. Run once for runtimes, then again for DirectX.</figcaption>
+          <img class="guide-image" src="images/verse-installer.png" alt="All In One dependencies installer">
+          <figcaption>Run the installer once for the runtimes, then again for DirectX.</figcaption>
         </figure>
       </section>
 
-      <section id="inject" class="guide-section">
-        <h2>How to Inject the Cheats</h2>
-        <p class="section-desc">Step-by-step instructions on how to inject the cheat into Arc Raiders</p>
-
-        <h3 class="inject-subheading">Loader</h3>
-        <ol class="guide-steps guide-steps--inject">
-          <li>Install the loader from your download link — <a href="https://gofile.io/d/viNeqj" target="_blank" rel="noopener">gofile.io/d/viNeqj</a></li>
-          <li>Open the loader as administrator.</li>
-          <li>Enter your license key (found in your ticket or email, format: XXXX-XXXX-XXXX-XXXX).</li>
-          <li>Press <strong>Load module</strong>.</li>
-          <li>Open <strong>Notepad</strong> if the loader tells you to.</li>
-          <li>Open <strong>Arc Raiders</strong>.</li>
+      <section id="bios" class="guide-section">
+        <h2>BIOS Setup</h2>
+        <p class="section-desc">Confirm your motherboard firmware is using a supported, secure configuration before opening Hydra.</p>
+        <div class="callout callout--warning">
+          <h3>Use your motherboard manual</h3>
+          <p>BIOS labels differ by manufacturer. Do not flash firmware or change an unfamiliar setting without checking the support page for your exact motherboard model.</p>
+        </div>
+        <ol class="guide-steps">
+          <li>Restart the PC and repeatedly press <strong>Delete</strong> or <strong>F2</strong> while it starts to enter the BIOS.</li>
+          <li>Confirm the system is booting in <strong>UEFI</strong> mode rather than Legacy/CSM mode.</li>
+          <li>Keep <strong>Secure Boot</strong> and <strong>TPM</strong> enabled unless Zombie support gives a documented requirement for your exact board.</li>
+          <li>Leave CPU virtualization and IOMMU settings at their normal defaults unless another application you use requires a specific value.</li>
+          <li>Choose <strong>Save &amp; Exit</strong>, allow Windows to start, and continue to the video tutorial.</li>
         </ol>
-        <p class="sub-note">When you have launched Arc Raiders you should see the "zombiecheats.com" watermark in the top left corner.</p>
+        <p class="sub-note">If Windows stops booting after a BIOS change, return to the BIOS and load the manufacturer's optimized defaults.</p>
       </section>
 
-      <section id="menu" class="guide-section">
-        <h2>How to Open and Close the Menu</h2>
-        <p class="section-desc">Step-by-step instructions on how to open and close the menu</p>
+      <section id="video" class="guide-section">
+        <h2>Video Tutorial</h2>
+        <p class="section-desc">Watch the full Hydra setup walkthrough before starting the loader.</p>
+        <div class="guide-video">
+          <iframe
+            src="https://www.youtube.com/embed/HfFjz-olobA"
+            title="ARC Raiders Hydra setup tutorial"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="sub-note"><a href="https://www.youtube.com/watch?v=HfFjz-olobA" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</p>
         <ol class="guide-steps">
-          <li>To open / close the menu press the <strong>Insert</strong> key.</li>
-          <li>Click on the different tabs on the menu to enable / disable features to your preference.</li>
+          <li>Confirm WinRAR is installed and the Hydra archive has been fully extracted.</li>
+          <li>Keep the video open while completing the injection steps.</li>
+          <li>Pause after each action and verify that your screen matches the tutorial before continuing.</li>
         </ol>
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Don't have the Insert key?</h3>
-        <p class="sub-note">If you don't have the Insert key because of a 60% keyboard or smaller keyboard, use Windows' on-screen keyboard by pressing <strong>Win + Ctrl + O</strong>.</p>
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Menu not showing up?</h3>
-        <p class="sub-note">Check the <a href="#" data-goto="troubleshooting">Troubleshooting</a> section or visit <a href="common-fixes.html">Common Fixes</a>.</p>
+      </section>
+
+      <section id="overlay" class="guide-section">
+        <h2>Setting Up Overlay <span class="required-label">Required</span></h2>
+        <p class="section-desc">Hydra requires Discord's hardware acceleration and in-game overlay to be configured before injection.</p>
+
+        <div class="callout callout--required">
+          <h3>Required before loading</h3>
+          <p>Discord must be running as Administrator with its overlay enabled before you load or inject Hydra.</p>
+        </div>
+
+        <h3 class="inject-subheading">1. Enable Hardware Acceleration</h3>
+        <ol class="guide-steps">
+          <li>Open Discord and select <strong>User Settings</strong> using the gear icon.</li>
+          <li>Open <strong>Advanced</strong> and turn on <strong>Hardware Acceleration</strong>.</li>
+          <li>If the option is not visible, search for it using the Discord settings search.</li>
+          <li>Restart Discord after changing the setting.</li>
+        </ol>
+
+        <h3 class="inject-subheading">2. Enable the Discord Overlay</h3>
+        <ol class="guide-steps">
+          <li>Close Discord completely.</li>
+          <li>Right-click Discord and choose <strong>Run as administrator</strong>.</li>
+          <li>Open Discord settings and enable <strong>In-Game Overlay</strong>.</li>
+          <li>Keep all Discord overlay options enabled before loading Hydra.</li>
+        </ol>
+      </section>
+
+      <section id="inject" class="guide-section">
+        <h2>How To Inject Into ARC Raiders</h2>
+        <p class="section-desc">Follow each stage in order to install the bypass and load the cheat.</p>
+
+        <h3 class="inject-subheading">1. Download &amp; Run the Loader</h3>
+        <ol class="guide-steps">
+          <li>Download the loader from <a href="https://flosense.xyz/" target="_blank" rel="noopener">flosense.xyz</a>.</li>
+          <li>Run the loader as <strong>Administrator</strong>.</li>
+          <li>Log in by entering your license key.</li>
+        </ol>
+
+        <h3 class="inject-subheading">2. Ensure Discord Is Open as Administrator</h3>
+        <ol class="guide-steps">
+          <li>Close Discord completely.</li>
+          <li>Reopen Discord as <strong>Administrator</strong>.</li>
+        </ol>
+
+        <h3 class="inject-subheading">3. Load the Cheat</h3>
+        <ol class="guide-steps">
+          <li>Click <strong>Load</strong>.</li>
+          <li>The first time you load the cheat, a popup will ask, <strong>"Do you want to load the bypass?"</strong> Click <strong>Yes</strong>.</li>
+          <li>After your PC restarts, reopen the loader and load the cheat again. Your PC will usually restart one or two times while the bypass is installed.</li>
+          <li>After the bypass is installed, click <strong>Load</strong> again.</li>
+          <li>When the loader tells you to press F1 in the ARC Raiders menu, launch the game from Steam or Xbox.</li>
+        </ol>
+
+        <h3 class="inject-subheading">4. In-Game: Open the Menu</h3>
+        <ol class="guide-steps guide-steps--inject">
+          <li>At the ARC Raiders main menu, press <strong>F1</strong>.</li>
+          <li>The cheat will begin injecting. You can follow its progress in the top-right corner of the screen.</li>
+          <li>When injection is complete, you will hear a beep.</li>
+          <li>Press <strong>Insert</strong> to open the cheat menu.</li>
+        </ol>
       </section>
 
       <section id="troubleshooting" class="guide-section">
         <h2>Troubleshooting</h2>
-        <p class="section-desc">Common issues and quick fixes</p>
-        <ol class="guide-steps">
-          <li>Make sure your game is <strong><a href="fix-fortnite-inject-crash.html">windowed fullscreen</a></strong>.</li>
-          <li>Make sure antivirus is completely disabled.</li>
-        </ol>
-        <p class="sub-note">For more fixes, see the <a href="common-fixes.html">Common Fixes</a> page or contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>
+        <p class="section-desc">Select the issue that matches what you see, then follow the dropdown steps in order.</p>
+
+        <div class="troubleshooting-list">
+          <details class="troubleshooting-item">
+            <summary>Laggy ESP?</summary>
+            <div class="troubleshooting-answer">
+              <p>Reduce the demand ARC Raiders places on your CPU and GPU so the overlay has enough resources to render smoothly.</p>
+              <ol>
+                <li>In the cheat menu, cap the overlay to approximately <strong>50–80 FPS</strong>.</li>
+                <li>Lower demanding game settings such as texture quality, shadows, anti-aliasing, field of view, and post-processing.</li>
+                <li>Restart the game after applying the new graphics settings.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Restarting Loop When Loading the Bypass</summary>
+            <div class="troubleshooting-answer">
+              <p>One or two restarts are normally expected during the first bypass installation. If the same prompt continues after that, work through these checks.</p>
+              <ol>
+                <li>Restart Windows manually, reopen the loader as Administrator, and try once more.</li>
+                <li>Open <strong>Task Manager → Performance → CPU</strong> and confirm that Virtualization shows as <strong>Enabled</strong>.</li>
+                <li>Open <strong>Turn Windows features on or off</strong>, confirm Hyper-V is enabled, then restart the PC.</li>
+                <li>Close VMware, VirtualBox, Android emulators, WSL2, and any running Hyper-V virtual machines before loading.</li>
+              </ol>
+              <p>To repair Hyper-V, open Command Prompt as Administrator and run:</p>
+              <code>DISM /Online /Enable-Feature /All /FeatureName:Microsoft-Hyper-V</code>
+              <code>bcdedit /set hypervisorlaunchtype auto</code>
+              <code>DISM /Online /Cleanup-Image /RestoreHealth
+sfc /scannow</code>
+              <p>Restart the PC after the commands finish.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Process Not Found / Process Open Error</summary>
+            <div class="troubleshooting-answer">
+              <p>Close Discord completely, then right-click Discord and select <strong>Run as administrator</strong>. Confirm Discord is open before loading Hydra.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Cheat Overlay or Menu Does Not Appear</summary>
+            <div class="troubleshooting-answer">
+              <ol>
+                <li>Open ARC Raiders graphics settings.</li>
+                <li>Change the display mode to <strong>Borderless</strong> or <strong>Windowed Fullscreen</strong>.</li>
+                <li>Close the game and repeat the injection process.</li>
+                <li>At the main menu, press <strong>F1</strong>, wait for the beep, then press <strong>Insert</strong>.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Failed to Connect</summary>
+            <div class="troubleshooting-answer">
+              <ol>
+                <li>Check that your internet connection is stable and restart the loader.</li>
+                <li>Run the loader as Administrator and verify that its link came from Zombie support.</li>
+                <li>If your network blocks the connection, test another trusted network or a reputable VPN such as Cloudflare WARP.</li>
+                <li>Press <strong>Win + R</strong>, enter <strong>winver</strong>, and send your Windows version with the error screenshot to Zombie support.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Anti-Cheat Running Error</summary>
+            <div class="troubleshooting-answer">
+              <p>Load Hydra before launching ARC Raiders. Close other games and their anti-cheat clients, restart the PC, then repeat the normal load order.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Discord Overlay Not Found</summary>
+            <div class="troubleshooting-answer">
+              <ol>
+                <li>Return to <a href="#" data-goto="overlay">Setup Overlay (Required)</a>.</li>
+                <li>Confirm Hardware Acceleration and In-Game Overlay are enabled.</li>
+                <li>Restart Discord as Administrator before loading Hydra.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>How to Enable CPU Virtualization</summary>
+            <div class="troubleshooting-answer">
+              <p>Enter your BIOS and enable Intel Virtualization Technology, Intel VMX, AMD-V, or SVM Mode. The exact name and location depend on the motherboard.</p>
+              <ul>
+                <li><strong>ASUS:</strong> Advanced → CPU Configuration → Intel VMX or SVM Mode.</li>
+                <li><strong>MSI:</strong> OC → CPU Features → Intel Virtualization Technology or SVM Mode.</li>
+                <li><strong>Gigabyte:</strong> Tweaker → Advanced CPU Settings → SVM Mode or Intel Virtualization Technology.</li>
+                <li><strong>Dell:</strong> Virtualization Support → Virtualization → Enable.</li>
+              </ul>
+              <p>Save the BIOS changes, restart Windows, and confirm the status in Task Manager.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>Secure Boot Configuration</summary>
+            <div class="troubleshooting-answer">
+              <p>Secure Boot menus vary by motherboard. Check the official support guide for your exact model before changing it. If Windows stops booting, restore the previous value or load optimized defaults.</p>
+            </div>
+          </details>
+
+          <details class="troubleshooting-item">
+            <summary>BitLocker Recovery Screen</summary>
+            <div class="troubleshooting-answer">
+              <p>A firmware or Hyper-V change can trigger BitLocker recovery. Do not erase or format the drive.</p>
+              <ol>
+                <li>Retrieve the recovery key from the Microsoft account associated with the PC.</li>
+                <li>Enter the matching 48-digit key shown for the device.</li>
+                <li>After Windows starts, back up the recovery key before making more BIOS changes.</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+
+        <p class="sub-note">Still stuck? Send a screenshot of the exact error and your Windows version to <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Zombie support</a>.</p>
       </section>
     </main>
   </div>

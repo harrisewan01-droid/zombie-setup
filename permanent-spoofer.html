@@ -22,6 +22,7 @@
       <nav>
         <p class="nav-group">Setup</p>
         <button type="button" class="nav-item active" data-section="welcome">Welcome</button>
+        <button type="button" class="nav-item" data-section="winrar">Install WinRAR</button>
         <button type="button" class="nav-item" data-section="windows-reinstall">Windows Reinstall</button>
         <button type="button" class="nav-item" data-section="windows-setup">Windows Setup</button>
 
@@ -54,37 +55,53 @@
 
         <h2 style="font-size:1rem;margin-bottom:1rem;">Your Path</h2>
         <div class="path-cards">
-          <button type="button" class="path-card" data-goto="windows-reinstall">
+          <button type="button" class="path-card" data-goto="winrar">
             <span class="path-num">1</span>
+            <span class="path-card-text"><strong>Install WinRAR</strong><span>Install WinRAR and learn how to extract files</span></span>
+            <span class="path-arrow">→</span>
+          </button>
+          <button type="button" class="path-card" data-goto="windows-reinstall">
+            <span class="path-num">2</span>
             <span class="path-card-text"><strong>Windows Reinstall</strong><span>Create USB and reinstall Windows</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="windows-setup">
-            <span class="path-num">2</span>
+            <span class="path-num">3</span>
             <span class="path-card-text"><strong>Windows Setup</strong><span>Complete OOBE without Microsoft login</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="defender">
-            <span class="path-num">3</span>
+            <span class="path-num">4</span>
             <span class="path-card-text"><strong>Defender &amp; Updates</strong><span>Disable Defender and Windows Update</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="bios">
-            <span class="path-num">4</span>
+            <span class="path-num">5</span>
             <span class="path-card-text"><strong>BIOS Setup</strong><span>Apply required BIOS settings</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="download-loader">
-            <span class="path-num">5</span>
+            <span class="path-num">6</span>
             <span class="path-card-text"><strong>Download Loader</strong><span>Install runtimes and download loader</span></span>
             <span class="path-arrow">→</span>
           </button>
           <button type="button" class="path-card" data-goto="spoof-hwid">
-            <span class="path-num">6</span>
+            <span class="path-num">7</span>
             <span class="path-card-text"><strong>Spoof &amp; Finish</strong><span>Spoof HWID, device setup, after spoofing</span></span>
             <span class="path-arrow">→</span>
           </button>
         </div>
+      </section>
+
+      <section id="winrar" class="guide-section">
+        <h2>Install WinRAR</h2>
+        <p class="section-desc">Install WinRAR before downloading or extracting any setup files.</p>
+        <ol class="guide-steps">
+          <li>Download the WinRAR installer — <a href="https://gofile.io/d/XBT4xV" target="_blank" rel="noopener">gofile.io/d/XBT4xV</a></li>
+          <li>Run the installer and follow the on-screen prompts to complete the installation.</li>
+          <li>For future archive files, right-click the downloaded file, select <strong>Open with WinRAR</strong>, then choose <strong>Extract Here</strong> or <strong>Extract to [folder name]</strong>.</li>
+        </ol>
+        <p class="sub-note">Always extract an archive before running any files contained inside it.</p>
       </section>
 
       <section id="windows-reinstall" class="guide-section">
@@ -204,7 +221,7 @@
             </div>
             <p class="sub-note"><a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</p>
             <ol class="guide-steps">
-              <li>Download <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">dControl</a></li>
+              <li>Download <a href="https://www.sordum.org/downloads/?st-defender-control" target="_blank" rel="noopener">dControl</a></li>
               <li>Unzip the files.</li>
               <li>Run <strong>dControl.exe</strong>.</li>
               <li>Disable Windows Defender.</li>
@@ -414,7 +431,8 @@
           </div>
 
           <div class="guide-tab-panel" data-tab-panel="loader-file">
-            <p class="sub-note"><strong>Download Loader:</strong> <a href="https://gofile.io/d/s826DW" target="_blank" rel="noopener">gofile.io/d/s826DW</a></p>
+            <p class="sub-note"><strong>Fixer:</strong> <a href="https://gofile.io/d/90seqm" target="_blank" rel="noopener">gofile.io/d/90seqm</a> — Download, right-click → Open as administrator (required), then copy the key and send it to support.</p>
+            <p class="sub-note"><strong>Loader:</strong> <a href="https://gofile.io/d/s826DW" target="_blank" rel="noopener">gofile.io/d/s826DW</a></p>
             <p class="sub-note">For the spoofer to run correctly, confirm the BIOS settings are correct to avoid issues.</p>
           </div>
         </div>
@@ -483,7 +501,7 @@
         <h2>Troubleshooting</h2>
         <p class="section-desc">Common issues and quick fixes</p>
         <ol class="guide-steps">
-          <li>Make sure antivirus and Windows Defender are completely disabled — see <a href="fix-antivirus.html">antivirus fix</a> or <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">download dControl</a>.</li>
+          <li>Make sure antivirus and Windows Defender are completely disabled — see <a href="fix-antivirus.html">antivirus fix</a> or <a href="https://www.sordum.org/downloads/?st-defender-control" target="_blank" rel="noopener">download dControl</a>.</li>
           <li>Confirm all BIOS settings were applied correctly — serials reverting usually means CSM is still enabled.</li>
           <li>Restart your PC after spoofing if the guide instructs you to.</li>
         </ol>
