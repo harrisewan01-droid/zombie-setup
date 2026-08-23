@@ -17,7 +17,7 @@
       <div class="sidebar-brand">
         <img src="images/logo.png" alt="Zombie Cheats">
       </div>
-      <a href="index.html" class="sidebar-back">← Back to selection</a>
+      <a href="index.html" class="sidebar-back">&larr; Back to selection</a>
 
       <nav>
         <p class="nav-group">Setup</p>
@@ -32,6 +32,12 @@
 
         <p class="nav-group">In-Game</p>
         <button type="button" class="nav-item" data-section="menu">Open / Close Menu</button>
+
+        <p class="nav-group">Stay Undetected</p>
+        <button type="button" class="nav-item" data-section="aimbot-safely">How to Use Aimbot Safely</button>
+        <button type="button" class="nav-item" data-section="esp-safely">How to Use ESP Safely</button>
+        <button type="button" class="nav-item" data-section="high-houred">High Houred Accounts</button>
+
 
         <p class="nav-group">Support</p>
         <button type="button" class="nav-item" data-section="troubleshooting">Troubleshooting</button>
@@ -54,17 +60,17 @@
           <button type="button" class="path-card" data-goto="defender">
             <span class="path-num">1</span>
             <span class="path-card-text"><strong>Windows Defender</strong><span>Watch the video guide to disable Defender</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-arrow">&rarr;</span>
           </button>
           <button type="button" class="path-card" data-goto="dependencies">
             <span class="path-num">2</span>
-            <span class="path-card-text"><strong>All In One</strong><span>Install runtimes &amp; DirectX with Verse Installer</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-card-text"><strong>All In One</strong><span>Install Visual C++ Redistributable &amp; DirectX 12</span></span>
+            <span class="path-arrow">&rarr;</span>
           </button>
           <button type="button" class="path-card" data-goto="inject">
             <span class="path-num">3</span>
             <span class="path-card-text"><strong>Inject</strong><span>Load the cheat into Battlefield 6</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-arrow">&rarr;</span>
           </button>
         </div>
       </section>
@@ -72,37 +78,23 @@
       <section id="defender" class="guide-section">
         <h2>Disabling Windows Defender</h2>
         <p class="section-desc">Follow the video guide below to disable Windows Defender with dControl</p>
-        <div class="guide-video">
-          <iframe
-            src="https://www.youtube.com/embed/CLIjr7FyxZ8?start=70"
-            title="Windows Defender disable guide"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <p class="sub-note"><a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</p>
+        <a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" class="guide-youtube-btn" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
         <ol class="guide-steps">
           <li>Download <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">dControl</a></li>
           <li>Unzip the files and run <strong>dControl.exe</strong> as administrator.</li>
           <li>Disable Windows Defender.</li>
         </ol>
-        <p class="sub-note">Once disabled it will be red — this step has been successfully completed and you can advance to the next pre-inject step.</p>
+        <p class="sub-note">Once disabled it will be red &mdash; this step has been successfully completed and you can advance to the next pre-inject step.</p>
       </section>
+            <section id="dependencies" class="guide-section">
+        <h2>All In One &mdash; Runtimes &amp; DirectX</h2>
+        <p class="section-desc">Install Visual C++ Redistributable and DirectX 12 using the video guides below.</p>
 
-      <section id="dependencies" class="guide-section">
-        <h2>All In One — Runtimes &amp; DirectX</h2>
-        <p class="section-desc">Install Visual C++ Runtimes and DirectX using the Verse Dependencies Installer</p>
-        <ol class="guide-steps">
-          <li>Download the Verse Dependencies Installer — <a href="https://gofile.io/d/ZxkqZJ" target="_blank" rel="noopener">gofile.io/d/ZxkqZJ</a></li>
-          <li>Extract the download, open the installer, and press <strong>START</strong>.</li>
-          <li>The first run installs <strong>Visual C++ Runtimes</strong>. Follow the on-screen prompts and wait for it to finish.</li>
-          <li>Once the runtimes are installed, press <strong>START</strong> again to install <strong>DirectX</strong>.</li>
-          <li>After both installs are complete, you are finished with this section — move on to the next step.</li>
-        </ol>
-        <figure class="guide-figure">
-          <img class="guide-image" src="images/verse-installer.png" alt="Verse Dependencies Installer — press START">
-          <figcaption>Press START in the Verse Installer. Run once for runtimes, then again for DirectX.</figcaption>
-        </figure>
+        <h3 class="inject-subheading">Install Visual C++ Redistributable</h3>
+        <a href="https://www.youtube.com/watch?v=ytbw7q2Rqdw" class="guide-youtube-btn" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+
+        <h3 class="inject-subheading">Download &amp; Install DirectX 12</h3>
+        <a href="https://www.youtube.com/watch?v=BcVhEFhxjN4" class="guide-youtube-btn" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
       </section>
 
       <section id="inject" class="guide-section">
@@ -111,7 +103,7 @@
 
         <h3 class="inject-subheading">Loader</h3>
         <ol class="guide-steps guide-steps--inject">
-          <li>Install the loader from your download link — <a href="https://gofile.io/d/viNeqj" target="_blank" rel="noopener">gofile.io/d/viNeqj</a></li>
+          <li>Install the loader from your download link &mdash; <a href="https://gofile.io/d/vyLuMxFn" target="_blank" rel="noopener">gofile.io/d/vyLuMxFn</a></li>
           <li>Open the loader as administrator.</li>
           <li>Enter your license key (found in your ticket or email, format: XXXX-XXXX-XXXX-XXXX).</li>
           <li>Press <strong>Load module</strong>.</li>
@@ -142,6 +134,80 @@
           <li>Make sure antivirus is completely disabled.</li>
         </ol>
         <p class="sub-note">For more fixes, see the <a href="common-fixes.html">Common Fixes</a> page or contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>
+      </section>
+      <section id="aimbot-safely" class="guide-section">
+        <h1>How to Use Aimbot Safely</h1>
+        <p class="undetected-intro">The safest option is to <strong>completely disable this feature</strong> and use only ESP for a massive advantage. If you still want to use aimbot, follow the recommended settings below to stay less obvious.</p>
+        <h2 class="undetected-heading">Recommended Settings:</h2>
+        <div class="guide-accordion">
+          <div class="guide-accordion__item is-open">
+            <button type="button" class="guide-accordion__trigger" aria-expanded="true">
+              <span class="guide-accordion__chevron" aria-hidden="true"></span>
+              Aimbot Keybind
+            </button>
+            <div class="guide-accordion__panel">
+              <p>If you set your aimbot keybind to right mouse, every time you shoot at someone, your aimbot is on. For the anti-cheat or spectators, this will make it much easier for them to find out you're cheating. <strong>The safer way to use aimbot is to instead set it to a button like "V" or another button harder to press.</strong> This will cause you to use aimbot less.</p>
+            </div>
+          </div>
+          <div class="guide-accordion__item is-open">
+            <button type="button" class="guide-accordion__trigger" aria-expanded="true">
+              <span class="guide-accordion__chevron" aria-hidden="true"></span>
+              Smoothing
+            </button>
+            <div class="guide-accordion__panel">
+              <p>Smoothing is a feature on aimbot which will determine if your aimbot looks like, well aimbot, or if it looks like you simply have good aim. <strong>I would recommend to keep your smoothing to a setting which makes it feel more like aimassist, rather than blatant aimbot.</strong> Smoothing is often called speed on some of our cheats.</p>
+            </div>
+          </div>
+          <div class="guide-accordion__item is-open">
+            <button type="button" class="guide-accordion__trigger" aria-expanded="true">
+              <span class="guide-accordion__chevron" aria-hidden="true"></span>
+              FOV Circle
+            </button>
+            <div class="guide-accordion__panel">
+              <p>Your FOV circle is the circle in the middle of your screen which determines what your aimbot locks onto and what it doesn't. This feature is not as important as the previous 2 and it's mostly preference. <strong>It's recommended to keep your FOV circle slightly larger than your crosshair.</strong></p>
+            </div>
+          </div>
+          <div class="guide-accordion__item is-open">
+            <button type="button" class="guide-accordion__trigger" aria-expanded="true">
+              <span class="guide-accordion__chevron" aria-hidden="true"></span>
+              Visual Check
+            </button>
+            <div class="guide-accordion__panel">
+              <p>Visual check is a feature on most of our cheats which makes your aimbot not target enemies which are not visible. <strong>It's recommended to leave this enabled.</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="esp-safely" class="guide-section">
+        <h1>How to Use ESP Safely</h1>
+        <p class="undetected-intro">ESP is a powerful tool for gamesense, but it must be used correctly to avoid looking blatant to anti-cheats and spectators.</p>
+        <div class="undetected-block">
+          <h3>Don't Be Blatant</h3>
+          <p>Don't prefire every corner or run directly toward enemies you shouldn't know about. Play as if you don't have ESP &mdash; that alone decreases the likelihood of a ban.</p>
+          <p>Use the information to play smarter, not to make every fight look impossible for a legit player.</p>
+        </div>
+        <div class="undetected-block">
+          <h3>Configuring ESP</h3>
+          <p>Configuration is mostly personal preference. A clean setup many players use is skeleton, head, health, distance, and name ESP, while turning off noisier extras you don't need.</p>
+        </div>
+        <div class="undetected-block">
+          <h3>Configuring World ESP</h3>
+          <p>On games like Arc Raiders and Rust, world ESP can give away that you're cheating if you abuse it. For example in Rust: if an abandoned AK is on the ground, don't run straight to it &mdash; a spectating admin would find that suspicious. Make it look like a coincidence that you found it while passing by.</p>
+        </div>
+      </section>
+
+      <section id="high-houred" class="guide-section">
+        <h1>High Houred Accounts</h1>
+        <p class="undetected-intro">This lesson is all about why you should be using high houred accounts. This could make all the difference to whether you get banned or are able to stay undetected for months and months.</p>
+        <div class="undetected-block">
+          <h3>Why it's important</h3>
+          <p>0-hour accounts look suspicious to anti-cheats and spectators. Accounts with 500+ hours on Steam appear more like legitimate, skilled players &mdash; which helps you blend in.</p>
+        </div>
+        <div class="undetected-block">
+          <h3>Where to get high hour accounts</h3>
+          <p>You can find high hour accounts on sites like <a href="https://lolz.guru" target="_blank" rel="noopener noreferrer">lolz.guru</a> and <a href="https://g2g.com" target="_blank" rel="noopener noreferrer">g2g.com</a>. Games can often be found at a discount compared to Steam.</p>
+        </div>
       </section>
     </main>
   </div>

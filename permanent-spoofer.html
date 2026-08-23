@@ -17,7 +17,7 @@
       <div class="sidebar-brand">
         <img src="images/logo.png" alt="Zombie Cheats">
       </div>
-      <a href="hwid-spoofers.html" class="sidebar-back">← Back to spoofer selection</a>
+      <a href="hwid-spoofers.html" class="sidebar-back">&larr; Back to spoofer selection</a>
 
       <nav>
         <p class="nav-group">Setup</p>
@@ -57,32 +57,32 @@
           <button type="button" class="path-card" data-goto="windows-reinstall">
             <span class="path-num">1</span>
             <span class="path-card-text"><strong>Windows Reinstall</strong><span>Create USB and reinstall Windows</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-arrow">&rarr;</span>
           </button>
           <button type="button" class="path-card" data-goto="windows-setup">
             <span class="path-num">2</span>
             <span class="path-card-text"><strong>Windows Setup</strong><span>Complete OOBE without Microsoft login</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-arrow">&rarr;</span>
           </button>
           <button type="button" class="path-card" data-goto="defender">
             <span class="path-num">3</span>
             <span class="path-card-text"><strong>Defender &amp; Updates</strong><span>Disable Defender and Windows Update</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-arrow">&rarr;</span>
           </button>
           <button type="button" class="path-card" data-goto="bios">
             <span class="path-num">4</span>
             <span class="path-card-text"><strong>BIOS Setup</strong><span>Apply required BIOS settings</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-arrow">&rarr;</span>
           </button>
           <button type="button" class="path-card" data-goto="download-loader">
             <span class="path-num">5</span>
             <span class="path-card-text"><strong>Download Loader</strong><span>Install runtimes and download loader</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-arrow">&rarr;</span>
           </button>
           <button type="button" class="path-card" data-goto="spoof-hwid">
             <span class="path-num">6</span>
             <span class="path-card-text"><strong>Spoof &amp; Finish</strong><span>Spoof HWID, device setup, after spoofing</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-arrow">&rarr;</span>
           </button>
         </div>
       </section>
@@ -140,7 +140,7 @@
 
       <section id="windows-setup" class="guide-section">
         <h2>Windows Setup</h2>
-        <p class="section-desc">Do these exact steps — don't connect to internet until you've finished the setup.</p>
+        <p class="section-desc">Do these exact steps &mdash; don't connect to internet until you've finished the setup.</p>
 
         <div class="guide-tabs-wrap">
           <div class="guide-tabs">
@@ -150,14 +150,7 @@
 
           <div class="guide-tab-panel active" data-tab-panel="setup-video">
             <p class="sub-note"><strong>Follow this video exactly:</strong> <a href="https://streamable.com/8w2pxa" target="_blank" rel="noopener">streamable.com/8w2pxa</a></p>
-            <div class="guide-video">
-              <iframe
-                src="https://streamable.com/e/8w2pxa"
-                title="Windows setup guide"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen
-              ></iframe>
-            </div>
+        <a href="https://streamable.com/8w2pxa" class="guide-youtube-btn" target="_blank" rel="noopener noreferrer">Watch Video</a>
           </div>
 
           <div class="guide-tab-panel" data-tab-panel="setup-rules">
@@ -166,7 +159,7 @@
               <p>Do <strong>NOT</strong> connect to the internet during Windows setup until the video steps are fully complete.</p>
             </div>
             <ol class="guide-steps">
-              <li>Complete setup <strong>offline</strong> — no WiFi or ethernet during OOBE.</li>
+              <li>Complete setup <strong>offline</strong> &mdash; no WiFi or ethernet during OOBE.</li>
               <li>Do <strong>NOT</strong> sign in with a Microsoft account.</li>
               <li>Create a local account only.</li>
               <li>Decline all optional telemetry / privacy prompts where possible.</li>
@@ -188,28 +181,20 @@
           <div class="guide-tab-panel active" data-tab-panel="defender-manual">
             <ol class="guide-steps">
               <li>Select <strong>Start</strong> and type <strong>Windows Security</strong>.</li>
-              <li>Select the Windows Security app, go to <strong>Virus &amp; threat protection → Manage settings</strong>.</li>
+              <li>Select the Windows Security app, go to <strong>Virus &amp; threat protection &rarr; Manage settings</strong>.</li>
               <li>Switch <strong>Real-time protection</strong> to <strong>Off</strong>.</li>
             </ol>
           </div>
 
           <div class="guide-tab-panel" data-tab-panel="defender-dcontrol">
-            <div class="guide-video">
-              <iframe
-                src="https://www.youtube.com/embed/CLIjr7FyxZ8?start=70"
-                title="Windows Defender disable guide"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen
-              ></iframe>
-            </div>
-            <p class="sub-note"><a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</p>
-            <ol class="guide-steps">
+        <a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" class="guide-youtube-btn" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        <ol class="guide-steps">
               <li>Download <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">dControl</a></li>
               <li>Unzip the files.</li>
               <li>Run <strong>dControl.exe</strong>.</li>
               <li>Disable Windows Defender.</li>
             </ol>
-            <p class="sub-note">Once disabled it will be red — this step has been successfully completed.</p>
+            <p class="sub-note">Once disabled it will be red &mdash; this step has been successfully completed.</p>
           </div>
         </div>
       </section>
@@ -241,53 +226,53 @@
 
           <div class="guide-tab-panel active" data-tab-panel="intel-asus">
             <ol class="bios-steps">
-              <li><strong>Virtualization:</strong> <span class="bios-path"><code>Advanced</code> → <code>CPU Configuration</code> → <code>Intel (VMX) Virtualization Technology</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>VT-d:</strong> <span class="bios-path"><code>Advanced</code> → <code>System Agent (SA) Configuration</code> → <code>VT-d</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>TPM:</strong> <span class="bios-path"><code>Advanced</code> → <code>PCH-FW</code> → <code>TPM Device Solution</code></span> set to <code class="bios-val">Enable Discrete Firmware/TPM</code>. <span class="bios-path"><code>Advanced</code> → <code>Trusted Computing</code> → <code>Security Device Support</code></span> set to <code class="bios-val">Enable</code>.</li>
-              <li><strong>Armoury Crate:</strong> <span class="bios-path"><code>Tool</code> → <code>ASUS Armoury Crate</code> → <code>Download &amp; Install ARMOURY CRATE app</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Boot Configuration</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Secure Boot</code> → <code>OS Type</code></span> set to <code class="bios-val">Other OS</code>.</li>
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>Advanced</code> &rarr; <code>CPU Configuration</code> &rarr; <code>Intel (VMX) Virtualization Technology</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>VT-d:</strong> <span class="bios-path"><code>Advanced</code> &rarr; <code>System Agent (SA) Configuration</code> &rarr; <code>VT-d</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Advanced</code> &rarr; <code>PCH-FW</code> &rarr; <code>TPM Device Solution</code></span> set to <code class="bios-val">Enable Discrete Firmware/TPM</code>. <span class="bios-path"><code>Advanced</code> &rarr; <code>Trusted Computing</code> &rarr; <code>Security Device Support</code></span> set to <code class="bios-val">Enable</code>.</li>
+              <li><strong>Armoury Crate:</strong> <span class="bios-path"><code>Tool</code> &rarr; <code>ASUS Armoury Crate</code> &rarr; <code>Download &amp; Install ARMOURY CRATE app</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Boot</code> &rarr; <code>Boot Configuration</code> &rarr; <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Boot</code> &rarr; <code>Secure Boot</code> &rarr; <code>OS Type</code></span> set to <code class="bios-val">Other OS</code>.</li>
             </ol>
           </div>
 
           <div class="guide-tab-panel" data-tab-panel="intel-msi">
             <ol class="bios-steps">
-              <li><strong>Virtualization:</strong> <span class="bios-path"><code>OC</code> → <code>CPU Features</code> → <code>Intel Virtualization Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>VT-d:</strong> <span class="bios-path"><code>OC</code> → <code>CPU Features</code> → <code>Intel VT-D Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Trusted Computing</code> → <code>TPM Device Selection</code></span> set to <code class="bios-val">dTPM</code>. <code class="bios-val">Security Device Support</code> set to <code class="bios-val">Enabled</code>.</li>
-              <li><strong>MSI Driver Utility Installer:</strong> <span class="bios-path"><code>Settings Advanced</code> → <code>MSI Driver Utility Installer</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Boot</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Secure Boot</code> → <code>Secure Boot</code></span> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>OC</code> &rarr; <code>CPU Features</code> &rarr; <code>Intel Virtualization Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>VT-d:</strong> <span class="bios-path"><code>OC</code> &rarr; <code>CPU Features</code> &rarr; <code>Intel VT-D Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Security</code> &rarr; <code>Trusted Computing</code> &rarr; <code>TPM Device Selection</code></span> set to <code class="bios-val">dTPM</code>. <code class="bios-val">Security Device Support</code> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>MSI Driver Utility Installer:</strong> <span class="bios-path"><code>Settings Advanced</code> &rarr; <code>MSI Driver Utility Installer</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Boot</code> &rarr; <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Security</code> &rarr; <code>Secure Boot</code> &rarr; <code>Secure Boot</code></span> set to <code class="bios-val">Enabled</code>.</li>
             </ol>
           </div>
 
           <div class="guide-tab-panel" data-tab-panel="intel-gigabyte">
             <ol class="bios-steps">
-              <li><strong>Virtualization:</strong> <span class="bios-path"><code>OC</code> → <code>CPU Features</code> → <code>Intel Virtualization Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>VT-d:</strong> <span class="bios-path"><code>OC</code> → <code>CPU Features</code> → <code>Intel VT-D Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Trusted Computing</code> → <code>TPM Device Selection</code></span> set to <code class="bios-val">dTPM</code>. <code class="bios-val">Security Device Support</code> set to <code class="bios-val">Enabled</code>.</li>
-              <li><strong>Utility Installer:</strong> <span class="bios-path"><code>Settings</code> → <code>Advanced</code> → <code>Gigabyte Utilities Downloader</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Boot</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Secure Boot</code> → <code>Secure Boot</code></span> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>OC</code> &rarr; <code>CPU Features</code> &rarr; <code>Intel Virtualization Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>VT-d:</strong> <span class="bios-path"><code>OC</code> &rarr; <code>CPU Features</code> &rarr; <code>Intel VT-D Tech</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Security</code> &rarr; <code>Trusted Computing</code> &rarr; <code>TPM Device Selection</code></span> set to <code class="bios-val">dTPM</code>. <code class="bios-val">Security Device Support</code> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Utility Installer:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Advanced</code> &rarr; <code>Gigabyte Utilities Downloader</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Boot</code> &rarr; <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Security</code> &rarr; <code>Secure Boot</code> &rarr; <code>Secure Boot</code></span> set to <code class="bios-val">Enabled</code>.</li>
             </ol>
           </div>
 
           <div class="guide-tab-panel" data-tab-panel="intel-other">
             <p class="sub-note">Find and apply the equivalent settings on your board. These must be disabled unless noted:</p>
             <ol class="bios-steps">
-              <li><strong>Virtualization</strong> (Intel VT-x / VMX) → <code class="bios-val">Disabled</code></li>
-              <li><strong>VT-d</strong> → <code class="bios-val">Disabled</code></li>
-              <li><strong>TPM / fTPM</strong> → configure per guide above</li>
-              <li><strong>Utility / driver installer</strong> → <code class="bios-val">Disabled</code></li>
-              <li><strong>Fast Boot</strong> → <code class="bios-val">Disabled</code></li>
-              <li><strong>Secure Boot</strong> → set per your use case</li>
+              <li><strong>Virtualization</strong> (Intel VT-x / VMX) &rarr; <code class="bios-val">Disabled</code></li>
+              <li><strong>VT-d</strong> &rarr; <code class="bios-val">Disabled</code></li>
+              <li><strong>TPM / fTPM</strong> &rarr; configure per guide above</li>
+              <li><strong>Utility / driver installer</strong> &rarr; <code class="bios-val">Disabled</code></li>
+              <li><strong>Fast Boot</strong> &rarr; <code class="bios-val">Disabled</code></li>
+              <li><strong>Secure Boot</strong> &rarr; set per your use case</li>
             </ol>
           </div>
         </div>
 
         <div class="callout callout--warning">
           <h3>Do not skip any step</h3>
-          <p>Do not even think about skipping any of them — they are 100% crucial.</p>
+          <p>Do not even think about skipping any of them &mdash; they are 100% crucial.</p>
         </div>
 
         <p class="cpu-setup-title">AMD CPU's</p>
@@ -301,50 +286,50 @@
 
           <div class="guide-tab-panel active" data-tab-panel="amd-asus">
             <ol class="bios-steps">
-              <li><strong>Virtualization:</strong> <span class="bios-path"><code>Advanced</code> → <code>CPU Configuration</code> → <code>SVM Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>AMD NX Mode:</strong> <span class="bios-path"><code>Advanced</code> → <code>CPU Configuration</code> → <code>NX Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>AMD IOMMU:</strong> <span class="bios-path"><code>Advanced</code> → <code>AMD CBS</code> → <code>IOMMU</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>TPM:</strong> <span class="bios-path"><code>Advanced</code> → <code>AMD fTPM</code> → <code>TPM Device Solution</code></span> set to <code class="bios-val">disable Discrete Firmware/TPM</code>. <span class="bios-path"><code>Advanced</code> → <code>Trusted Computing</code> → <code>Security Device Support</code></span> set to <code class="bios-val">Enabled</code>.</li>
-              <li><strong>Armoury Crate:</strong> <span class="bios-path"><code>Tool</code> → <code>ASUS Armoury Crate</code> → <code>Download &amp; Install ARMOURY CRATE app</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Boot Configuration</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Secure Boot</code> → <code>OS Type</code></span> set to <code class="bios-val">Other OS</code>.</li>
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>Advanced</code> &rarr; <code>CPU Configuration</code> &rarr; <code>SVM Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>AMD NX Mode:</strong> <span class="bios-path"><code>Advanced</code> &rarr; <code>CPU Configuration</code> &rarr; <code>NX Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>AMD IOMMU:</strong> <span class="bios-path"><code>Advanced</code> &rarr; <code>AMD CBS</code> &rarr; <code>IOMMU</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Advanced</code> &rarr; <code>AMD fTPM</code> &rarr; <code>TPM Device Solution</code></span> set to <code class="bios-val">disable Discrete Firmware/TPM</code>. <span class="bios-path"><code>Advanced</code> &rarr; <code>Trusted Computing</code> &rarr; <code>Security Device Support</code></span> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Armoury Crate:</strong> <span class="bios-path"><code>Tool</code> &rarr; <code>ASUS Armoury Crate</code> &rarr; <code>Download &amp; Install ARMOURY CRATE app</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Boot</code> &rarr; <code>Boot Configuration</code> &rarr; <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Boot</code> &rarr; <code>Secure Boot</code> &rarr; <code>OS Type</code></span> set to <code class="bios-val">Other OS</code>.</li>
             </ol>
           </div>
 
           <div class="guide-tab-panel" data-tab-panel="amd-msi">
             <ol class="bios-steps">
-              <li><strong>Virtualization:</strong> <span class="bios-path"><code>OC</code> → <code>Advanced CPU Configuration</code> → <code>SVM Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>NX Mode:</strong> <span class="bios-path"><code>OC</code> → <code>Advanced CPU Configuration</code> → <code>NX Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>IOMMU:</strong> <span class="bios-path"><code>OC</code> → <code>Advanced CPU Configuration</code> → <code>AMD CBS</code> → <code>IOMMU</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Trusted Computing</code> → <code>AMD fTPM Switch</code></span> set to <code class="bios-val">AMD CPU fTPM Disabled</code>. <code class="bios-val">Security Device Support</code> set to <code class="bios-val">Enabled</code>.</li>
-              <li><strong>MSI Driver Utility Installer:</strong> <span class="bios-path"><code>Settings</code> → <code>Advanced</code> → <code>MSI Driver Utility Installer</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Boot</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Settings</code> → <code>Security</code> → <code>Secure Boot</code> → <code>Secure Boot</code></span> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>OC</code> &rarr; <code>Advanced CPU Configuration</code> &rarr; <code>SVM Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>NX Mode:</strong> <span class="bios-path"><code>OC</code> &rarr; <code>Advanced CPU Configuration</code> &rarr; <code>NX Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>IOMMU:</strong> <span class="bios-path"><code>OC</code> &rarr; <code>Advanced CPU Configuration</code> &rarr; <code>AMD CBS</code> &rarr; <code>IOMMU</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Security</code> &rarr; <code>Trusted Computing</code> &rarr; <code>AMD fTPM Switch</code></span> set to <code class="bios-val">AMD CPU fTPM Disabled</code>. <code class="bios-val">Security Device Support</code> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>MSI Driver Utility Installer:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Advanced</code> &rarr; <code>MSI Driver Utility Installer</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Boot</code> &rarr; <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Security</code> &rarr; <code>Secure Boot</code> &rarr; <code>Secure Boot</code></span> set to <code class="bios-val">Enabled</code>.</li>
             </ol>
           </div>
 
           <div class="guide-tab-panel" data-tab-panel="amd-gigabyte">
             <ol class="bios-steps">
-              <li><strong>Virtualization:</strong> <span class="bios-path"><code>Tweaker</code> → <code>Advanced CPU Configuration</code> → <code>SVM Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>AMD NX Mode:</strong> <span class="bios-path"><code>Tweaker</code> → <code>CPU Configuration</code> → <code>NX Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>AMD IOMMU:</strong> <span class="bios-path"><code>Settings</code> → <code>Miscellaneous</code> → <code>IOMMU</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> → <code>Miscellaneous</code> → <code>Trusted Platform Module</code></span> set to <code class="bios-val">Enabled</code>. <span class="bios-path"><code>Trusted Computing</code> → <code>Security Device Support</code></span> set to <code class="bios-val">Enabled</code>.</li>
-              <li><strong>Utilities Downloader:</strong> <span class="bios-path"><code>Settings</code> → <code>IO Ports</code> → <code>Gigabyte Utilities Downloader Configuration</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
-              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Boot</code> → <code>Secure Boot</code> → <code>Secure Boot Enable</code></span> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Virtualization:</strong> <span class="bios-path"><code>Tweaker</code> &rarr; <code>Advanced CPU Configuration</code> &rarr; <code>SVM Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>AMD NX Mode:</strong> <span class="bios-path"><code>Tweaker</code> &rarr; <code>CPU Configuration</code> &rarr; <code>NX Mode</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>AMD IOMMU:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Miscellaneous</code> &rarr; <code>IOMMU</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>TPM:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>Miscellaneous</code> &rarr; <code>Trusted Platform Module</code></span> set to <code class="bios-val">Enabled</code>. <span class="bios-path"><code>Trusted Computing</code> &rarr; <code>Security Device Support</code></span> set to <code class="bios-val">Enabled</code>.</li>
+              <li><strong>Utilities Downloader:</strong> <span class="bios-path"><code>Settings</code> &rarr; <code>IO Ports</code> &rarr; <code>Gigabyte Utilities Downloader Configuration</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Fast Boot:</strong> <span class="bios-path"><code>Boot</code> &rarr; <code>Fast Boot</code></span> set to <code class="bios-val">Disabled</code>.</li>
+              <li><strong>Secure Boot:</strong> <span class="bios-path"><code>Boot</code> &rarr; <code>Secure Boot</code> &rarr; <code>Secure Boot Enable</code></span> set to <code class="bios-val">Enabled</code>.</li>
             </ol>
           </div>
 
           <div class="guide-tab-panel" data-tab-panel="amd-other">
             <p class="sub-note">Find and apply the equivalent settings on your board. These must be disabled unless noted:</p>
             <ol class="bios-steps">
-              <li><strong>SVM Mode</strong> → <code class="bios-val">Disabled</code></li>
-              <li><strong>NX Mode</strong> → <code class="bios-val">Disabled</code></li>
-              <li><strong>IOMMU</strong> → <code class="bios-val">Disabled</code></li>
-              <li><strong>TPM / fTPM</strong> → configure per guide above</li>
-              <li><strong>Utility / driver installer</strong> → <code class="bios-val">Disabled</code></li>
-              <li><strong>Fast Boot</strong> → <code class="bios-val">Disabled</code></li>
-              <li><strong>Secure Boot</strong> → set per your use case</li>
+              <li><strong>SVM Mode</strong> &rarr; <code class="bios-val">Disabled</code></li>
+              <li><strong>NX Mode</strong> &rarr; <code class="bios-val">Disabled</code></li>
+              <li><strong>IOMMU</strong> &rarr; <code class="bios-val">Disabled</code></li>
+              <li><strong>TPM / fTPM</strong> &rarr; configure per guide above</li>
+              <li><strong>Utility / driver installer</strong> &rarr; <code class="bios-val">Disabled</code></li>
+              <li><strong>Fast Boot</strong> &rarr; <code class="bios-val">Disabled</code></li>
+              <li><strong>Secure Boot</strong> &rarr; set per your use case</li>
             </ol>
           </div>
         </div>
@@ -360,22 +345,22 @@
 
           <div class="guide-tab-panel active" data-tab-panel="wifi-asus">
             <ol class="bios-steps">
-              <li><span class="bios-path"><code>ADVANCED</code> → <code>ONBOARD DEVICES CONFIGS</code> → <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
+              <li><span class="bios-path"><code>ADVANCED</code> &rarr; <code>ONBOARD DEVICES CONFIGS</code> &rarr; <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
             </ol>
           </div>
           <div class="guide-tab-panel" data-tab-panel="wifi-msi">
             <ol class="bios-steps">
-              <li><span class="bios-path"><code>ADVANCED</code> → <code>INTEGRATED PERIPHERALS</code> → <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
+              <li><span class="bios-path"><code>ADVANCED</code> &rarr; <code>INTEGRATED PERIPHERALS</code> &rarr; <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
             </ol>
           </div>
           <div class="guide-tab-panel" data-tab-panel="wifi-gigabyte">
             <ol class="bios-steps">
-              <li><span class="bios-path"><code>ADVANCED/PERIPHERALS</code> → <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
+              <li><span class="bios-path"><code>ADVANCED/PERIPHERALS</code> &rarr; <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
             </ol>
           </div>
           <div class="guide-tab-panel" data-tab-panel="wifi-asrock">
             <ol class="bios-steps">
-              <li><span class="bios-path"><code>ADVANCED</code> → <code>CHIPSET CONFIGURATION</code> → <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
+              <li><span class="bios-path"><code>ADVANCED</code> &rarr; <code>CHIPSET CONFIGURATION</code> &rarr; <code>WiFi (WLAN) &amp; Bluetooth</code></span> set to <code class="bios-val">DISABLED</code>.</li>
             </ol>
           </div>
         </div>
@@ -428,7 +413,7 @@
           <li>Run <a href="https://gofile.io/d/s826DW" target="_blank" rel="noopener">loader</a>.</li>
           <li>Enter key (check <strong>Remember me</strong>).</li>
           <li>Login.</li>
-          <li class="guide-steps-divider"><strong>SPOOF HWID</strong> — Enable GPU spoofing for FiveM only; not recommended for other games.</li>
+          <li class="guide-steps-divider"><strong>SPOOF HWID</strong> &mdash; Enable GPU spoofing for FiveM only; not recommended for other games.</li>
           <li>Press <strong>UEFI Spoof</strong>.</li>
           <li>Choose your motherboard and click <strong>Spoof</strong> (if you have a different motherboard press <strong>Other</strong>).</li>
           <li>Restart your PC.</li>
@@ -452,7 +437,7 @@
           </div>
 
           <div class="guide-tab-panel active" data-tab-panel="device-hidden">
-            <p class="sub-note">Open Device Manager and enable <strong>View → Show hidden devices</strong>.</p>
+            <p class="sub-note">Open Device Manager and enable <strong>View &rarr; Show hidden devices</strong>.</p>
             <p class="sub-note">Now, delete every single thing that is grey (not only disks, everything).</p>
           </div>
 
@@ -473,7 +458,7 @@
           <li>Choose option <strong>1</strong> (this will delete the loader and spoofing cache).</li>
           <li>Once done delete <strong>CleanSpooferTraces.exe</strong>.</li>
           <li>Do not log into any 3rd party software that requires login (Logitech G HUB, GeForce Experience, Razer, Medal, Microsoft, OneDrive, Steel Series).</li>
-          <li>Use VPN for 10–14 days after spoofing (<a href="https://windscribe.com/" target="_blank" rel="noopener">Windscribe WireGuard</a> or <a href="https://www.ipvanish.com/" target="_blank" rel="noopener">IP Vanish</a>).</li>
+          <li>Use VPN for 10&ndash;14 days after spoofing (<a href="https://windscribe.com/" target="_blank" rel="noopener">Windscribe WireGuard</a> or <a href="https://www.ipvanish.com/" target="_blank" rel="noopener">IP Vanish</a>).</li>
           <li>Do not log into the account that got a 24-hour ban before/VPN kick; always use a new one (Fortnite).</li>
           <li>When you see pop ups for spoofed games press cancel / X on the top right.</li>
         </ol>
@@ -483,8 +468,8 @@
         <h2>Troubleshooting</h2>
         <p class="section-desc">Common issues and quick fixes</p>
         <ol class="guide-steps">
-          <li>Make sure antivirus and Windows Defender are completely disabled — see <a href="fix-antivirus.html">antivirus fix</a> or <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">download dControl</a>.</li>
-          <li>Confirm all BIOS settings were applied correctly — serials reverting usually means CSM is still enabled.</li>
+          <li>Make sure antivirus and Windows Defender are completely disabled &mdash; see <a href="fix-antivirus.html">antivirus fix</a> or <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">download dControl</a>.</li>
+          <li>Confirm all BIOS settings were applied correctly &mdash; serials reverting usually means CSM is still enabled.</li>
           <li>Restart your PC after spoofing if the guide instructs you to.</li>
         </ol>
         <p class="sub-note">For more fixes, see the <a href="common-fixes.html">Common Fixes</a> page or contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>

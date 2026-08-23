@@ -1,12 +1,34 @@
 (function () {
   var modal = document.getElementById("service-modal");
-  var trigger = document.querySelector("[data-service-modal]");
-  if (!modal || !trigger) return;
+  if (!modal) return;
+
+  var triggers = document.querySelectorAll("[data-service-modal]");
+  if (!triggers.length) return;
 
   var backdrop = modal.querySelector(".service-modal__backdrop");
   var closeBtn = modal.querySelector("[data-service-modal-close]");
+  var badgeEl = modal.querySelector(".service-modal__badge");
+  var titleEl = modal.querySelector(".service-modal__title");
+  var descEl = modal.querySelector(".service-modal__desc");
+  var lastTrigger = null;
 
-  function openModal() {
+  var defaults = {
+    badge: badgeEl ? badgeEl.textContent : "Error",
+    title: titleEl ? titleEl.textContent : "Notice",
+    desc: descEl ? descEl.textContent : ""
+  };
+
+  function openModal(trigger) {
+    lastTrigger = trigger;
+    if (badgeEl) {
+      badgeEl.textContent = trigger.getAttribute("data-modal-badge") || defaults.badge;
+    }
+    if (titleEl) {
+      titleEl.textContent = trigger.getAttribute("data-modal-title") || defaults.title;
+    }
+    if (descEl) {
+      descEl.textContent = trigger.getAttribute("data-modal-desc") || defaults.desc;
+    }
     modal.hidden = false;
     modal.setAttribute("aria-hidden", "false");
     if (closeBtn) closeBtn.focus();
@@ -17,10 +39,16 @@
     modal.hidden = true;
     modal.setAttribute("aria-hidden", "true");
     document.body.classList.remove("modal-open");
-    trigger.focus();
+    if (lastTrigger) lastTrigger.focus();
   }
 
-  trigger.addEventListener("click", openModal);
+  triggers.forEach(function (trigger) {
+    trigger.addEventListener("click", function (e) {
+      e.preventDefault();
+      openModal(trigger);
+    });
+  });
+
   if (closeBtn) closeBtn.addEventListener("click", closeModal);
   if (backdrop) backdrop.addEventListener("click", closeModal);
 

@@ -104,11 +104,11 @@
     const ey = streak.y + sin * streak.length;
 
     const grad = ctx.createLinearGradient(streak.x, streak.y, ex, ey);
-    grad.addColorStop(0, "rgba(139, 111, 191, 0)");
-    grad.addColorStop(0.45, `rgba(167, 139, 219, ${streak.alpha * 0.5})`);
+    grad.addColorStop(0, "rgba(160, 160, 160, 0)");
+    grad.addColorStop(0.45, `rgba(200, 200, 200, ${streak.alpha * 0.5})`);
     grad.addColorStop(0.5, `rgba(196, 181, 253, ${streak.alpha})`);
-    grad.addColorStop(0.55, `rgba(167, 139, 219, ${streak.alpha * 0.5})`);
-    grad.addColorStop(1, "rgba(139, 111, 191, 0)");
+    grad.addColorStop(0.55, `rgba(200, 200, 200, ${streak.alpha * 0.5})`);
+    grad.addColorStop(1, "rgba(160, 160, 160, 0)");
 
     ctx.beginPath();
     ctx.moveTo(streak.x, streak.y);
@@ -137,7 +137,7 @@
 
       ctx.beginPath();
       ctx.arc(p.x * width, p.y * height, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(167, 139, 219, ${p.alpha})`;
+      ctx.fillStyle = `rgba(200, 200, 200, ${p.alpha})`;
       ctx.fill();
     }
 

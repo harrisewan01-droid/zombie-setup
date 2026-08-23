@@ -9,10 +9,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body class="home-page">
+<body class="home-page home-page--chooser">
   <div class="bg-streaks" aria-hidden="true"></div>
 
-  <main class="center-shell">
+  <main class="center-shell center-shell--games">
     <div class="progress-steps" aria-hidden="true">
       <span class="step-dot done"></span>
       <span class="step-line done"></span>
@@ -30,31 +30,59 @@
     <h1 class="hero-title">Which spoofer do you have?</h1>
     <p class="hero-subtitle">Select your HWID spoofer type to view the setup guide</p>
 
-    <div class="option-grid option-grid--two">
-      <a href="permanent-spoofer.html" class="option-card">
-        <div class="option-card__media">
-          <img src="images/hwid-spoofers.png" alt="">
+    <div class="game-grid game-grid--spoofers">
+      <button
+        type="button"
+        class="game-tile"
+        data-service-modal
+        data-modal-badge="Error"
+        data-modal-title="Temporarily Down"
+        data-modal-desc="This product is temporarily down. Please contact support regarding your purchase."
+        aria-haspopup="dialog"
+        aria-label="Permanent Spoofer"
+      >
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/hGPX2RcK/image.png"
+            alt="Permanent Spoofer"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
         </div>
-        <span class="option-card__label">Permanent Spoofer</span>
-      </a>
+      </button>
 
-      <button type="button" class="option-card" data-service-modal aria-haspopup="dialog">
-        <div class="option-card__media">
-          <img src="images/hwid-spoofers.png" alt="">
+      <button
+        type="button"
+        class="game-tile"
+        data-service-modal
+        data-modal-badge="Error"
+        data-modal-title="Temporarily Down"
+        data-modal-desc="This product is temporarily down. Please contact support regarding your purchase."
+        aria-haspopup="dialog"
+        aria-label="Temporary Spoofer"
+      >
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/ZKpvRLwy/image.png"
+            alt="Temporary Spoofer"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
         </div>
-        <span class="option-card__label">Temporary Spoofer</span>
       </button>
     </div>
 
-    <a href="index.html" class="back-link home-back-link">← Back to software selection</a>
+    <a href="index.html" class="back-link home-back-link">&larr; Back to software selection</a>
   </main>
 
   <div class="service-modal" id="service-modal" hidden aria-hidden="true">
     <div class="service-modal__backdrop"></div>
     <div class="service-modal__panel" role="alertdialog" aria-labelledby="service-modal-title" aria-describedby="service-modal-desc">
       <span class="service-modal__badge">Error</span>
-      <h2 class="service-modal__title" id="service-modal-title">Out of Service</h2>
-      <p class="service-modal__desc" id="service-modal-desc">This product is currently out of service. Please contact support for assistance.</p>
+      <h2 class="service-modal__title" id="service-modal-title">Temporarily Down</h2>
+      <p class="service-modal__desc" id="service-modal-desc">This product is temporarily down. Please contact support regarding your purchase.</p>
       <div class="service-modal__actions">
         <a href="https://discord.gg/bgA3BAHATm" class="service-modal__support" target="_blank" rel="noopener noreferrer">Contact Support on Discord</a>
         <button type="button" class="service-modal__close" data-service-modal-close>Dismiss</button>

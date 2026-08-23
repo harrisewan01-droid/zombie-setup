@@ -12,7 +12,7 @@
 <body class="home-page">
   <div class="bg-streaks" aria-hidden="true"></div>
 
-  <main class="center-shell">
+  <main class="center-shell center-shell--games">
     <div class="progress-steps" aria-hidden="true">
       <span class="step-dot active"></span>
       <span class="step-line"></span>
@@ -27,70 +27,155 @@
       alt="Zombie Cheats"
     >
 
-    <h1 class="hero-title">What software are you using?</h1>
-    <p class="hero-subtitle">Select your product to view the setup guide</p>
+    <h1 class="hero-title">Select Your Game</h1>
+    <p class="hero-subtitle">Choose a title to view its setup guide and current status.</p>
 
-    <div class="option-grid">
-      <a href="fortnite.html" class="option-card">
-        <div class="option-card__media">
-          <img src="images/fortnite.png" alt="">
+    <div class="game-grid">
+      <a href="fortnite.html" class="game-tile" aria-label="Fortnite">
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/mZ3mH7XS/image.png"
+            alt="Fortnite"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
         </div>
-        <span class="option-card__label">Fortnite</span>
       </a>
 
-      <a href="rust.html" class="option-card">
-        <div class="option-card__media">
-          <img src="images/rust.png" alt="">
+      <a href="arc-raiders.html" class="game-tile" aria-label="Arc Raiders">
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/tgLBhkHj/image.png"
+            alt="Arc Raiders"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
         </div>
-        <span class="option-card__label">Rust</span>
       </a>
 
-      <a href="arc-raiders.html" class="option-card">
-        <div class="option-card__media">
-          <img src="images/arc-raiders.png" alt="">
+      <a href="hwid-spoofers.html" class="game-tile" aria-label="HWID Spoofers">
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/YqpbfjTL/image.png"
+            alt="HWID Spoofers"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
         </div>
-        <span class="option-card__label">Arc Raiders</span>
       </a>
 
-      <a href="apex-legends.html" class="option-card">
-        <div class="option-card__media">
-          <img src="images/apex-legends.png" alt="">
+      <a href="call-of-duty.html" class="game-tile" aria-label="Warzone">
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/3Nh9qwRg/image.png"
+            alt="Warzone"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
         </div>
-        <span class="option-card__label">Apex Legends</span>
       </a>
 
-      <a href="call-of-duty.html" class="option-card">
-        <div class="option-card__media">
-          <img src="images/call-of-duty.png" alt="">
+      <button
+        type="button"
+        class="game-tile"
+        data-service-modal
+        data-modal-badge="Error"
+        data-modal-title="Temporarily Down"
+        data-modal-desc="This product is temporarily down. Please contact support regarding your purchase."
+        aria-haspopup="dialog"
+        aria-label="Rainbow Six Siege"
+      >
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/zGv766zq/image.png"
+            alt="Rainbow Six Siege"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
         </div>
-        <span class="option-card__label">Call of Duty</span>
+      </button>
+
+      <a href="battlefield-6.html" class="game-tile" aria-label="Battlefield 6">
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/L5vk0BGs/image.png"
+            alt="Battlefield 6"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
+        </div>
       </a>
 
-      <a href="battlefield-6.html" class="option-card">
-        <div class="option-card__media">
-          <img src="images/battlefield-6.png" alt="">
+      <button
+        type="button"
+        class="game-tile"
+        data-service-modal
+        data-modal-badge="Error"
+        data-modal-title="Coming Soon"
+        data-modal-desc="Valorant is coming soon. Please check back later or contact support for updates."
+        aria-haspopup="dialog"
+        aria-label="Valorant"
+      >
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/k4ggvQN6/image.png"
+            alt="Valorant"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
         </div>
-        <span class="option-card__label">Battlefield 6</span>
-      </a>
+      </button>
 
-      <a href="hwid-spoofers.html" class="option-card">
-        <div class="option-card__media">
-          <img src="images/hwid-spoofers.png" alt="">
+      <a href="apex-legends.html" class="game-tile" aria-label="Apex Legends">
+        <div class="game-tile__media">
+          <img
+            src="https://i.postimg.cc/2S9c5mcC/image.png"
+            alt="Apex Legends"
+            width="1200"
+            height="1200"
+            decoding="async"
+          >
         </div>
-        <span class="option-card__label">HWID Spoofers</span>
-      </a>
-
-      <a href="common-fixes.html" class="option-card option-card--fixes">
-        <div class="option-card__media">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-        </div>
-        <span class="option-card__label">Common Fixes</span>
       </a>
     </div>
 
+    <a href="common-fixes.html" class="home-fixes-btn">
+      <img
+        class="home-fixes-btn__icon"
+        src="https://i.postimg.cc/9Mds0KwN/image.png"
+        alt=""
+        width="96"
+        height="96"
+        decoding="async"
+      >
+      <span class="home-fixes-btn__label">Common Fixes</span>
+    </a>
+
     <p class="home-credit">Developed by <a href="https://guns.lol/virtualmachine" target="_blank" rel="noopener noreferrer">Trx</a></p>
   </main>
+
+  <div class="service-modal" id="service-modal" hidden aria-hidden="true">
+    <div class="service-modal__backdrop"></div>
+    <div class="service-modal__panel" role="alertdialog" aria-labelledby="service-modal-title" aria-describedby="service-modal-desc">
+      <span class="service-modal__badge">Error</span>
+      <h2 class="service-modal__title" id="service-modal-title">Notice</h2>
+      <p class="service-modal__desc" id="service-modal-desc"></p>
+      <div class="service-modal__actions">
+        <a href="https://discord.gg/bgA3BAHATm" class="service-modal__support" target="_blank" rel="noopener noreferrer">Contact Support on Discord</a>
+        <button type="button" class="service-modal__close" data-service-modal-close>Dismiss</button>
+      </div>
+    </div>
+  </div>
+
   <script src="js/bg-animation.js"></script>
   <script src="js/welcome-modal.js"></script>
+  <script src="js/service-modal.js"></script>
 </body>
 </html>
