@@ -2519,6 +2519,16 @@ a.nav-item {
   border-color: transparent transparent transparent #e8c36a;
 }
 
+.guide-youtube-btn--download::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 10px 6px 0 6px;
+  border-color: var(--purple-soft) transparent transparent transparent;
+  margin-right: 0.35rem;
+}
+
 .nav-item--gold {
   color: #e8c36a !important;
   border-color: rgba(212, 175, 55, 0.28) !important;
