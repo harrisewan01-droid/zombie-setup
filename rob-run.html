@@ -17,27 +17,29 @@
       <div class="sidebar-brand">
         <img src="images/logo.png" alt="Zombie Cheats">
       </div>
-      <a href="index.html" class="sidebar-back">← Back to selection</a>
+      <a href="index.html" class="sidebar-back">&larr; Back to selection</a>
 
       <nav>
         <p class="nav-group">Setup</p>
         <button type="button" class="nav-item active" data-section="welcome">Welcome</button>
 
-        <p class="nav-group">Loader Setup</p>
-        <button type="button" class="nav-item" data-section="login">Log In to the Loader</button>
-        <button type="button" class="nav-item" data-section="discord">Discord Overlay</button>
-        <button type="button" class="nav-item" data-section="restart">Discord Restart</button>
-        <button type="button" class="nav-item" data-section="load">Successful Load</button>
-        <button type="button" class="nav-item" data-section="sequence">Startup Sequence</button>
+        <p class="nav-group">Pre-Inject</p>
+        <button type="button" class="nav-item" data-section="defender">Windows Defender</button>
+        <button type="button" class="nav-item" data-section="dependencies">All In One</button>
+
+        <p class="nav-group">Injection</p>
+        <button type="button" class="nav-item" data-section="inject">How to Inject</button>
 
         <p class="nav-group">In-Game</p>
         <button type="button" class="nav-item" data-section="menu">Open / Close Menu</button>
 
-        <p class="nav-group">Safety</p>
-        <button type="button" class="nav-item" data-section="bans">Avoiding Game Bans</button>
+        <p class="nav-group">Stay Undetected</p>
+        <button type="button" class="nav-item" data-section="aimbot-safely">How to Use Aimbot Safely</button>
+        <button type="button" class="nav-item" data-section="esp-safely">How to Use ESP Safely</button>
+        <button type="button" class="nav-item" data-section="high-houred">High Houred Accounts</button>
 
         <p class="nav-group">Support</p>
-        <button type="button" class="nav-item" data-section="errors">Error Codes</button>
+        <button type="button" class="nav-item" data-section="troubleshooting">Troubleshooting</button>
         <a href="common-fixes.html" class="nav-item nav-item--link">Common Fixes</a>
       </nav>
     </aside>
@@ -45,236 +47,168 @@
     <main class="guide-content">
       <section id="welcome" class="guide-section active">
         <h1>Welcome to <span class="accent">Rob Run</span></h1>
-        <p class="guide-lead">Your personalized Rob Run setup guide is ready. This is an external cheat with Discord overlay integration. Configure Discord, follow the startup sequence, then use the ban-avoidance tips to keep your account alive long-term. If you have questions or hit something not covered here, reach out at <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">discord.gg/bgA3BAHATm</a>.</p>
+        <p class="guide-lead">Your personalized Rob Run Private setup guide is ready. This guide provides step-by-step instructions for setting up Rob Run Private. Simply follow along to avoid any issues. If you have questions or encounter a problem not covered under fixes, reach out at <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">discord.gg/bgA3BAHATm</a>.</p>
 
         <div class="callout">
           <h3>Important</h3>
-          <p>Follow every step with <strong>100% accuracy</strong>. The cheat must be loaded <strong>before</strong> Rob Run launches. Skipping steps or opening the game first is the most common cause of issues. Estimated setup time: ~5 minutes.</p>
+          <p>Follow every step with <strong>100% accuracy</strong>. Skipping steps or doing them out of order is the most common cause of issues. If you get stuck, contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>
         </div>
 
         <h2 style="font-size:1rem;margin-bottom:1rem;">Your Personalized Path</h2>
         <div class="path-cards">
-          <button type="button" class="path-card" data-goto="login">
+          <button type="button" class="path-card" data-goto="defender">
             <span class="path-num">1</span>
-            <span class="path-card-text"><strong>Log In</strong><span>Sign in to the loader with your key credentials</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-card-text"><strong>Windows Defender</strong><span>Watch the video guide to disable Defender</span></span>
+            <span class="path-arrow">&rarr;</span>
           </button>
-          <button type="button" class="path-card" data-goto="discord">
+          <button type="button" class="path-card" data-goto="dependencies">
             <span class="path-num">2</span>
-            <span class="path-card-text"><strong>Discord Overlay</strong><span>Enable overlay settings before loading</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-card-text"><strong>All In One</strong><span>Install Visual C++ Redistributable &amp; DirectX 12</span></span>
+            <span class="path-arrow">&rarr;</span>
           </button>
-          <button type="button" class="path-card" data-goto="sequence">
+          <button type="button" class="path-card" data-goto="inject">
             <span class="path-num">3</span>
-            <span class="path-card-text"><strong>Startup Sequence</strong><span>Loader → Load → open Rob Run → INSERT</span></span>
-            <span class="path-arrow">→</span>
-          </button>
-          <button type="button" class="path-card" data-goto="bans">
-            <span class="path-num">4</span>
-            <span class="path-card-text"><strong>Avoid Bans</strong><span>Account, IP, and smart-usage tips</span></span>
-            <span class="path-arrow">→</span>
+            <span class="path-card-text"><strong>Inject</strong><span>Load the cheat into Rob Run</span></span>
+            <span class="path-arrow">&rarr;</span>
           </button>
         </div>
       </section>
 
-      <section id="login" class="guide-section">
-        <h2>Log In to the Loader</h2>
-        <p class="section-desc">Sign in with the username and password you set when redeeming your key. (~30s)</p>
+      <section id="defender" class="guide-section">
+        <h2>Disabling Windows Defender</h2>
+        <p class="section-desc">Follow the video guide below to disable Windows Defender with dControl</p>
+        <a href="https://www.youtube.com/watch?v=CLIjr7FyxZ8&amp;t=70" class="guide-youtube-btn" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
         <ol class="guide-steps">
-          <li>Download the loader — <a href="downloads/rob-run-loader.rar">rob-run-loader.rar</a>. Extract it, then launch the <strong>Loader App</strong>. Run it as Administrator if your loader requires it.</li>
-          <li>Enter your <strong>Username</strong> and <strong>Password</strong>. These were set during key redemption — not your Discord or store account.</li>
-          <li>Click <strong>Sign In</strong> and wait for the dashboard to load.</li>
+          <li>Download <a href="https://gofile.io/d/W1L2jQ" target="_blank" rel="noopener">dControl</a></li>
+          <li>Unzip the files and run <strong>dControl.exe</strong> as administrator.</li>
+          <li>Disable Windows Defender.</li>
         </ol>
-        <p style="margin:1.25rem 0 0;">
-          <a class="guide-youtube-btn guide-youtube-btn--download" href="downloads/rob-run-loader.rar" download>
-            Download Loader
-          </a>
-        </p>
-        <div class="callout">
-          <h3>Lost your credentials?</h3>
-          <p>Open a support ticket on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a> — your key stays linked to your account.</p>
-        </div>
+        <p class="sub-note">Once disabled it will be red &mdash; this step has been successfully completed and you can advance to the next pre-inject step.</p>
       </section>
 
-      <section id="discord" class="guide-section">
-        <h2>Configure Discord Overlay</h2>
-        <p class="section-desc">Enable the correct overlay settings in Discord before loading the cheat. (~2 min)</p>
-        <p class="sub-note">The cheat integrates with Discord's overlay system. These settings must be configured in Discord before you click Load — incorrect settings will prevent the overlay from working.</p>
-        <ol class="guide-steps">
-          <li>Open <strong>Discord → User Settings → Game Overlay</strong>.</li>
-          <li>Enable the Discord <strong>standard overlay</strong>.</li>
-          <li><strong>Disable</strong> the legacy overlay.</li>
-          <li>Enable the toggle for <strong>Overlay and Detection</strong> for Rob Run.</li>
-          <li>Confirm that none of the circled icons appear <strong>red</strong>. A red icon means that overlay component is not working correctly.</li>
-        </ol>
+      <section id="dependencies" class="guide-section">
+        <h2>All In One &mdash; Runtimes &amp; DirectX</h2>
+        <p class="section-desc">Install Visual C++ Redistributable and DirectX 12 using the video guides below.</p>
+
+        <h3 class="inject-subheading">Install Visual C++ Redistributable</h3>
+        <a href="https://www.youtube.com/watch?v=ytbw7q2Rqdw" class="guide-youtube-btn" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+
+        <h3 class="inject-subheading">Download &amp; Install DirectX 12</h3>
+        <a href="https://www.youtube.com/watch?v=BcVhEFhxjN4" class="guide-youtube-btn" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
       </section>
 
-      <section id="restart" class="guide-section">
-        <h2>Discord Restart — Normal Behavior</h2>
-        <p class="section-desc">Discord may restart on first load. This is expected and only happens once.</p>
-        <p class="sub-note">On the first time you load the cheat, or after a Discord update, Discord may automatically restart. This is part of the overlay initialisation process and does not indicate a problem.</p>
-        <ol class="guide-steps">
-          <li>Click <strong>Load</strong> in the loader.</li>
-          <li>If Discord restarts, allow it to complete — do not force-close it.</li>
-          <li>After Discord reopens, re-open the loader and click <strong>Load</strong> again.</li>
-        </ol>
-        <p class="sub-note">Only happens once. After the first successful load, Discord will not restart again unless Discord itself receives an update.</p>
-      </section>
+      <section id="inject" class="guide-section">
+        <h2>How to Inject the Cheats</h2>
+        <p class="section-desc">Step-by-step instructions on how to inject the cheat into Rob Run</p>
 
-      <section id="load" class="guide-section">
-        <h2>Wait for Successful Load</h2>
-        <p class="section-desc">Wait for the loader to confirm injection, then launch Rob Run and open the cheat menu.</p>
-        <p class="sub-note">After clicking Load, the loader will display a confirmation message. Do not open Rob Run until you see this — it means the cheat has injected successfully.</p>
-        <ol class="guide-steps">
-          <li>Click <strong>Load</strong> in the loader and wait.</li>
-          <li>Wait until the loader shows <strong>"Successfully loaded, please launch game"</strong>. Do not open Rob Run before this message appears.</li>
-          <li>Launch <strong>Rob Run</strong>.</li>
-          <li>Once in the lobby, press <strong>INSERT</strong> to open the cheat menu.</li>
+        <h3 class="inject-subheading">Loader</h3>
+        <ol class="guide-steps guide-steps--inject">
+          <li>Install the loader &mdash; <a href="downloads/rob-run-loader.rar">rob-run-loader.rar</a></li>
+          <li>Open the loader as administrator.</li>
+          <li>Enter your license key (found in your ticket or email, format: XXXX-XXXX-XXXX-XXXX).</li>
+          <li>Press <strong>Load module</strong>.</li>
+          <li>Open <strong>Notepad</strong> if the loader tells you to.</li>
+          <li>Open <strong>Rob Run</strong>.</li>
         </ol>
-        <div class="callout">
-          <h3>Cheat menu not appearing?</h3>
-          <p>Check your Discord overlay is set up correctly and that <strong>Hardware Acceleration</strong> is on in Discord → User Settings → Advanced. See <a href="#" data-goto="errors">Error Codes</a> if you get a code.</p>
-        </div>
-      </section>
-
-      <section id="sequence" class="guide-section">
-        <h2>Startup Sequence</h2>
-        <p class="section-desc">Follow this exact order every session to ensure the cheat injects correctly. (~30s)</p>
-        <p class="sub-note">Every session, follow this sequence in order. The cheat must be injected before Rob Run launches — opening the game first will result in the cheat not loading or a detection.</p>
-        <ol class="guide-steps">
-          <li>Open the <strong>Loader</strong> and log in.</li>
-          <li>Click <strong>Load</strong> — the loader will close automatically once injection is complete.</li>
-          <li>Open <strong>Rob Run</strong> and play.</li>
-        </ol>
-        <div class="callout">
-          <h3>Never open Rob Run before clicking Load</h3>
-          <p>The cheat injects into the game process at launch. Opening Rob Run first means the injection window is missed.</p>
-        </div>
+        <p class="sub-note">When you have launched Rob Run you should see the "zombiecheats.com" watermark in the top left corner.</p>
       </section>
 
       <section id="menu" class="guide-section">
         <h2>How to Open and Close the Menu</h2>
         <p class="section-desc">Step-by-step instructions on how to open and close the menu</p>
         <ol class="guide-steps">
-          <li>Once in the lobby, press the <strong>INSERT</strong> key to open / close the menu.</li>
+          <li>To open / close the menu press the <strong>Insert</strong> key.</li>
           <li>Click on the different tabs on the menu to enable / disable features to your preference.</li>
         </ol>
         <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Don't have the Insert key?</h3>
         <p class="sub-note">If you don't have the Insert key because of a 60% keyboard or smaller keyboard, use Windows' on-screen keyboard by pressing <strong>Win + Ctrl + O</strong>.</p>
         <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Menu not showing up?</h3>
-        <p class="sub-note">Confirm Discord overlay is configured correctly, Hardware Acceleration is on, and check the <a href="#" data-goto="errors">Error Codes</a> section or visit <a href="common-fixes.html">Common Fixes</a>.</p>
+        <p class="sub-note">Check the <a href="#" data-goto="troubleshooting">Troubleshooting</a> section or visit <a href="common-fixes.html">Common Fixes</a>.</p>
       </section>
 
-      <section id="bans" class="guide-section">
-        <h2>Avoiding Game Bans</h2>
-        <p class="section-desc">Follow these guidelines to keep your account alive long-term. Most bans are caused by player behaviour, not cheat detection.</p>
-
-        <div class="callout">
-          <h3>Ban Prevention Tips</h3>
-          <p>Following these guidelines significantly increases how long your account survives. Most bans come from ignoring one of these points — not from detection of the cheat itself.</p>
-        </div>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Use a Real or Aged Account</h3>
+      <section id="troubleshooting" class="guide-section">
+        <h2>Troubleshooting</h2>
+        <p class="section-desc">Common issues and quick fixes</p>
         <ol class="guide-steps">
-          <li>Always use an account with real, proven hours.</li>
-          <li>If you're on a new or low-hour account, play extremely legit to avoid suspicion.</li>
-          <li>Avoid accounts with boosted hours — admins will detect and ban them after only a few reports.</li>
+          <li>Make sure your game is <strong><a href="fix-fortnite-inject-crash.html">windowed fullscreen</a></strong>.</li>
+          <li>Make sure antivirus is completely disabled.</li>
         </ol>
+        <p class="sub-note">For more fixes, see the <a href="common-fixes.html">Common Fixes</a> page or contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>
+      </section>
 
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Start on a Fresh Install</h3>
-        <ol class="guide-steps">
-          <li>If you've been banned before, do a clean Windows reinstall via USB.</li>
-          <li>No software cleaner fully removes all traces — a fresh install is the safest option.</li>
-        </ol>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Always Use a Spoofer</h3>
-        <ol class="guide-steps">
-          <li>Use a <a href="temporary-spoofer.html">temp spoofer</a> to avoid getting HWID banned.</li>
-          <li>Spoof every time you launch the game, especially after any prior bans.</li>
-        </ol>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Cheat Smartly — Not Ragey</h3>
-        <ol class="guide-steps">
-          <li>Don't track players through walls or hard-lock with aimbot — keep it human.</li>
-          <li>Avoid obvious kill counts or inhuman accuracy that triggers reports.</li>
-        </ol>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Change Your IP (If Previously Banned)</h3>
-        <ol class="guide-steps">
-          <li><strong>Dynamic IP:</strong> restart your router — visit <a href="https://whatismyipaddress.com" target="_blank" rel="noopener">whatismyipaddress.com</a>, note your IP, restart, then confirm it changed.</li>
-          <li><strong>Static IP:</strong> use a residential VPN.</li>
-        </ol>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Understand Anti-Cheat and Player Reports</h3>
-        <ol class="guide-steps">
-          <li>Assume the game's anti-cheat runs alongside server-side stat tracking: account age, headshot ratio, kill stats, aim angles, and HWID usage.</li>
-          <li>On new accounts (even with hours): play legit for the first 5–10 hours.</li>
-          <li>Avoid extreme headshot percentages or prefiring every angle — that pattern is what gets reviewed after reports.</li>
-          <li>A game ban can be tied to the account and the hardware — always pair the cheat with a spoofer.</li>
-        </ol>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Be Careful in Ranked and on Stream</h3>
-        <ol class="guide-steps">
-          <li>Ranked lobbies produce the most reports and clips — the safest place to test settings is an unranked or custom match.</li>
-          <li>Remember the overlay renders through Discord — if you screenshare, the menu can be visible to everyone in the call.</li>
-        </ol>
-
-        <div class="callout">
-          <h3>Cheat smart for long-term survival</h3>
-          <p>If you follow these steps and cheat smart, your account is much more likely to survive long-term. The biggest risk is always player behaviour, not the cheat itself. Need a spoofer? Use the <a href="temporary-spoofer.html">Temp Spoofer</a> for Rob Run sessions.</p>
+      <section id="aimbot-safely" class="guide-section">
+        <h1>How to Use Aimbot Safely</h1>
+        <p class="undetected-intro">The safest option is to <strong>completely disable this feature</strong> and use only ESP for a massive advantage. If you still want to use aimbot, follow the recommended settings below to stay less obvious.</p>
+        <h2 class="undetected-heading">Recommended Settings:</h2>
+        <div class="guide-accordion">
+          <div class="guide-accordion__item is-open">
+            <button type="button" class="guide-accordion__trigger" aria-expanded="true">
+              <span class="guide-accordion__chevron" aria-hidden="true"></span>
+              Aimbot Keybind
+            </button>
+            <div class="guide-accordion__panel">
+              <p>If you set your aimbot keybind to right mouse, every time you shoot at someone, your aimbot is on. For the anti-cheat or spectators, this will make it much easier for them to find out you're cheating. <strong>The safer way to use aimbot is to instead set it to a button like "V" or another button harder to press.</strong> This will cause you to use aimbot less.</p>
+            </div>
+          </div>
+          <div class="guide-accordion__item is-open">
+            <button type="button" class="guide-accordion__trigger" aria-expanded="true">
+              <span class="guide-accordion__chevron" aria-hidden="true"></span>
+              Smoothing
+            </button>
+            <div class="guide-accordion__panel">
+              <p>Smoothing is a feature on aimbot which will determine if your aimbot looks like, well aimbot, or if it looks like you simply have good aim. <strong>I would recommend to keep your smoothing to a setting which makes it feel more like aimassist, rather than blatant aimbot.</strong> Smoothing is often called speed on some of our cheats.</p>
+            </div>
+          </div>
+          <div class="guide-accordion__item is-open">
+            <button type="button" class="guide-accordion__trigger" aria-expanded="true">
+              <span class="guide-accordion__chevron" aria-hidden="true"></span>
+              FOV Circle
+            </button>
+            <div class="guide-accordion__panel">
+              <p>Your FOV circle is the circle in the middle of your screen which determines what your aimbot locks onto and what it doesn't. This feature is not as important as the previous 2 and it's mostly preference. <strong>It's recommended to keep your FOV circle slightly larger than your crosshair.</strong></p>
+            </div>
+          </div>
+          <div class="guide-accordion__item is-open">
+            <button type="button" class="guide-accordion__trigger" aria-expanded="true">
+              <span class="guide-accordion__chevron" aria-hidden="true"></span>
+              Visual Check
+            </button>
+            <div class="guide-accordion__panel">
+              <p>Visual check is a feature on most of our cheats which makes your aimbot not target enemies which are not visible. <strong>It's recommended to leave this enabled.</strong></p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section id="errors" class="guide-section">
-        <h2>Error Codes</h2>
-        <p class="section-desc">If the cheat fails to connect properly, you might see one of the following error codes. Here's what they mean and how to resolve them.</p>
+      <section id="esp-safely" class="guide-section">
+        <h1>How to Use ESP Safely</h1>
+        <p class="undetected-intro">ESP is a powerful tool for gamesense, but it must be used correctly to avoid looking blatant to anti-cheats and spectators.</p>
+        <div class="undetected-block">
+          <h3>Don't Be Blatant</h3>
+          <p>Don't prefire every corner or run directly toward enemies you shouldn't know about. Play as if you don't have ESP &mdash; that alone decreases the likelihood of a ban.</p>
+          <p>Use the information to play smarter, not to make every fight look impossible for a legit player.</p>
+        </div>
+        <div class="undetected-block">
+          <h3>Configuring ESP</h3>
+          <p>Configuration is mostly personal preference. A clean setup many players use is skeleton, head, health, distance, and name ESP, while turning off noisier extras you don't need.</p>
+        </div>
+        <div class="undetected-block">
+          <h3>Configuring World ESP</h3>
+          <p>On games like Arc Raiders and Rust, world ESP can give away that you're cheating if you abuse it. For example in Rust: if an abandoned AK is on the ground, don't run straight to it &mdash; a spectating admin would find that suspicious. Make it look like a coincidence that you found it while passing by.</p>
+        </div>
+      </section>
 
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Error Code: <code>0xBAD01</code></h3>
-        <p class="sub-note">Discord installation folder not found.</p>
-        <ol class="guide-steps">
-          <li>Head to your Discord installation folder. It's usually located in:
-            <ul>
-              <li><code>C:\Users\YourName\AppData\Local\Discord</code></li>
-              <li>or <code>C:\ProgramData\User\Discord</code></li>
-            </ul>
-          </li>
-          <li>Once found, take a screenshot of the folder and send it in your ticket.</li>
-          <li>After that, wait for staff for further assistance.</li>
-        </ol>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Error Code: <code>0xBAD02</code></h3>
-        <p class="sub-note">Discord overlay failed to initialize.</p>
-        <ol class="guide-steps">
-          <li>This can happen if the Discord overlay doesn't start properly.</li>
-          <li>Simply restart your PC and try again — this usually fixes it.</li>
-        </ol>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Error Code: <code>0xBAD04</code></h3>
-        <p class="sub-note">Random initialization issue.</p>
-        <ol class="guide-steps">
-          <li>A system restart should usually fix this.</li>
-          <li>If the error still shows after multiple restarts, let support know so we can look deeper.</li>
-        </ol>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Error Code: <code>0xBAD05</code></h3>
-        <p class="sub-note">Discord is running with elevated permissions (admin mode).</p>
-        <ol class="guide-steps">
-          <li>This might happen if Discord is running as administrator, which can interfere.</li>
-          <li>Fully close Discord, then reopen it without admin privileges.</li>
-          <li>If the error persists, follow the same steps as <code>0xBAD01</code> (locate install folder, send screenshot).</li>
-        </ol>
-
-        <h3 style="font-size:0.95rem;margin:1.5rem 0 0.75rem;color:var(--purple-soft);">Other Common Messages — Overlay Not Detected</h3>
-        <p class="sub-note">This means the Discord overlay is either disabled or not running with your game. Make sure to:</p>
-        <ol class="guide-steps">
-          <li>Open Discord settings.</li>
-          <li>Go to <strong>Game Overlay</strong>.</li>
-          <li>Enable the <strong>standard overlay</strong> and disable the <strong>legacy overlay</strong>.</li>
-          <li>Turn on the <strong>Overlay and Detection</strong> toggle for your game.</li>
-          <li>Confirm it shows up in-game when you press the overlay hotkey.</li>
-        </ol>
-
-        <p class="sub-note">Still having issues? See <a href="common-fixes.html">Common Fixes</a> or contact support on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a>.</p>
+      <section id="high-houred" class="guide-section">
+        <h1>High Houred Accounts</h1>
+        <p class="undetected-intro">This lesson is all about why you should be using high houred accounts. This could make all the difference to whether you get banned or are able to stay undetected for months and months.</p>
+        <div class="undetected-block">
+          <h3>Why it's important</h3>
+          <p>0-hour accounts look suspicious to anti-cheats and spectators. Accounts with 500+ hours on Steam appear more like legitimate, skilled players &mdash; which helps you blend in.</p>
+        </div>
+        <div class="undetected-block">
+          <h3>Where to get high hour accounts</h3>
+          <p>You can find high hour accounts on sites like <a href="https://lolz.guru" target="_blank" rel="noopener noreferrer">lolz.guru</a> and <a href="https://g2g.com" target="_blank" rel="noopener noreferrer">g2g.com</a>. Games can often be found at a discount compared to Steam.</p>
+        </div>
       </section>
     </main>
   </div>
