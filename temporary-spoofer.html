@@ -3,32 +3,259 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Temporary Spoofer - Out of Service</title>
+  <title>Temporary Spoofer - Zombie Services</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body class="home-page">
+<body class="guide-page">
   <div class="bg-streaks" aria-hidden="true"></div>
 
-  <main class="center-shell">
-    <img
-      class="brand-logo"
-      src="images/logo.png"
-      alt="Zombie Cheats"
-    >
+  <div class="guide-layout">
+    <aside class="guide-sidebar">
+      <div class="sidebar-brand">
+        <img src="images/logo.png" alt="Zombie Cheats">
+      </div>
+      <a href="hwid-spoofers.html" class="sidebar-back">&larr; Back to spoofer selection</a>
 
-    <div class="service-error">
-      <span class="service-error__badge">Error</span>
-      <h1 class="service-error__title">Out of Service</h1>
-      <p class="service-error__desc">This product is currently out of service. Please contact support for assistance.</p>
-      <a href="https://discord.gg/bgA3BAHATm" class="service-error__support" target="_blank" rel="noopener noreferrer">Contact Support on Discord</a>
-    </div>
+      <nav>
+        <p class="nav-group">Setup</p>
+        <button type="button" class="nav-item active" data-section="welcome">Welcome</button>
+        <button type="button" class="nav-item" data-section="using">Using the Spoofer</button>
+        <button type="button" class="nav-item" data-section="seeding">The Seeding System</button>
 
-    <a href="hwid-spoofers.html" class="back-link home-back-link">&larr; Back to spoofer selection</a>
-  </main>
+        <p class="nav-group">Testing</p>
+        <button type="button" class="nav-item" data-section="testing">Testing Your Spoof</button>
+
+        <p class="nav-group">Troubleshooting</p>
+        <button type="button" class="nav-item" data-section="bsod">BSOD Troubleshooting</button>
+
+        <p class="nav-group">Ban Info</p>
+        <button type="button" class="nav-item" data-section="game-bans">Game Bans</button>
+        <button type="button" class="nav-item" data-section="product-bans">Product / Loader Bans</button>
+
+        <p class="nav-group">Support</p>
+        <a href="common-fixes.html" class="nav-item nav-item--link">Common Fixes</a>
+      </nav>
+    </aside>
+
+    <main class="guide-content">
+      <section id="welcome" class="guide-section active">
+        <h1>Welcome to the <span class="accent">Temporary Spoofer</span></h1>
+        <p class="guide-lead">A hypervisor-based HWID spoofer built for EAC and BattlEye. Session-based — your real hardware IDs fully restore on every reboot. Follow each section in order and your spoof will be clean every session. If you hit something not covered here, reach out at <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">discord.gg/bgA3BAHATm</a>.</p>
+
+        <div class="callout">
+          <h3>Important</h3>
+          <p>Follow every step with <strong>100% accuracy</strong>. The spoof must be loaded <strong>before</strong> your game launches, and the loader must be <strong>fully closed</strong> before you play. Skipping either is the most common cause of bans.</p>
+        </div>
+
+        <h2 style="font-size:1rem;margin-bottom:1rem;">Your Personalized Path</h2>
+        <div class="path-cards">
+          <button type="button" class="path-card" data-goto="using">
+            <span class="path-num">1</span>
+            <span class="path-card-text"><strong>Using the Spoofer</strong><span>Clean, restart, load, verify — the full flow</span></span>
+            <span class="path-arrow">&rarr;</span>
+          </button>
+          <button type="button" class="path-card" data-goto="seeding">
+            <span class="path-num">2</span>
+            <span class="path-card-text"><strong>Seeding System</strong><span>Same seed = same identity, new seed after a ban</span></span>
+            <span class="path-arrow">&rarr;</span>
+          </button>
+          <button type="button" class="path-card" data-goto="testing">
+            <span class="path-num">3</span>
+            <span class="path-card-text"><strong>Testing Your Spoof</strong><span>Verify it's clean before risking your main</span></span>
+            <span class="path-arrow">&rarr;</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="using" class="guide-section">
+        <h2>Using the Spoofer</h2>
+        <p class="section-desc">The complete flow — log in, clean, restart, load, verify, launch. (~7–8 min total)</p>
+
+        <h3 class="inject-subheading">1. Log In to the Loader (~30s)</h3>
+        <ol class="guide-steps">
+          <li>Launch the <strong>Loader App</strong> from your desktop or downloads folder. Run it as <strong>Administrator</strong>.</li>
+          <li>Enter your <strong>Username</strong> and <strong>Password</strong> — the credentials you set during key redemption, not your Discord or store account.</li>
+          <li>Click <strong>Sign In</strong> and wait for the dashboard to load.</li>
+        </ol>
+        <p class="sub-note">Lost your credentials? Open a ticket on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a> — your key stays linked to your account.</p>
+
+        <h3 class="inject-subheading">2. Run System Cleaning (~2 min)</h3>
+        <ol class="guide-steps">
+          <li>Click the <strong>Cleaner icon</strong> on the left-hand sidebar (the checkmark icon) to open the System Cleaner page.</li>
+          <li>Click <strong>Start Cleaning</strong> and wait for it to finish. Do not close the window or click anything else while it runs.</li>
+          <li>Wait until cleaning completes before continuing.</li>
+        </ol>
+        <div class="callout">
+          <h3>Only clean when switching accounts or after a ban</h3>
+          <p>The cleaner wipes hardware traces tied to your previous identifiers. Running it every session is unnecessary — run it when you need a fresh identity, not as a daily routine.</p>
+        </div>
+
+        <h3 class="inject-subheading">3. Restart Your PC (~30s)</h3>
+        <ol class="guide-steps">
+          <li>Save anything important — Discord chats, browser tabs, etc.</li>
+          <li>Fully restart using <strong>Start → Power → Restart</strong>. Do not use Sleep, Hibernate, or Shutdown with Fast Startup enabled.</li>
+          <li>Wait for Windows to fully boot back to the desktop before continuing.</li>
+        </ol>
+        <p class="sub-note"><strong>Restart, not Shutdown.</strong> Fast Startup leaves hardware caches intact after a Shutdown. Restart is the only way to guarantee a full clean boot.</p>
+
+        <h3 class="inject-subheading">4. Re-open the Loader (~30s)</h3>
+        <ol class="guide-steps">
+          <li>Open the loader again and log back in with your credentials.</li>
+          <li>Navigate to the <strong>Temp Spoofer tab</strong> on the left-hand sidebar.</li>
+          <li><strong>Do not launch your game yet</strong> — the spoof must load first.</li>
+        </ol>
+        <p class="sub-note">Right-click → <strong>Run as administrator</strong> after a reboot to avoid permission errors when the spoofer writes to system memory.</p>
+
+        <h3 class="inject-subheading">5. Click Load to Spoof (~2–3 min)</h3>
+        <ol class="guide-steps">
+          <li>Click the <strong>Load</strong> button on the Temp Spoofer card.</li>
+          <li>Wait for the status to confirm the <strong>spoof completed successfully</strong>. Do not click anything else while it runs.</li>
+          <li>If you get an error, close the loader, reopen it as <strong>Administrator</strong>, and try again.</li>
+        </ol>
+        <p class="sub-note">Your machine now reports different hardware identifiers to anti-cheat services. This is session-based — your real IDs restore on every reboot.</p>
+
+        <h3 class="inject-subheading">6. Verify &amp; Launch Your Game (~1.5 min)</h3>
+        <ol class="guide-steps">
+          <li>Open the <strong>HWID Checker tab</strong> and wait for your serials to load. Every serial must show a different value from your originals. If any match, re-run <strong>Start Cleaning → Load</strong>.</li>
+          <li><strong>Fully close the loader</strong> — check the system tray for leftover icons. The loader must not be running at all while you play.</li>
+          <li>Launch your game and play. Re-spoof after every reboot.</li>
+        </ol>
+        <div class="callout">
+          <h3>Never launch a game with the loader open</h3>
+          <p>The spoof stays active in memory after the loader closes — you do not need it open. Leaving it running during gameplay is one of the most common ban triggers.</p>
+        </div>
+      </section>
+
+      <section id="seeding" class="guide-section">
+        <h2>The Seeding System</h2>
+        <p class="section-desc">Seeds control what your spoofed hardware IDs look like. Same seed = same identity. Change seed after a ban.</p>
+
+        <h3 class="inject-subheading">How Seeds Work</h3>
+        <ol class="guide-steps">
+          <li>When you spoof, the loader derives your hardware serials from the current <strong>seed value</strong>.</li>
+          <li><strong>Same seed</strong> → same spoofed HWID every session (good for account consistency).</li>
+          <li><strong>Different seed</strong> → completely different spoofed HWID (use when recovering from a ban).</li>
+        </ol>
+
+        <h3 class="inject-subheading">Keep Your Seed Consistent</h3>
+        <ol class="guide-steps">
+          <li>Playing on the same account? Always use the <strong>same seed</strong> across sessions. A sudden hardware ID change mid-account looks unnatural and can raise flags.</li>
+          <li><strong>Back up your seed</strong> — if you ever reinstall or reset the loader, restoring your seed keeps your hardware identity consistent.</li>
+        </ol>
+
+        <h3 class="inject-subheading">After Getting Banned</h3>
+        <ol class="guide-steps">
+          <li>Run <strong>Start Cleaning</strong> — wipe all hardware traces left from your banned identity.</li>
+          <li><strong>Generate a new seed</strong> — produces a completely new set of hardware IDs, giving your machine a fresh identity.</li>
+        </ol>
+        <div class="callout">
+          <h3>Do both steps — not just one</h3>
+          <p>Cleaning without a new seed means your spoofed IDs stay the same as before the ban. A new seed without cleaning leaves old hardware traces behind. Anti-cheat checks both.</p>
+        </div>
+      </section>
+
+      <section id="testing" class="guide-section">
+        <h2>Testing Your Spoof</h2>
+        <p class="section-desc">Verify the spoofer is working before risking your main account.</p>
+        <ol class="guide-steps">
+          <li><strong>Complete the full setup first.</strong> Confirm all hardware serials changed using the HWID checker — an incomplete setup produces inaccurate test results.</li>
+          <li><strong>Do not run any cheats during the test.</strong> Play completely clean — no skin changers, no anti-recoil scripts, nothing. If you get banned with cheats active, you can't tell whether the ban came from the spoofer or the cheat.</li>
+          <li><strong>Create a fresh account.</strong> Use a brand new account you don't care about. Never test on a main — a fresh account has no prior flag history that could cause an unrelated ban.</li>
+          <li><strong>Enter a live server.</strong> Getting to the main menu is not enough — join an actual match. Anti-cheat only fully scans players inside active games.</li>
+          <li><strong>Play for at least 120 minutes.</strong> Anti-cheat systems run delayed background scans — a short session is not conclusive. No ban or kick after two hours = spoofer is clean and undetected.</li>
+        </ol>
+        <div class="callout">
+          <h3>Still getting banned after a clean test?</h3>
+          <p>Your system likely has permanent detection traces from previous software that Clean cannot remove. A full Windows reinstall via USB (with partition deletion) is required — do not restore from a Windows backup, as that can restore the traces too. Afterwards, repeat the full setup from the beginning.</p>
+        </div>
+      </section>
+
+      <section id="bsod" class="guide-section">
+        <h2>BSOD Troubleshooting</h2>
+        <p class="section-desc">Getting blue screens? Work through these steps first, restarting after each change.</p>
+
+        <h3 class="inject-subheading">1. Initial Checks</h3>
+        <ol class="guide-steps">
+          <li>Update your GPU drivers to the latest version from <strong>NVIDIA.com or AMD.com</strong> — do not use Windows Update drivers.</li>
+          <li>Disable <strong>TPM / fTPM</strong> in your BIOS / UEFI settings.</li>
+          <li>Disable <strong>Fast Startup / Fast Boot</strong> in your BIOS.</li>
+          <li>Completely uninstall all <strong>VPN client software</strong> — VPN kernel drivers block the spoofer silently.</li>
+        </ol>
+
+        <h3 class="inject-subheading">2. NVIDIA Driver Rollback (if latest drivers still BSOD)</h3>
+        <p class="sub-note">NVIDIA occasionally releases drivers that conflict with kernel-level software. If you're fully up to date and still crashing, roll back.</p>
+        <ol class="guide-steps">
+          <li><strong>Quick method:</strong> Right-click Start → Device Manager → Display Adapters → right-click your GPU → Properties → Driver tab → <strong>Roll Back Driver</strong>, then restart.</li>
+          <li><strong>If greyed out:</strong> Run <strong>DDU (Display Driver Uninstaller)</strong> in Safe Mode, then manually install a Game Ready Driver from 2–3 months ago via nvidia.com → Manual Driver Search. Use Custom install, restart, and try again.</li>
+        </ol>
+
+        <h3 class="inject-subheading">3. Run System Repair Commands</h3>
+        <p class="sub-note">Open Command Prompt as Administrator and run these two commands in order, waiting for each to finish:</p>
+        <ol class="guide-steps">
+          <li><code>sfc /scannow</code></li>
+          <li><code>DISM /Online /Cleanup-Image /RestoreHealth</code></li>
+        </ol>
+        <p class="sub-note">If BSODs persist after this, a clean Windows reinstall via USB (with partition deletion) is needed — system repair cannot fix all driver-level conflicts.</p>
+
+        <h3 class="inject-subheading">4. Find the Dump File</h3>
+        <ol class="guide-steps">
+          <li>Open File Explorer (<strong>Win + E</strong>) and navigate to <code>C:\Windows\Minidump</code>.</li>
+          <li>Look for <code>.dmp</code> files inside. If the folder isn't visible, enable <strong>Hidden items</strong> via View → Show.</li>
+          <li>Folder empty? Open <code>sysdm.cpl</code> → Advanced → Startup and Recovery → set dump type to <strong>Small memory dump (256 KB)</strong>, then trigger the crash again.</li>
+        </ol>
+
+        <h3 class="inject-subheading">5. Submit via Support Ticket</h3>
+        <ol class="guide-steps">
+          <li>Open a ticket in our <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a> and attach the <code>.dmp</code> file.</li>
+          <li>Include a screenshot showing you completed the steps above, exactly when the crash occurs (during spoof / game launch / mid-game), and your Windows version.</li>
+        </ol>
+      </section>
+
+      <section id="game-bans" class="guide-section">
+        <h2>Game Bans</h2>
+        <p class="section-desc">Most bans come from incorrect usage, not the spoofer itself. Work through this checklist before assuming it's a product issue.</p>
+        <ol class="guide-steps">
+          <li><strong>Did not Clean after the last ban.</strong> Cleaning also performs usermode HWID spoofing and changes your seed — if the seed doesn't change, neither will your HWID. Your HWID stays static until you clean.</li>
+          <li><strong>"I just reinstalled Windows."</strong> Reinstalling without running Clean means multiple components won't be spoofed correctly. Always clean, even on a fresh OS install.</li>
+          <li><strong>HWID not verified after spoofing.</strong> Use the HWID checker to compare serials before and after spoofing. If any serial matches your original, the spoof did not fully apply.</li>
+          <li><strong>Loader still open when launching the game.</strong> Always fully close the loader first — it's one of the most common detection triggers.</li>
+          <li><strong>Tested with a cheat running.</strong> A proper test must be spoofer-only. Running a cheat at the same time pollutes the result.</li>
+          <li><strong>Ban is temporary, not permanent.</strong> Not all bans are hardware bans — some games issue 1, 3, and 7-day temporary bans triggered by playstyle. Read the full ban message before assuming HWID.</li>
+          <li><strong>Forgot to spoof before launching.</strong> Protection only applies after you click Load. Launching without spoofing exposes your real hardware IDs — it sounds obvious, but it happens.</li>
+          <li><strong>Permanent traces from previous software.</strong> Past cheats or spoofers can leave driver traces that cannot be cleaned, and anti-cheat updates silently. The only fix is a full USB format, including wiping bootloader and EFI partitions.</li>
+        </ol>
+        <p class="sub-note">Been through all of the above and still having issues? Reach out on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a> and we'll work through it with you.</p>
+      </section>
+
+      <section id="product-bans" class="guide-section">
+        <h2>Product / Loader Bans</h2>
+        <p class="section-desc">Anti-crack bans from running prohibited tools.</p>
+        <ol class="guide-steps">
+          <li>If you try to access the spoofer and a text file is created saying <strong>you are banned</strong>, this is the anti-crack system. It means a prohibited tool was open when attempting to log in or access the product.</li>
+          <li>The system scans for thousands of tools that could be used for debugging or tampering with the product.</li>
+        </ol>
+        <h3 class="inject-subheading">Common Prohibited Tools</h3>
+        <ol class="guide-steps">
+          <li>x64dbg / x32dbg</li>
+          <li>dnSpy</li>
+          <li>HxD</li>
+          <li>Fiddler Everywhere</li>
+          <li>HTTP Debugger</li>
+          <li>Process Hacker</li>
+        </ol>
+        <div class="callout">
+          <h3>No refunds for product bans</h3>
+          <p>Responsibility for what is running on your system lies with you. If you believe your ban was issued in error, open a support ticket on <a href="https://discord.gg/bgA3BAHATm" target="_blank" rel="noopener">Discord</a> — however refunds are not issued for product bans.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
   <script src="js/bg-animation.js"></script>
   <script src="js/welcome-modal.js"></script>
+  <script src="js/guide.js"></script>
 </body>
 </html>
